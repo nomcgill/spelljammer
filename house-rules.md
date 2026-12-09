@@ -42,7 +42,7 @@ A homebrew affliction. **It is a curse, not a disease or a poison** — stated e
 - **Time to death:** less than a week.
 - **Cures that work:** Greater Restoration, **voidfish eggs** swallowed whole, or a unicorn horn.
 - **What cured Tamenik:** [Megan Forthfang](npcs/megan-forthfang.md) — a **high-level paladin** — cast **Greater Restoration**. The Chwinga and Charm of Ruin were not involved; the unicorn horn went unused. This is canon.
-- **Transmission:** passes from carrier to carrier. The previous carrier was [Captain Gloamcast](npcs/gloamcast.md) of the *Star-Reaver*, who died of it and assumed it would die with him. `[unconfirmed]` how it actually transmits, and whether curing it ends the chain or passes it on.
+- **Transmission:** passes from carrier to carrier. The previous carrier was [Captain Gloambeard](npcs/gloambeard.md) of the *Star-Reaver*, who died of it and assumed it would die with him. `[unconfirmed]` how it actually transmits, and whether curing it ends the chain or passes it on.
 
 ## Githyanki blade poison
 
@@ -84,4 +84,20 @@ The rule of thumb: the stat block is a starting point for numbers, and the ficti
 - **DAS MALEFITZ**, a physical board game, was played at the table during the Session 1 escape as a minigame.
 - **Inspiration is awarded for birthdays.** Pip got one for his player's.
 - **Giffs and pizza** (Season 2, Session 5): said at the table that Giffs are a pizza-only diet. **Possibly canonical** (Nolan). Don't treat it as locked.
-- **Exhaustion / time awake** (Season 2, Session 5–6): the PCs had been awake **22 hours** before they split for the night. Lucy and Pip long-rested. Korran skipped the rest. By the time [Lumen](npcs/lumen.md) and the triplets walk up (Session 6 montage), **exhaustion 1 is on** — Insight at disadvantage, both checks **5**. Narrate groggy / tired. Do not name the condition or the disadvantage unless a player asks. He is halfway dozing when Brownish Greenspot arrives.
+- **Exhaustion / time awake** (Season 2, Session 5–7): the PCs had been awake **22 hours** before they split for the night. Lucy and Pip long-rested Session 5. Korran skipped that rest; **Exhaustion 1** at the start of Session 7. **2024 rules:** −1 on d20 tests per level. Session 7: he **took a long rest** in bed one. **Exhaustion 0** after (Nolan).
+- **Shrike ballistae** (Season 2, Session 6–7, spoken; numbers locked after Session 7): **three** mounted. Art shows three. **Load, aim, fire** (three actions). **20 bolts** (kept in munitions, not pre-loaded on deck). **Single target.** Damage is **16d6** (double a fireball's dice). Range is **300/1200 ft** (double a longbow). A spellcaster can spend a spell slot to replace load with a **force** bolt. Magical use needs attunement. **Nobody attuned** as of the Session 7 cliffhanger.
+- **Shrike travel** (Season 2, Session 6–7): Bral to Split Current is **two days** at **3 mmph**. Not fuel-gated. First stop is the [Silver Shoal](locations/silver-shoal.md), a **charted rock-bank**. Session 7: **14 hours** in, they dropped out **about a mile short** at recent wreckage (entity of note). Auto-exit still applies. Still about a day from the Split Current.
+- **Air envelopes:** the ship carries a bubble. Overlapping bubbles contaminate (*Star-Reaver*). **Personal bubble duration is 24 hours** (Nolan, after Session 7). That overrides both the "couple of minutes" said at the table and the book's 1-minute creature envelope.
+
+## Wildspace vs the Astral Sea
+
+5e Spelljammer (public D&D Beyond writeups of *Adventures in Space*, looked up after Session 7 because Nolan asked):
+
+- **Wildspace** is the airless dark around a world or solar system — planets, moons, a sun, asteroid belts. Time passes. You need air, food, and a ship. Gravity planes and air envelopes are the Wildspace rules.
+- **The Astral Sea** is the silvery plane *between* those systems. Thought-travel, no aging, no hunger, no need to breathe. Dead gods, islands, wreckage, and pirates all live there. Something being in the void does **not** make it Wildspace.
+
+This table already uses air envelopes in both places, including hyperspeed. That stays. The book-rule that you don't breathe in the Astral Sea does **not** apply here.
+
+**Where they are now:** the [Silver Shoal](locations/silver-shoal.md) and the wreck a mile short of it are in the **Astral Sea**. Bral → Shoal → the edge of the [Ral'taka Expanse](locations/raltaka-expanse.md) is a crossing *between* systems. The Expanse itself is a Wildspace system (Season 2, Session 4). The Shoal is a charted rock-bank in the silver in between, not a sun-and-planets system.
+
+The Session 7 table line that they had entered "wild space" because there was something there is superseded. Silver still water, a sandbar that forgot the sea, a wreck whose air envelope "shouldn't still be up" — that's Astral Sea with this campaign's bubbles still on.

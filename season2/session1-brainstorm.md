@@ -110,7 +110,7 @@ Kept for reference and still usable.
 
 Each one points at Korran's past without giving it away.
 
-- **The *Star-Reaver* has visitors.** A ship pulls up beside the derelict in its toxic air envelope. Someone boards, walks to the spelljamming helm, and finds Captain Gloamcast's corpse... or finds the helm empty. They take the Star Chart. The players know that ship.
+- **The *Star-Reaver* has visitors.** A ship pulls up beside the derelict in its toxic air envelope. Someone boards, walks to the spelljamming helm, and finds Captain Gloambeard's corpse... or finds the helm empty. They take the Star Chart. The players know that ship.
 - **The Ral'taka Expanse.** A Hadozee on a floating island watches a squid-shaped silhouette on the horizon, the way their elders described the raid. Someone is following the old route.
 - **A survivor.** Somewhere in the Astral Sea, someone with an old *Star-Reaver* tattoo hears that "Driftblade" got out of Warden's Maw. *"So he's alive."* This doubles as the prison-revenge hook if they were also in the Maw.
 - **The plasmoid court.** Alkgleb reports his failure to the king, with Gelp standing beside the throne. The king isn't interested in chasing Pip. He wants something else, and he's sending people to the Rock of Bral. This keeps "no one urgently after them" true while still making the court matter.

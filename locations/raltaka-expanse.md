@@ -8,7 +8,7 @@
 
 A **Wildspace system**, a pocket within the Astral Sea (Nolan, Season 2 Session 4). A jungle of floating islands. Home of the Cloudjumper Tribe and other primal Hadozee tribes.
 
-**Easy to find; hard to travel.** The Expanse itself isn't difficult to locate. **Specific merchant routes within it are.** The route [Tino Fennetti](../npcs/tino-fennetti.md) bought from the Psurlons and sold to Varrow is one of those inner routes, not the way to find the Expanse. **The Split Current** is a fork in the warm gold stream **inside** the Expanse, on that inner route. It is not a second system. Varrow's office chart, now with Korran, labels it in Common. It is the **same stretch** of the Expanse as Korran's treasure map; he has not overlapped the two properly yet.
+**Easy to find; hard to travel.** The Expanse itself isn't difficult to locate. **Specific merchant routes within it are.** The route [Tino Fennetti](../npcs/tino-fennetti.md) bought from the Psurlons and sold to Varrow is one of those inner routes, not the way to find the Expanse. **The Split Current** is a fork in the warm gold stream **inside** the Expanse, on that inner route. It is not a second system. Varrow's office chart, now with Korran, labels it in Common. It is the **same stretch** of the Expanse as Korran's treasure map. Session 6: Lucy and Greenish overlapped them — same territories, not sequential maps. Halfway from Bral is the [Silver Shoal](silver-shoal.md). Two days Bral → Split Current. Both the Varrow job and the treasure sit that way **for now**.
 
 The plane had an **excessive amount of gold**. The Hadozee tribes respected that gold as part of nature and used it in crafts rather than as currency.
 
@@ -27,7 +27,7 @@ Korran holds a **complete treasure map** to the hoard the original *Star-Reaver*
 
 The map's real value is navigational: the Expanse is a maze of floating islands, and the map gives the **route through it** to where the gold resides. Without a route, the groves and the hoard are effectively unreachable even once a ship is in the system.
 
-The cipher is **Korran's late mother's birthday**, relayed through Tamenik's fever dream by [Captain Gloamcast](../npcs/gloamcast.md). Before the cipher, two symbols near the destination couldn't be understood. Korran would have needed to ask whoever wrote them. As of Session 7, he has made "a little progress" decoding the map with the cipher. **Whether the cipher unlocks those two symbols is undecided.**
+The cipher is **Korran's late mother's birthday**, relayed through Tamenik's fever dream by [Captain Gloambeard](../npcs/gloambeard.md). Before the cipher, two symbols near the destination couldn't be understood. As of Season 1 Session 7, he had made "a little progress" decoding the map with the cipher. **Session 6:** Lucy and Greenish identified an unread symbol as the **Split Current** — the heading for both the Varrow job and the hoard. Whether the other symbol is unlocked is still open.
 
 Per the captain: *"That treasure belongs to the crew of the Star-Reaver, and he's the only one left after this."*
 
@@ -68,3 +68,11 @@ At the end of the session, the party found a ***Varrow & Daughters, Fine Spices*
 - **Tino told them** he bought a route from the Psurlons and sold it, with the grower's mark, to Varrow. He meant to use it himself.
 - **Speak with Dead**, in the Psurlon's voice only: *"Through the gold. Follow the warm current, until the islands."* The Psurlon that ate Krysta knew that route (Nolan).
 - Korran pocketed Tino's **jar of gold-dusted peppers**, the same smell as home.
+
+### Session 6
+
+Lucy Helped Greenish compare Varrow's chart to the treasure map. Overlap of the same territories. Halfway pocket named [Silver Shoal](silver-shoal.md). Two days to the Split Current. Both jobs share that heading. They launched from Bral.
+
+### Session 7
+
+Greenish Int **20**: Split Current vs the Shoal, path to Varrow by memory, a stay-away landmark they must pass. They dropped out a mile outside the Silver Shoal. They have **not** reached the Split Current or the Expanse groves.

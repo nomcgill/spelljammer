@@ -22,7 +22,13 @@ Everything the notes name. Possession is tracked here. Each entry notes the seas
 
 **The Annex invoice** (Season 2, Session 4) — **76,225 gp, billed to the Fennetti family**. Director Tallyworth saw, through the cameras in the other rooms, that the party was impersonating Tino. Korran's Disguise Self did not fool the Annex. Not mentioned to Marfa in Session 5.
 
-**Varrow's Split Current chart** (found Season 2, Session 5) — [Korran](player-characters/korran-cloudjumper.md). Cheap folded merchant map, Common, gold current, islands, a fork labeled **the Split Current**. Same heading the head gave. It is the **same stretch** of the [Ral'taka Expanse](locations/raltaka-expanse.md) as his treasure map. He has **not** overlapped them or connected common features yet.
+**Varrow's Split Current chart** (found Season 2, Session 5) — [Korran](player-characters/korran-cloudjumper.md). Cheap folded merchant map, Common, gold current, islands, a fork labeled **the Split Current**. Same heading the head gave. It is the **same stretch** of the [Ral'taka Expanse](locations/raltaka-expanse.md) as his treasure map. **Session 6:** Lucy Helped Greenish; overlap of the same territories; unread symbol = Split Current. **Session 7:** Greenish Int 20 placed the fork vs the Shoal and a stay-away landmark they must pass.
+
+**Stone of Good Luck (Luckstone)** (found Season 2, Session 7) — a real 5e item. Cat-head agate from **[Dottie](npcs/dottie.md)'s** pillowcase (one emerald eye, the other empty). **[Lucy](player-characters/luckyluciano-ruth.md) has it.** Requires attunement. *While this polished agate is on your person, you gain a +1 bonus to ability checks and saving throws.* Not attuned at the table yet. That find is **all** the Luck spend bought — she **added** her Luck bonus to the Investigation roll; she did not reroll it. Lucy also took a pair of Dottie's **pants**.
+
+**5 gp from Lumen's backpack** (found Season 2, Session 7) — [Korran](player-characters/korran-cloudjumper.md). He has it.
+
+**Lumen's journals** (found Season 2, Session 7) — in [Lumen](npcs/lumen.md)'s room. Dense journals written in **Primordial** (Nolan). **Only [Korran](player-characters/korran-cloudjumper.md) looked**; he does not read Primordial, so they stayed unidentified at the table. Not said that anyone took them off the desk. Voyage log and crew observations in Common were also there; those went overboard with Lumen as far as the live books, except what Korran already read.
 
 **Unpaired Sending Stone** (found Season 2, Session 5) — [Luckyluciano](player-characters/luckyluciano-ruth.md). One of a pair, from a MISC crate in Varrow's warehouse. Korran screamed "mayday" twice into it; nobody was holding the other; the spell did not go. Where the other stone is is **undecided**. They cannot sell a singleton.
 

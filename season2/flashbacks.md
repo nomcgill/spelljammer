@@ -43,13 +43,13 @@ Prompts for Drew:
 
 **Other trigger options:**
 - **The smell of goldfleck pepper** at the spice house or the Pie Parlor. It smells like home.
-- **A Kenku mimicking a voice he knows,** for example his mother's, or Gloamcast's.
+- **A Kenku mimicking a voice he knows,** for example his mother's, or Gloambeard's.
 - **Gold leaf** on something in the Expanse.
 
 **Scene options:**
 - His mother, before the *Star-Reaver* came.
 - The day the pirates arrived.
-- Gloamcast at the helm, the captain who "always had a thing for" his mother.
+- Gloambeard at the helm, the captain who "always had a thing for" his mother.
 
 **Careful:** the crew killings and the Hadozee slave he killed are Korran's secrets. **Let Brad choose** what the flashback shows. A flashback the players watch can reveal things to the party, so ask Brad before the session whether this one is private or shared.
 

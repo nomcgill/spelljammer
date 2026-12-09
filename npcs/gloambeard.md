@@ -1,10 +1,10 @@
-# Captain Gloamcast
+# Captain Gloambeard
 
 **Appears in:** Season 1, Season 2 (in flashback)
 
 Old Hadozee. Former captain of the [*Star-Reaver*](../ships/star-reaver.md). Dead, and still moving the plot.
 
-*(Session 5's fever dream once called him "Aachen Eelson" — that name is discarded. Gloamcast is canon.)*
+*(Session 5's fever dream once called him "Aachen Eelson" — that name is discarded. Wiki used **Gloamcast** until Session 6; Brad locked **Gloambeard**. That is canon.)*
 
 ## Status
 
@@ -44,4 +44,8 @@ He appeared, younger and alive, in Korran's [flashback](../season2/session-notes
 - **The landing:** he glided down from the *Star-Reaver*, and his pirates went quiet.
 - **Korran's mother:** he looked at her for a long moment, then ordered: *"The gold. And any who'll fetch a price. Not her."*
 - **Korran:** when ten-year-old Korran ran out to protect her and bit one of his Hadozee, **there was no deal**. Nolan first narrated one, then retconned it. The pirates simply took Korran aboard the *Star-Reaver*.
-- **The mother:** Korran never saw her again. What Gloamcast's "not her" meant for her fate is `[unconfirmed]`.
+- **The mother:** Korran never saw her again. What Gloambeard's "not her" meant for her fate is `[unconfirmed]`.
+
+### Session 6
+
+Korran told the inner circle this is a personal vendetta / pirate story against **Gloambeard**, who raided the Cloudjumper tribe. Pip: he's dead. Korran: the treasure is still the goal. Brad locked the name **Gloambeard** at the table.

@@ -10,7 +10,7 @@ An ancient ship, converted into a **squid ship**, whose **hull was built from th
 
 ## History
 
-Under [Captain Gloamcast](../npcs/gloamcast.md), the *Star-Reaver* raided the [Ral'taka Expanse](../locations/raltaka-expanse.md) for its gold and took Hadozee slaves, Korran among them. Korran's flashback in Season 2, Session 3 showed the raid: the *Star-Reaver* hung over the canopy with **several other pirate ships**, and the pirates simply took ten-year-old Korran aboard. Korran earned the crew's respect by fighting and killing another Hadozee slave, was recruited into the pirate life, and took the name **Driftblade** for his brutal but swift fighting style.
+Under [Captain Gloambeard](../npcs/gloambeard.md), the *Star-Reaver* raided the [Ral'taka Expanse](../locations/raltaka-expanse.md) for its gold and took Hadozee slaves, Korran among them. Korran's flashback in Season 2, Session 3 showed the raid: the *Star-Reaver* hung over the canopy with **several other pirate ships**, and the pirates simply took ten-year-old Korran aboard. Korran earned the crew's respect by fighting and killing another Hadozee slave, was recruited into the pirate life, and took the name **Driftblade** for his brutal but swift fighting style.
 
 He went on several raids with them. Then he **betrayed and killed the entire original crew, one by one, as revenge for the plundering of his homeland**, and escaped without leaving a trace.
 
@@ -28,7 +28,7 @@ The captain died separately, of Blackstar Fever.
 
 Session 2. The Damselfly lurched to a halt beside it: a squid-style ship with its **front tentacles broken off and the stumps decayed**, sitting in a **toxic air envelope** larger than the party's own. A.R.I.A. confirmed the toxicity was evenly distributed and that anti-hazard precautions were pointless. Left unaddressed, the contamination would have made the party's own envelope increasingly toxic within hours.
 
-Abandoned — but Korran remembered it was still loaded with the magic items his old crew had plundered. The wreck sat in a **toxic air envelope** with an acidic green aura of ailment. [Captain Gloamcast](../npcs/gloamcast.md)'s **corpse sat at the spelljamming helm**.
+Abandoned — but Korran remembered it was still loaded with the magic items his old crew had plundered. The wreck sat in a **toxic air envelope** with an acidic green aura of ailment. [Captain Gloambeard](../npcs/gloambeard.md)'s **corpse sat at the spelljamming helm**.
 
 ### The loot
 

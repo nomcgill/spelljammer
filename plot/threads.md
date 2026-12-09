@@ -1,10 +1,10 @@
 # Plot Threads
 
-Every thread the campaign has opened, with its status as of Season 2, Session 5. Each thread is tagged with the season it opened in — `(S1)` for Season 1, `(after S1)` for threads raised between seasons, `(S2)` for Season 2. Sourced from [`season1/session-notes.md`](../season1/session-notes.md) and the [Spelljammer Adventure Ideas](https://docs.google.com/document/d/1qV2FOTgUu6EJ_Ki1f8F3XIHX3K64nYGXikZsHe_P-h8/edit) doc.
+Every thread the campaign has opened, with its status as of Season 2, Session 7. Each thread is tagged with the season it opened in — `(S1)` for Season 1, `(after S1)` for threads raised between seasons, `(S2)` for Season 2. Sourced from [`season1/session-notes.md`](../season1/session-notes.md) and the [Spelljammer Adventure Ideas](https://docs.google.com/document/d/1qV2FOTgUu6EJ_Ki1f8F3XIHX3K64nYGXikZsHe_P-h8/edit) doc.
 
 ## Open and pressing
 
-**Pip's revolution** `(S1)`. Now on the Rock of Bral, Pip plans to **gather allies and lead a revolution against his usurping brother, the plasmoid king**. Pip sees the brother as the usurper, even though it was Pip's own coup that failed. **Session 5:** Marfa's price is locked (Persuasion 22): a piece of the kingdom, a seat at court, a share of the Expanse haul, and a crewmate watching the books. She will fund a stealth insertion against the brother **if** they bring enough back.
+**Pip's revolution** `(S1)`. Now on the Rock of Bral, Pip plans to **gather allies and lead a revolution against his usurping brother, the plasmoid king**. Pip sees the brother as the usurper, even though it was Pip's own coup that failed. **Session 5:** Marfa's price is locked (Persuasion 22): a piece of the kingdom, a seat at court, a share of the Expanse haul, and a crewmate watching the books. She will fund a stealth insertion against the brother **if** they bring enough back. **Session 7:** that crewmate was [Lumen](../npcs/lumen.md). Pip knocked him out; Korran threw him overboard. The books are gone.
 
 **The Case of the Missing Stromboli** `(after S1)`. This began as Nicole's pitch: Babe Ruth's legendary Stromboli recipe has been stolen, all signs point to the rival **Joisey Jiffs**, and Lucy wants it back to prove herself to her father. Nicole's twist: *"What if the recipe was never meant to be stolen?"* Full pitch in [Luckyluciano's file](../player-characters/luckyluciano-ruth.md#pitch-the-case-of-the-missing-stromboli).
 - **Now live (Season 2, Session 1):** Marfa asked the party to help solve it. She says it **began at the corner table** of the [Bral flagship Pie Parlor](../locations/bral-pie-parlor.md).
@@ -28,7 +28,7 @@ Every thread the campaign has opened, with its status as of Season 2, Session 5.
 
 **The Damselfly left behind** `(S1)`. The party left the Damselfly, with A.R.I.A. offline aboard it, beside the plasmoid mothership so they could get away. What happens to it and A.R.I.A. now is open.
 
-**Korran's stolen ship** `(S1)`. Korran hijacked a Shrike out of the mothership's loading bay. The plasmoids may want it back. **Session 5:** Marfa says it **is registered**; paperwork at the helm looked legit; scry wiped. Still unnamed (Brad thinking). Dottie and Wrench aboard; Brownish Greenspot approaching for Matt. They have not launched. See [`ships/korrans-stolen-ship.md`](../ships/korrans-stolen-ship.md).
+**Korran's stolen ship** `(S1)`. Korran hijacked a Shrike out of the mothership's loading bay. The plasmoids may want it back. **Session 5:** registered; scry wiped. **Session 6:** named the ***Star Ripper***, launched from Bral toward the [Silver Shoal](../locations/silver-shoal.md). **Session 7:** a mile outside the Shoal; Lumen gone; a second ship just bumped them. See [`ships/korrans-stolen-ship.md`](../ships/korrans-stolen-ship.md).
 
 **The Ruth family, up close** `(S1)`. Marfa rescued the party in the *Slice Runner* and they owe her. How she got Lucy's impounded ship back is `[unconfirmed]`. Jetson lost the family's *DiceGunner*. **Grounded** if they ask (proud he took it, mad he didn't bring it back). Babe is **off Bral** as of Session 5 and probably doesn't know Lucy is back. Korran still hopes to make a pirate of Jetson; Lucy wants him in the family business.
 
@@ -40,7 +40,7 @@ Every thread the campaign has opened, with its status as of Season 2, Session 5.
 
 ## Open and slower-burning
 
-**Korran's treasure map** `(S1)`. He now holds both halves of a Thieves' Cant map to the hoard the original *Star-Reaver* crew took from his homeland, including Hadozee gold. The cipher is his late mother's birthday, relayed via Tamenik's dream. He has made "a little progress" decoding it. Two symbols near the destination remained unreadable. **Session 5:** Varrow's Split Current chart is the **same stretch** of the Expanse. He has not overlapped the maps or connected common features yet.
+**Korran's treasure map** `(S1)`. He now holds both halves of a Thieves' Cant map to the hoard the original *Star-Reaver* crew took from his homeland, including Hadozee gold. The cipher is his late mother's birthday, relayed via Tamenik's dream. **Session 6:** Lucy Helped Greenish. Same territories. An unread symbol is the **Split Current** — both jobs. Halfway pocket named **Silver Shoal**. Map stays with Korran, **off Lumen's books**. Inner circle (not Lumen) has seen it. Varrow first, then the hoard. **Session 7:** Greenish Int 20 — Split Current vs Shoal, path to Varrow by memory, a stay-away landmark they must pass (tree doodle). Lumen is gone, so "off the books" is now "no books."
 
 **The Ral'taka Expanse** `(S1)`. Korran's home — a Wildspace system of floating islands, rich in gold that the tribes treated as part of nature. **Easy to find; the merchant routes inside it are not.** Tino sold one of those routes to Varrow. The head gave, in the Psurlon's voice: *"Through the gold. Follow the warm current, until the islands."* Varrow's chart labels the fork **the Split Current**. Korran has that paper.
 

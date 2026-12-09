@@ -1,6 +1,6 @@
 # Season 2, Session 5: Plan
 
-**Played Monday, November 9, 2026.** What happened is in [`session-notes.md`](session-notes.md#session-5). They did **not** launch. Lucy and Pip long-rested; Korran is vetting crew. Brownish Greenspot approaching for Matt (Session 5 table: Skipper).
+**Played Monday, November 9, 2026.** What happened is in [`session-notes.md`](session-notes.md#session-5). They did **not** launch. Lucy and Pip long-rested; Korran is vetting crew. Greenish Brownspot approaching for Matt (Session 5 table: Skipper). Planning sometimes called him Brownish Greenspot; Session 6 table used **Greenish**.
 
 The run sheet for Session 5, in table order. **Where it starts:** inside the dark [Varrow & Daughters warehouse](../locations/varrow-warehouse.md), a machine grinding around a corner. **Where it ends** (Nolan): the party **sets off** from the Rock of Bral in Korran's Shrike, with Marfa's crew of 6 already aboard.
 

@@ -96,6 +96,11 @@ The front line, and the reason the enemy can find them.
   - **The warehouse:** tasted hamster feed, spat it out, guarded the door. Took **25 thunder** from the office glyph. Helped Korran search.
   - **Marfa:** Persuasion **22**. Deal locked: she gets a piece of the kingdom, a seat at court, a share of the Expanse haul, and a crewmate watching. She will fund a stealth insertion against his brother if they bring enough back. He asked what's in it for him, then pitched assassination over a 100,000-slime army.
   - **Long rest** at Lucy's townhome.
+- **Session 6.**
+  - Sleepover: middle child, nanny, **no mother**, sister Phillis and brother both suck. Joke about overthrowing Korran: **not yet**.
+  - **War Master.** Pressed Korran on the cut and on Gloambeard being dead. Home planet is somewhere in the Expanse (from his memory). 10 gp in his chest.
+- **Session 7.**
+  - **Knocked Lumen unconscious** (initiative, warhammer). Korran threw him off; Lumen is **dead**. Second thoughts after. Munitions Investigation fail. Slurped sugar-glazed herring pie off penguin wings. Unarmed **nat 20** as a maul-fist, wreck hatch exploded — **one-off** for the door. On the wreck with Lucy and Greenish at the cliffhanger. Marfa's "crewmate watching the books" is gone because of him.
 
 ## Threads on him
 

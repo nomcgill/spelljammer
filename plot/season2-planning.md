@@ -78,6 +78,10 @@ Check here first when looking for inspiration. These are Nolan's own unused idea
 
 **Decided for Session 5:** **warehouse → rest → board the Shrike and set off.** **What actually played:** warehouse, Marfa/Pip's deal anyway, Lucy and Pip long rest, Korran vetting crew. **No launch.** The run sheet is [`season2/session5-plan.md`](../season2/session5-plan.md). Log in [`season2/session-notes.md`](../season2/session-notes.md#session-5).
 
+**Decided for Session 6:** crew, charts, launch as the ***Star Ripper***. No wreck. Log in [`season2/session-notes.md`](../season2/session-notes.md#session-6).
+
+**Decided for Session 7:** already in hyperspeed, day one. First stop is the Silver Shoal: wreck, stranded astral elf, pirates, **combat**. **What actually played:** day one, Lumen overboard, drop-out a mile outside the Shoal, wreck boarded, elf at 0 HP, second ship bumping. **No pirate fight.** Level 8 not heard. Log in [`season2/session-notes.md`](../season2/session-notes.md#session-7).
+
 **Decided after Session 4 (Nolan):**
 - The **Ral'taka Expanse** is easy to find. The **merchant routes within it** are not. That is what Tino sold.
 - **76,225 gp** is billed to the **Fennetti family**. Korran's Tino disguise didn't fool the other cameras.
@@ -97,13 +101,14 @@ Check here first when looking for inspiration. These are Nolan's own unused idea
 - **Jetson and the *DiceGunner*** (Nolan, Session 4; Session 5): the repercussion is **Bugsy grounding him**. Not mad he took the family ship — her brave boy. Mad he didn't bring it back. Not said at the table. If they ask or check, he's grounded. Korran wants to recruit him anyway.
 - **Jetson's future** (Brad and Nolan, Session 4): Korran secretly hopes to turn him into a pirate someday. That could **pair with or conflict with** Lucy introducing him to the family crime business.
 - **Varrow's face** (Session 5): **astral elf, blonde**, photo with **four daughters**, gold pepper-leaf pin, Elvish plate. They left the photo. Roger's yellow-haired office visitor is always Varrow.
-- **Matt / Brownish Greenspot** (Session 5 ended): approaching the ship. Stub: [`player-characters/brownish-greenspot.md`](../player-characters/brownish-greenspot.md). Session 5 table called him Skipper. Leave him for Matt. Do not NPC him. Sheet still waiting. Session 6: he stays because sailing masters willing to work with the Ruths are rare, and he is the only one of those available this week. Run sheet: [`season2/session6-plan.md`](../season2/session6-plan.md).
+- **Matt / Greenish Brownspot:** played Session 6 **ill**, Session 7 **recovered**. Sheet: [`player-characters/greenish-brownspot.md`](../player-characters/greenish-brownspot.md). **Grung** Ranger 5 (Hunter) / Cleric 2. Do not NPC him. Wife **Ellanormous Brownspot**. "Skipper" was an OOC joke, not a slur.
 - **Unpaired Sending Stone:** Lucy has one. Korran used it; nobody on the other end. Where the other is is undecided.
-- **Ship's name:** *Star Cleaver*. Imposter syndrome. **Brad and Korran sit on it.** Do not announce at the table.
-- **Ex-Star-Reaver crewmate** (Brad, before Session 6): later in the voyage, not this batch. Useful for Gloamcast's hoard; maybe loyal to Korran, maybe a knife. FOIL. Brad said "Gloambeard"; wiki stays **Gloamcast**.
-- **Korran's exhaustion:** on by the Session 6 Lumen/triplet montage. Insight at disadvantage; both checks **5**. Narrate groggy; do not name it unless asked. Live Brownish interview first; montage after.
-- **Ruth-ship crew are not straight** (Nolan to Brad, locked): they kinda all have a criminal background. Anyone willing to work on a Ruth ship is probably not on the straight and narrow. Charisma and greed; buy, scare, cut them in; not automatic. **Dottie:** thirty years family decks, cargo that never hits a registry, watches paid in hush. **Penguins:** pie-credit and a cut of whatever the ship happens to acquire — spoils, not payroll. Brownish: general rule only; Matt fills in. See [`season2/session6-plan.md`](../season2/session6-plan.md).
-- **Session 6 first stop (draft):** not the Split Current. Halfway wreck — Trapped Traveler + a small pirate boarding. Auto-exit hyperspeed. See the run sheet.
+- **Ship's name:** ***Star Ripper*** (Brad, after Session 6).
+- **Ex-Star-Reaver crewmate** (Brad, before Session 6): later in the voyage, not this batch. Useful for Gloambeard's hoard; maybe loyal to Korran, maybe a knife. FOIL.
+- **Korran's exhaustion:** **2024**, −1 per level, **1** at the start of Session 7. He **long-rested** during day one. **0** after (Nolan).
+- **Ruth-ship crew are not straight** (Nolan to Brad, locked): they kinda all have a criminal background. Anyone willing to work on a Ruth ship is probably not on the straight and narrow. Charisma and greed; buy, scare, cut them in; not automatic. **Dottie:** thirty years family decks, cargo that never hits a registry, watches paid in hush. **Penguins:** pie-credit and a cut of whatever the ship happens to acquire — spoils, not payroll. Greenish: mutiny / SpongeBob shanty / Ellanormous.
+- **Session 7 played:** wreck a mile outside the [Silver Shoal](../locations/silver-shoal.md) in the **Astral Sea**, elf at 0 HP (might be an illusion), second ship is **pirates** (sneak approach). Lumen **dead**. No pirate initiative. Level 8 postponed until after Session 8 / when the encounters wrap. Log: [`season2/session-notes.md`](../season2/session-notes.md#session-7).
+- **Treasure is on the table:** Korran told the inner circle (not Lumen) about the planet of treasure / Gloambeard vendetta. Off the books. Varrow first. Cuts not locked. Dottie is not reporting to Babe; she knows listening to Korran could be a fortune more than Marfa's contract.
 
 ~~Lucy promising regular donations to the temple of Mastercat in the Ruths' name.~~ *(Drop: said at the table in Session 4; Nolan is not pursuing it.)*
 
@@ -120,7 +125,7 @@ The original ideas for his exit after the party reached the Rock of Bral. The **
 1. **He went home to Freelin Corporation.** Kirrak is still off aboard the plasmoid mothership, so Tamenik walks into the family company while its CEO is away. Kirrak eventually comes home to find his uncle back in the building. This gives a clean, happy exit, and a funny offscreen consequence you can mention later.
 2. **He stayed on Bral as a drummer.** He's playing in the Low City, finally allowed to be annoying with his drums. The party can bump into him as a cameo, or he can pass along rumours.
 3. **"At least, he thinks he is."** Lifting the curse made him **scryable** for the first time. Within days, someone found him: the Iron Annex's unnamed "boss," Kirrak, or someone else. He's simply gone. If you don't want a rescue mission, the party only learns about it later, and he's fine.
-4. **The curse moved on instead of ending.** Blackstar Fever "passed" to him from Captain Gloamcast. The shell curse might pass too. If Remove Curse pushed it onto someone else, the obvious candidate is **Korran**, which ties into the Gloamcast and *Star-Reaver* story. That PC becomes unscryable and doesn't know why yet. Talk to Brad first.
+4. **The curse moved on instead of ending.** Blackstar Fever "passed" to him from Captain Gloambeard. The shell curse might pass too. If Remove Curse pushed it onto someone else, the obvious candidate is **Korran**, which ties into the Gloambeard and *Star-Reaver* story. That PC becomes unscryable and doesn't know why yet. Talk to Brad first.
 5. **He signed on with another crew** and sends the occasional letter or Sending. This is the lowest-maintenance option.
 
 ## The common motivator
@@ -158,12 +163,12 @@ This is the weakest on its own, but good as reinforcement for A or B.
 
 Everything here is already canon, so the season can build on it:
 
-- **The secret.** He killed the original *Star-Reaver* crew one by one. The party doesn't know. Gloamcast called him "the only one left" and appeared not to know either. **Decide with Brad privately** how and when this comes out.
+- **The secret.** He killed the original *Star-Reaver* crew one by one. The party doesn't know. Gloambeard called him "the only one left" and appeared not to know either. **Decide with Brad privately** how and when this comes out.
 - **His start with the crew.** He earned the pirates' respect by **killing another Hadozee slave**. That's a second buried sin, and this one is against his own people.
 - **Old enemies.** Per his backstory, some original or partnered crews may still be alive and want him dead.
 - **The map.** He has both halves and the cipher is his mother's birthday, but it's only partly decoded. Two symbols near the destination were unreadable.
 - **The *Star-Reaver*.** Its location is unknown. The Spelljamming Helm, the Star Chart of the Lost Spheres and the Void Crystal Focus are still aboard, and the **Star Chart helps navigate the Ral'taka Expanse**.
-- **Gloamcast loved Korran's mother.**
+- **Gloambeard loved Korran's mother.**
 - **Korran's stolen ship** came from the plasmoid fleet, and its details are still to be decided.
 
 ## Twist ideas
@@ -172,8 +177,8 @@ Brainstorm only. Check the Korran twists with Brad first, since they rewrite his
 
 - **A survivor of the purge.** Someone from the original *Star-Reaver* crew lived, knows what Korran did, and wants the hoard, Korran, or both. They might have been in Warden's Maw the whole time, which ties into the prison-revenge hook.
 - **The slave Korran killed had family.** Someone from the Ral'taka tribes knows how "Driftblade" earned his place.
-- **Gloamcast and Korran's mother.** Gloamcast said "I always had a thing for her." That could be more than a crush. If it went as far as Gloamcast being Korran's father, that is a huge rewrite, and Brad would have to agree to it.
-- **The gold is cursed.** Gloamcast said Blackstar Fever is "more so a curse than a poison or a disease." What if it's the curse on whoever plundered the Expanse? That would explain why Gloamcast had it, and why Tamenik caught it near the *Star-Reaver*.
+- **Gloambeard and Korran's mother.** Gloambeard said "I always had a thing for her." That could be more than a crush. If it went as far as Gloambeard being Korran's father, that is a huge rewrite, and Brad would have to agree to it.
+- **The gold is cursed.** Gloambeard said Blackstar Fever is "more so a curse than a poison or a disease." What if it's the curse on whoever plundered the Expanse? That would explain why Gloambeard had it, and why Tamenik caught it near the *Star-Reaver*.
 - **The Iron Annex's "boss" is from Korran's past**, perhaps a captain from one of the partnered crews. Whoever it is knew within hours that Tamenik couldn't be scried and that Pip could be.
 - **Someone else wants the hoard.** It could be Pip's brother's court (Gelp, Alkgleb), which would let Pip's plot collide with Korran's. It could be the **Joisey Jiffs**, which would bring in Lucy's plot.
 - **The hoard isn't just gold.** Something sacred to the Hadozee is in it, which changes what Korran owes his people.

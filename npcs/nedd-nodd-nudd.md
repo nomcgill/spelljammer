@@ -1,6 +1,6 @@
 # Nedd, Nodd, and Nudd
 
-**Appears in:** Season 2 (draft, Session 5)
+**Appears in:** Season 2 (Session 6)
 
 **Dohwar** steward triplets on [Korran's stolen Shrike](../ships/korrans-stolen-ship.md). Penguin-merchants. Not in 5e *Spelljammer: Adventures in Space* — 2nd-edition Spelljammer. Nolan is keeping them as table color.
 
@@ -8,7 +8,7 @@ Identical tuxedos and oilskins. They usually work in pairs, so a triad is alread
 
 ## Status
 
-Waiting aboard the Shrike. [Marfa](marfa-ruth.md) promised [Korran](../player-characters/korran-cloudjumper.md) a **crew of 6**. After [Dottie](dottie.md), [Wrench](rocco-wrench.md), and [Lumen](lumen.md), she still needed **two jobs**: cook, and someone for the hold. The triplets would not split. They sold themselves as **three for the price of two** so they could all get on the ship. Marfa paid five wages and delivered six people. [Brownish Greenspot](../player-characters/brownish-greenspot.md) is a seventh, not one of the six: Marfa's navigator, her condition of the voyage.
+Aboard the Shrike, underway. [Marfa](marfa-ruth.md) promised [Korran](../player-characters/korran-cloudjumper.md) a **crew of 6**. After [Dottie](dottie.md), [Wrench](rocco-wrench.md), and [Lumen](lumen.md), she still needed **two jobs**: cook, and someone for the hold. The triplets would not split. They sold themselves as **three for the price of two** so they could all get on the ship. Marfa paid five wages and delivered six people. [Greenish Brownspot](../player-characters/greenish-brownspot.md) is a seventh, not one of the six: Marfa's navigator, her condition of the voyage.
 
 **Job:** stewards. Cargo, galley, stores. They cook, they stow, they nod at a price. Lumen counts; they haul. A Shrike is small, but somebody still has to feed the crew and sit the hold. Dottie does not cook. Wrench does not cook. Lumen does not cook.
 
@@ -40,6 +40,10 @@ character portrait of three identical penguin people standing in a row, short, o
 
 Did **not** appear. Still expected aboard.
 
-### Session 6 (pre-rolled, not played yet)
+### Session 6
 
-Montage interview as one NPC. They do not speak. Nods and shakes only. Dottie or Lumen can fill in three-for-two, cook and hold, pie-credit. Korran Insight **5** vs DC 13, fail (disadvantage, groggy). He cannot tell if they are loyal, a scam, or even listening. They stay. He still needs a cook.
+Montage at the hatch. They do not speak. Nods, looks, a wing high-five. Dottie: galley and hold, three-for-two, pie-credit and a cut of whatever they acquire. Korran Insight **5** vs DC 13, fail. He cannot tell if they are loyal, a scam, or even listening. They waddle to the galley. Pots and pans. Fish cooking during the tour. They stay.
+
+### Session 7
+
+First meal: **sugar-glazed herring pie**, six plates, silent delivery to Korran, Lucy (helm chart table), Dottie, and Pip (who slurped plates off their wings). They stacked **three tiny bunks** in a one-person cabin from cargo scrap. They heard the Lumen racket; they did not speak.

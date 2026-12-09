@@ -56,7 +56,7 @@ Then play out **what Korran did when the ship came** as a short scene. **The sec
 **Beats to offer Brad, roughly in order:**
 1. **Getting down from the tree.** The drums are going and the shadow is over everything. *Do you glide down, climb, or stay hidden up there?* (Hadozee can glide, so a boy might leap.)
 2. **Finding his mother.** She's calling his name. *Where is she, and what is she doing: gathering children, grabbing a weapon, hiding the gold?* Then: *What does she tell you to do?* Whether he obeys is the heart of the scene.
-3. **The pirates land, and Gloamcast** *(scripted; read it)*:
+3. **The pirates land, and Gloambeard** *(scripted; read it)*:
 
    > The ship doesn't land. It *hangs* there above the canopy, close enough that you can see the bone of its hull, yellow and pitted, and the tentacles trailing beneath it like a jellyfish's. Ropes come down. Then nets. Then men, sliding down the ropes, landing hard in the clearing with weapons already out.
    >
@@ -70,7 +70,7 @@ Then play out **what Korran did when the ship came** as a short scene. **The sec
    >
    > Your mother looks back at him. She doesn't lower her eyes.
    >
-   > *"Captain Gloamcast,"* one of the pirates calls. *"Orders?"*
+   > *"Captain Gloambeard,"* one of the pirates calls. *"Orders?"*
    >
    > He doesn't look away from her when he answers. *"The gold. And any who'll fetch a price."* A beat. *"Not her."*
 
@@ -83,7 +83,7 @@ Then play out **what Korran did when the ship came** as a short scene. **The sec
 **The final prompt for Brad:**
 - *"Did you ever see your mother again?"*
 
-**Don't decide** what happened to his mother. The wiki only knows she's "late," and that Gloamcast loved her. Brad's answer to the final prompt is the canon.
+**Don't decide** what happened to his mother. The wiki only knows she's "late," and that Gloambeard loved her. Brad's answer to the final prompt is the canon.
 
 **Cut back:** in the present, in the dark, **the Kenku mimics a voice calling Korran's name.** Whether it's his mother's voice is Brad's call.
 

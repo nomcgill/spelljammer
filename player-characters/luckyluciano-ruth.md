@@ -118,6 +118,11 @@ The party's face and closer — the one whose name opens doors.
   - **The warehouse:** Speak with Animals on [Roger](../npcs/roger.md) (Animal Handling 16). Took **0** from the thunder glyph. Identified the Sending Stone (Arcana). **She keeps the stone.** Brought the torn Stromboli card to Marfa; Nolan thinks she still has it (`[unconfirmed]`).
   - **Marfa:** got the job — bring the grower's mark back. Heard Pip's deal close on a 22.
   - **Long rest** at the family townhome with Pip. Babe is not on Bral.
+- **Session 6.**
+  - Bedroom, face mask, therapist-notes on Pip. Morning: Marfa, 10 gp parking, get the mark back.
+  - **First mate** and **helm, first shift** (Korran asked; she agreed). Helped compare maps. Named **[Silver Shoal](../locations/silver-shoal.md)**. Identified an unread symbol as the Split Current. Wants **40%** of the treasure. Told Dottie she'd pigeon Babe; Dottie did not mail it. Treasure map stays with Korran; she has seen it. Prestidigitation on Greenish did not stick.
+- **Session 7.**
+  - Asked Greenish to split the helm so she could tan. Helm is soundproof; she missed the Lumen hit. Insight **5**; Dottie told her anyway. Deception **18** to empty Dottie and Wrench's room. Took Dottie's **Stone of Good Luck (Luckstone)** (cat-head agate; attunement required; not attuned yet) and a pair of **pants**. Luck **added** to Investigation, not a reroll; the stone is what that roll got. Religion **16** at the table (maybe Mastercat). Perception **18** on drop-out. Cast **Jump** on the boarding party. Boarded the wreck with Pip and Greenish. Mentioned standing Tilptek up (hook already dropped).
 
 ## Threads on her
 

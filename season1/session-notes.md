@@ -166,7 +166,7 @@ At the hub — CARGO LIST PAGE, along with complications. *(Linked doc is privat
 
 ### Before the recap: Tamenik's dream
 
-Captain Gloamcast of the *Star-Reaver*:
+Captain Gloambeard of the *Star-Reaver*:
 
 - "I was the last one with this fever. Thought it might die with me. But seems you got it next. It's more so a curse than a poison or a disease."
 - "You're gonna need a Greater Restoration or some voidfish eggs. Otherwise you'll be a goner in less than a week."

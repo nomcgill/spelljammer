@@ -5,7 +5,7 @@
 Tortle Bard 7 — level 7. Campaign: The Next Jump.
 
 - **Sheet:** [D&D Beyond character 143827022](https://www.dndbeyond.com/characters/143827022)
-- **Player:** Matt — Tamenik left in Season 2, Session 1 (home to Freelin Corporation while Kirrak is still away; see [Season 2 planning](../plot/season2-planning.md#what-happened-to-tamenik)). Matt returns Session 6 as [Brownish Greenspot](brownish-greenspot.md).
+- **Player:** Matt — Tamenik left in Season 2, Session 1 (home to Freelin Corporation while Kirrak is still away; see [Season 2 planning](../plot/season2-planning.md#what-happened-to-tamenik)). Matt returns Session 6 as [Greenish Brownspot](greenish-brownspot.md).
 - **Backstory doc:** [Tamenik Freelin's Backstory](https://docs.google.com/document/d/1Jjmx7FivNkDcAZXhH6CFk2tiK_tCeaJrlqrhyYjpwxI/edit) (one paragraph)
 
 ## Combat basics
@@ -60,7 +60,7 @@ The party's senses and their supernatural switchboard. Sick or unconscious for a
 
 - **Session 2.** Noted as having "a minor disease."
 - **Session 3.** It becomes **Blackstar Fever** — black veins appearing beneath the skin, glowing faintly. He goes unconscious, with nightmares. Mechanically it gave him **disadvantage on Wisdom and Intelligence checks and saves**, and he had less than a week to live.
-- **Session 5.** The fever dream. He meets [Captain Gloamcast](../npcs/gloamcast.md) at the *Star-Reaver*'s spelljamming helm, and comes back with three things: that the fever is a **curse rather than a disease**, that he needs Greater Restoration or voidfish eggs within the week, and that [Korran](korran-cloudjumper.md) has been reading his treasure map wrong — the Thieves' Cant cipher is **Korran's late mother's birthday**. He relays it.
+- **Session 5.** The fever dream. He meets [Captain Gloambeard](../npcs/gloambeard.md) at the *Star-Reaver*'s spelljamming helm, and comes back with three things: that the fever is a **curse rather than a disease**, that he needs Greater Restoration or voidfish eggs within the week, and that [Korran](korran-cloudjumper.md) has been reading his treasure map wrong — the Thieves' Cant cipher is **Korran's late mother's birthday**. He relays it.
 - Woken by [Jetson](../npcs/jetson.md) screaming in his face to an empty ship with five Psurlons spelling their way in. He **Feared** them off.
 - **Session 6.** [Megan Forthfang](../npcs/megan-forthfang.md) — a **high-level paladin** — cast **Greater Restoration** and **cured the Blackstar Fever.** (Not the Chwinga, not Charm of Ruin.)
 - **Session 7.** Opened a bedroom door mid-boarding and found someone who "has not been there and is a surprise" — per Nolan's prep, [the Chwinga](../npcs/chwinga.md).

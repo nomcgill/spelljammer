@@ -29,3 +29,7 @@ character portrait bust of a hippo-headed man, grease in the folds of his neck, 
 ### Session 5
 
 Walked up greasy, wrench in hand, talking to no one. Met Korran at the helm. Insight 18: keeps to himself, thrown by the Ruth question, no specific reason he lied. Korran let him stay.
+
+### Session 7
+
+Nobody checked on him during day one. Talked to the hyperspace drive (third check in twenty minutes), tapped a wrench on the system screens, napped before drop-out. Not told about Lumen on camera. Korran also remembered a **minotaur engineer named Wrench** on the *Star-Reaver* who used to belt Greenish's shanty — a different Wrench.

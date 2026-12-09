@@ -28,7 +28,7 @@ Spelljammer ships automatically exit hyperspeed when they encounter a planet or 
 
 Something followed you into the next jump. A Feyr—a tentacled horror that feeds quietly on strong emotions. To minimize the chance of harm to itself, it prefers to devour the nightmares of other creatures while they sleep. Luckyluciano burned half your rations trying to kill it.
 
-And then Tamenik began to glow — black veins under his shell, a fever that was not a fever. Blackstar Fever. A curse. He slipped into unconsciousness, and into a dream where an old Hadozee captain sat at a spelljamming helm and told him two things: that he had a week to live without a spell of Greater Restoration or voidfish eggs… and also that Korran's treasure map was encrypted by the cipher of Korran's late mother's birthday. The captain had loved her. His name was Gloamcast. He was the one whose corpse had sat at the helm of the _Star-Reaver_.
+And then Tamenik began to glow — black veins under his shell, a fever that was not a fever. Blackstar Fever. A curse. He slipped into unconsciousness, and into a dream where an old Hadozee captain sat at a spelljamming helm and told him two things: that he had a week to live without a spell of Greater Restoration or voidfish eggs… and also that Korran's treasure map was encrypted by the cipher of Korran's late mother's birthday. The captain had loved her. His name was Gloambeard. He was the one whose corpse had sat at the helm of the _Star-Reaver_.
 
 To find solutions for your two sick shipmates, you went looking for a nearby Psurlon civilization in the hollowed remains of a dead god. A.R.I.A. gave you three coordinates. The first was not a dead god.
 

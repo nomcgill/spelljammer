@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Session 7 — desktop run sheet</title>
+<style>
+  :root {
+    --bg: #12110e;
+    --panel: #1a1814;
+    --card: #22201b;
+    --ink: #f3efe6;
+    --muted: #b7b0a3;
+    --read: #1f2a22;
+    --read-edge: #c9a227;
+    --read-ink: #f7f1d8;
+    --accent: #e8c547;
+    --warn: #e07a5f;
+    --line: #2e2b25;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font: 17px/1.45 system-ui, Segoe UI, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+  }
+  .shell {
+    display: grid;
+    grid-template-columns: 15rem minmax(0, 1fr);
+    min-height: 100vh;
+  }
+  aside {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: auto;
+    background: #0d0c0a;
+    border-right: 1px solid var(--line);
+    padding: 1rem .85rem 2rem;
+  }
+  aside h1 {
+    font-size: .95rem;
+    margin: 0 0 .7rem;
+    color: var(--accent);
+    letter-spacing: .02em;
+  }
+  aside a {
+    display: block;
+    color: var(--ink);
+    text-decoration: none;
+    padding: .32rem .45rem;
+    border-radius: .35rem;
+    font-size: .88rem;
+  }
+  aside a:hover, aside a:focus { background: #2a2722; }
+  .cheat {
+    margin-top: 1.1rem;
+    padding-top: .9rem;
+    border-top: 1px solid var(--line);
+    font-size: .82rem;
+    color: var(--muted);
+  }
+  .cheat strong { color: var(--warn); }
+  .cheat p { margin: .35rem 0; }
+  main { padding: 1.25rem 1.6rem 3.5rem; max-width: 78rem; }
+  h2 { font-size: 1.28rem; margin: 1.7rem 0 .6rem; color: var(--accent); }
+  h3 { font-size: 1.05rem; margin: 1.1rem 0 .4rem; }
+  p, li { margin: .38rem 0; }
+  ul, ol { padding-left: 1.2rem; }
+  strong { color: #fff; }
+  .note { color: var(--muted); }
+  .warn { color: var(--warn); font-weight: 700; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: .7rem; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: .65rem; }
+  @media (max-width: 1100px) {
+    .shell { grid-template-columns: 1fr; }
+    aside { position: relative; height: auto; }
+    .grid-4, .grid-3 { grid-template-columns: 1fr 1fr; }
+    .grid-2 { grid-template-columns: 1fr; }
+  }
+  .card {
+    background: var(--card);
+    border-radius: .55rem;
+    padding: .75rem .85rem;
+    margin: .55rem 0;
+  }
+  .who .name { font-weight: 800; }
+  .who .meta { color: var(--muted); font-size: .88rem; }
+  .read {
+    background: var(--read);
+    border-left: 6px solid var(--read-edge);
+    color: var(--read-ink);
+    padding: .85rem 1rem;
+    margin: .7rem 0 1rem;
+    border-radius: 0 .5rem .5rem 0;
+    font-size: 1.08rem;
+    line-height: 1.5;
+  }
+  .read::before {
+    content: "READ";
+    display: block;
+    font-size: .68rem;
+    font-weight: 800;
+    letter-spacing: .14em;
+    color: var(--read-edge);
+    margin-bottom: .4rem;
+  }
+  .read p { margin: .45rem 0; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: .95rem;
+  }
+  th, td {
+    text-align: left;
+    padding: .4rem .5rem;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+  th { color: var(--accent); font-weight: 700; }
+  label.check { display: block; padding: .15rem 0; cursor: pointer; }
+  label.check input { margin-right: .4rem; }
+  .pick { border: 1px solid #5a4a22; background: #241f14; }
+</style>
+</head>
+<body>
+<div class="shell">
+<aside>
+  <h1>Session 7</h1>
+  <a href="#last">Last session</a>
+  <a href="#table-recap">Table recap</a>
+  <a href="#tonight">Tonight</a>
+  <a href="#crew">Crew</a>
+  <a href="#day1">Day 1</a>
+  <a href="#menu">Menu</a>
+  <a href="#npcs">NPC reads</a>
+  <a href="#shoal">Shoal / wreck</a>
+  <a href="#why-look">Why look</a>
+  <a href="#fight">Fight</a>
+  <a href="#end">Wrap</a>
+  <div class="cheat">
+    <p><strong>Do not voice Greenish.</strong></p>
+    <p>Do not voice the penguins.</p>
+    <p>Lucy on helm. Empty chair = ship stops.</p>
+    <p>Korran: exhaustion 1 (−1 d20). Do not auto-clear.</p>
+    <p>Not on the Shoal. Mile of void. Wreck in that mile.</p>
+    <p>Elf is in danger. Not Varrow.</p>
+    <p>Lumen does not know about the treasure.</p>
+    <p>End in combat if you can. Level 8 at wrap.</p>
+  </div>
+</aside>
+
+<main>
+<h2 id="last">Last session (plain)</h2>
+<p class="note">Monday, Nov 30. About two hours. No fight. They never reached the Shoal.</p>
+<div class="card">
+<p>Lucy and Pip slept at the townhome. Korran did not. He is still exhausted.</p>
+<p>In the morning Marfa sent them off: get the grower’s mark back from Varrow so the family can still sell stromboli at normal price. Ten gold each for parking. Food aboard, a cut of the haul. Lucy asked if she should kill Varrow. Marfa: whatever gets it done. On the walk, Lucy and Pip joked about taking the ship from Korran. Not yet.</p>
+<p>At the docks the navigator showed up sick — Greenish Brownspot, fermented asteroid oyster. He went to the cabin furthest from the helm and stayed there. Dottie said he’s the only sailing master who would work a Ruth ship on short notice. There was no real interview. Matt played him ill: croaks, charades, pointing.</p>
+<p>Lumen came aboard (small autognome, books, never-changing smile). Marfa requires him. Three silent penguin cooks too: Nedd, Nodd, and Nudd. Pie-credit plus a cut of spoils. They do not talk.</p>
+<p>Korran named the ship the <em>Star Ripper</em>. Lucy is first mate and is sitting the helm. Pip is War Master. Inner circle: Korran, Lucy, Pip, Greenish, Dottie. Lumen is not in it.</p>
+<p>They met in Greenish’s cabin with the charts. The maps cover the same stretch, not two different trips. Halfway pocket is the Silver Shoal. Two days to the Split Current. That heading works for both the Varrow job and Korran’s treasure, for now. Korran wants Varrow first. Treasure map stays with him. Off Lumen’s books. Personal thing against Gloambeard, who raided the Cloudjumper tribe. Pip pointed out Gloambeard is already dead. Korran still wants the hoard.</p>
+<p>Cuts got messy and were not locked. Lucy wanted 40%. Pip 10%. Then thirds. Then five ways. Greenish raised a hand. Dottie said Marfa offered her 10,000. That was a lie; the real number is lower. Korran talked about her as a liability. She left scared. Lucy wanted a letter to Babe. Dottie is not leaving the ship, and she is not reporting to Babe.</p>
+<p>Tour talk only: three ballistae, 20 bolts, load / aim / fire, nobody attuned. Ship does not need fuel. 3 mmph. Helm needs a spellcaster or the ship sits there.</p>
+<p>They cast off. Bral got small. That’s where you stopped. Next up is day one already in hyperspeed, heading for that Shoal.</p>
+</div>
+
+<h2 id="table-recap">Table recap</h2>
+<div class="read">
+<p>Previously: you left the Rock of Bral on the <em>Star Ripper</em>. First stop is the Silver Shoal — halfway, Korran’s call. The Split Current is still a day past that, and it is the heading for both the Ruth job and the other chart. Lucy is on the helm. Greenish is in his cabin. Lumen is writing. The penguins are cooking. Nobody has fired a ballista.</p>
+</div>
+
+<h2 id="tonight">Tonight</h2>
+<div class="card">
+<p><strong>Pickup:</strong> already in hyperspeed, day one. They have not arrived yet.</p>
+<p><strong>Why they stop (not fuel):</strong> the Shoal is a charted rock-bank. You do not punch it at 3 mmph. Going around loses the heading both maps are using. Korran will not skip the only named blank after a failed match. Drop out a mile short, look, pick a lane.</p>
+<p><strong>Close:</strong> they can see the Shoal about a mile ahead. They are not on it. A wreck sits in that mile. Pirates board. This session likely ends in that fight. Do not cliffhanger before initiative. If the clock runs out, end mid-combat. <strong>Level 8 when you wrap</strong> (after the call is fine).</p>
+<p class="warn">Do not NPC Greenish. Do not voice him.</p>
+<ul>
+<li><strong>Matt shows:</strong> recovered enough in the cabin. He can talk. He does not have to come on deck. Sheet still waiting.</li>
+<li><strong>Matt does not show:</strong> off-camera in that cabin. No frog voice. Lucy has navigator’s tools if you need a check.</li>
+</ul>
+</div>
+
+<h2 id="crew">Crew</h2>
+<div class="grid-4">
+  <div class="card who"><div class="name">Korran</div><div class="meta">Hadozee · Captain · Brad<br>Exhaustion 1 (−1 d20). Not on the helm. Down 6 from the glyph unless HD off-camera.</div></div>
+  <div class="card who"><div class="name">Lucy</div><div class="meta">Giff · First mate / helm · Nicole<br>He asked; she agreed. First shift. Long-rested.</div></div>
+  <div class="card who"><div class="name">Pip</div><div class="meta">Plasmoid · War Master · Drew<br>Long-rested.</div></div>
+  <div class="card who"><div class="name">Greenish</div><div class="meta">Bullywug · Navigator · Matt<br>Cabin furthest from helm. Do not voice.</div></div>
+  <div class="card who"><div class="name">Dottie</div><div class="meta">Giff · Bosun<br>Unsure of her cut. Fortune if she listens. Not reporting to Babe.</div></div>
+  <div class="card who"><div class="name">Wrench</div><div class="meta">Giff · Engineer<br>Insight 18. Does not know about the treasure.</div></div>
+  <div class="card who"><div class="name">Lumen</div><div class="meta">Autognome · Purser<br>Not inner circle. Books = Varrow job only.</div></div>
+  <div class="card who"><div class="name">Penguins</div><div class="meta">Dohwar · Stewards<br>Silent. Galley and hold. Pie-credit plus spoils. Do not voice.</div></div>
+</div>
+<p>Jetson is not aboard (grounded). Treasure map stays with Korran. Unread symbol = Split Current = both jobs. Lucy and Pip have full slots. Korran does not.</p>
+
+<h2 id="day1">1. Day one, already at speed</h2>
+<p>3 mmph. Not fuel-gated. Auto-exit at a planet or entity of note. Lucy is on the helm. If nobody sits it, the ship does not move — even in a fight.</p>
+<p>Korran can sleep because Lucy has the chair. A long rest drops exhaustion to 0. <strong>Do not auto-clear it.</strong> If he stays up, he fights at −1.</p>
+<div class="read">
+<p>The silver is a smear. The hull ticks. You have been at this speed long enough that Bral is a story, not a window. Lucy has the helm. The first day is still in front of you.</p>
+<p>What are you doing?</p>
+</div>
+<p><strong>This stretch is theirs.</strong> Do not montage over them. One or two scenes, then cut to the Shoal. If they stall, offer from the menu.</p>
+<div class="read">
+<p>Open deck, three ballistae, nobody’s fired one. Galley’s going. Dottie’s on a clipboard. Wrench is in the hole. Lumen’s writing. Greenish is in his cabin. There’s a helm, a chart table, bunks, and a long stretch of nothing until the Shoal.</p>
+</div>
+
+<h2 id="menu">Menu</h2>
+<p class="note">Offer two or three. Let them invent the rest. Check off what you use.</p>
+<div class="grid-2">
+<div class="card">
+<h3>Ship work</h3>
+<label class="check"><input type="checkbox"> <strong>Sleep.</strong> Korran can long-rest. Do not auto-clear exhaustion.</label>
+<label class="check"><input type="checkbox"> <strong>Helm.</strong> Talk in the needle. Empty chair = stop.</label>
+<label class="check"><input type="checkbox"> <strong>Ballistae.</strong> 3 on deck. 20 bolts. Load / aim / fire. Spell slot = force load. Nobody attuned. Attune now = have it for the fight. Pip can drill.</label>
+<label class="check"><input type="checkbox"> <strong>Charts.</strong> Chart table, not helm. Not in front of Lumen. Treasure map stays with Korran.</label>
+<label class="check"><input type="checkbox"> <strong>Walk the ship.</strong> Needle helm, bunks port, galley amidships, hold aft, extra bunk by the drive, Lumen’s office, Greenish furthest. Dottie+Wrench double. Penguins triple.</label>
+<label class="check"><input type="checkbox"> <strong>Watches.</strong> Dottie writes it down either way.</label>
+<label class="check"><input type="checkbox"> <strong>Registration papers.</strong> At the helm. Look legit. Scry wiped. Cannot mail from here.</label>
+<label class="check"><input type="checkbox"> <strong>Stores.</strong> Ask Lumen. Follow a penguin. Do not invent secret cargo. Dottie changes the subject on hush cargo.</label>
+</div>
+<div class="card">
+<h3>Personal</h3>
+<label class="check"><input type="checkbox"> <strong>Sending Stone.</strong> Lucy has it. Nobody on the other end.</label>
+<label class="check"><input type="checkbox"> <strong>The 10 gp.</strong> Nowhere to spend it.</label>
+<label class="check"><input type="checkbox"> <strong>Cuts / inner circle.</strong> Not in front of Lumen. Dottie goes quiet.</label>
+<label class="check"><input type="checkbox"> <strong>Letter they cannot send.</strong> No pigeon. Can write and sit on it.</label>
+<label class="check"><input type="checkbox"> <strong>Look at the silver.</strong> No sun for a tan. Lucy can try.</label>
+<label class="check"><input type="checkbox"> <strong>Korran, captain.</strong> Rounds. Peacock with Dottie. Who else hears about the hoard.</label>
+<label class="check"><input type="checkbox"> <strong>Lucy, first mate.</strong> Helm, chair, face mask, who’s in charge of this deck.</label>
+<label class="check"><input type="checkbox"> <strong>Pip, War Master.</strong> Bolts, a post, penguin food, overthrow later (not yet).</label>
+<label class="check"><input type="checkbox"> <strong>Cards, dice, waiting.</strong></label>
+</div>
+</div>
+<p class="note">Parked: ex-<em>Star-Reaver</em> FOIL, neogi, Joisey Shore, the fork. Ship is the <em>Star Ripper</em>.</p>
+
+<h2 id="npcs">What the crew is doing</h2>
+<p>Read the ones they walk up on. Do not tour all five.</p>
+<div class="grid-2">
+<div>
+<h3>Dottie — deck or hatch, clipboard</h3>
+<div class="read">
+<p>Dottie is counting something that does not need counting. Clipboard. No pants. She has already written <em>watches</em> and crossed it out and written it again. She does not look up until you are close enough to be a problem.</p>
+<p>“If you’re bored, pick a ballista or pick a bunk. If you’re the captain, pick both. Shoal’s the end of the day. I want bodies that know which rope is which before then.”</p>
+<p>She taps the board. “And I still don’t know what you think you promised me in that frog’s room. I know it was more than Marfa’s number. I know I’m not stupid. I also know I’m not writing home about it.”</p>
+<p>Beat. “You need me, I’m here. You need a mailman, you’re out of luck.”</p>
+</div>
+<p>Jobs, watches, who is late. She will not volunteer the treasure. Not reporting to Babe.</p>
+</div>
+<div>
+<h3>Wrench — drive or under a ballista</h3>
+<div class="read">
+<p>You hear him before you see him. A wrench on a housing, then a sentence that is not for you.</p>
+<p>“No, you don’t get to hum like that, I just seated you—”</p>
+<p>Grease up both forearms. Oregano somewhere. Slight limp when he shifts his weight. He is happiest that something is almost broken. The hyperspace drive is fine. He is checking it anyway. A ballista bolt is laid out on a rag like a patient.</p>
+<p>He notices you. “Oh. Captain. Or — whoever. These’ll throw if somebody learns the three motions. Load, aim, fire. Don’t skip load. I’ve seen a man skip load.” He does not explain. “I can walk you through it. Military docks. You learn which end is the stupid end.”</p>
+<p>He goes back to the bolt. “She’s a good little ship. Don’t tell her I said that.”</p>
+</div>
+<p>Does not know about the treasure. Limp: he shrugs it off.</p>
+<p class="note">Night one, nobody goes below:</p>
+<div class="read">
+<p>From the hatch, late: a socket wrench ticking in time with the hull. Then Wrench, not talking to anyone on this ship.</p>
+<p>“There. Hear that? That’s a happy noise. You don’t get a happy noise until I say you get a happy noise.”</p>
+<p>A pause. Oregano. The limp on the grating, three steps, back again.</p>
+<p>“No, you’re not loose. I checked. I checked twice. I’m checking a third time because you looked at me funny.” Metal on metal. “Don’t you start with the hyperspace hum. I seated you. You sit. We are not having a personality on night one.”</p>
+<p>Something small pings into a tin. He laughs, actually pleased.</p>
+<p>“There she is. Almost a problem. Almost.” A rag. A bolt laid out like a patient. “You and me in the morning. Load. Aim. Fire. We do not skip load. I’ve seen a man skip load.”</p>
+<p>He tells the drive, very quietly, that she’s a good little ship. Then, louder, in case the drive is a gossip: “I didn’t say that.”</p>
+<p>The ticking goes back to even. He starts the third check anyway.</p>
+</div>
+</div>
+<div>
+<h3>Lumen — office-bedroom</h3>
+<div class="read">
+<p>The door is open. Lumen is standing on the chair so the desk is the right height. Brass face, that slight smile that does not move. The pen does not stop. A little light flicks in his mouth when he talks.</p>
+<p>“Day one. Under way. Heading: Silver Shoal, then Split Current, Varrow &amp; Daughters. Wages: six on the books, three-for-two in the galley, navigator off the standard rate pending. Stores: adequate. Ballista bolts: twenty. I have not been given an estimate of what we expect to recover from the mark. If you have a number, I can make the trip look lucrative on paper, which is the point of me.”</p>
+<p>He waits. The smile does not change.</p>
+<p>“I do not steer. I do not cook. I do not fight. If you are looking for someone to be bored with, the bosun is on deck and the engineer is talking to a machine. I am required.”</p>
+</div>
+<p class="warn">He does not know about the treasure.</p>
+<p>If they say hoard / Gloambeard / extra cut in this room, that is them putting it on Marfa’s ledger.</p>
+</div>
+<div>
+<h3>Penguins — galley. Do not voice.</h3>
+<div class="read">
+<p>The galley is too warm. Three identical oilskins over three identical tuxedos. One is on a crate, stirring something that smells like fish and sugar. One is inventorying tins with a wing-tip, not a pencil. One is in the doorway, glazed black eyes on whoever just arrived, as if they have been listening since the hatch.</p>
+<p>They do not say hello. The cook holds up a ladle: want some. Nod or shake is the whole conversation. Two of them glance at each other. A tiny wing high-five. Pots. Pans. The third one has not blinked.</p>
+<p>If you talk about money, or Marfa, or what the ship is really doing, all three heads turn the same degree. They still do not speak.</p>
+</div>
+<p>Yes/no only. They hear everything.</p>
+</div>
+</div>
+
+<h3>Greenish — last door. Do not voice.</h3>
+<div class="grid-2">
+<div>
+<p>If <strong>Matt is here</strong>, read the door, then it is Matt’s:</p>
+<div class="read">
+<p>The last door in the hall is shut. No retching. Someone is moving in there. A chair-leg. A bag. He is awake.</p>
+</div>
+</div>
+<div>
+<p>If <strong>Matt is not here</strong>, read this and leave it:</p>
+<div class="read">
+<p>The last door in the hall is shut. No retching. Once, a croak, then nothing. Dottie, if you’re in earshot, without looking up: “He’s in there. He’s upright. He asked not to be a circus. Let him be a circus in private.”</p>
+</div>
+</div>
+</div>
+<p class="warn">Do not open the door as an NPC. Do not give him lines.</p>
+
+<h2 id="shoal">2. End of day one — a mile outside the Silver Shoal</h2>
+<p>First stop, agreed. Halfway. <strong>Not</strong> the Split Current. They are <strong>not on the Shoal</strong>. Hyperspeed coughs out about a mile short. Pale bank visible ahead. Wreck in that mile. Combat is there, just outside.</p>
+<p>If anyone asks why they didn’t go around:</p>
+<div class="read">
+<p>You don’t punch a shoal. Not at this speed. That’s a rock-bank with a name, sitting on both charts in the one place the maps went blank. You could steer around it and lose the heading. Captain wanted eyes on it before the next day. We drop out a mile short, we look, then we pick a lane. That’s the stop. Fuel had nothing to do with it.</p>
+</div>
+<p>Not a nightspider. Not Varrow. Elf is the one in danger — not in on the pirates.</p>
+<div class="read">
+<p>The smear breaks. The hull stops singing. For a second the <em>Star Ripper</em> is just a ship again, hanging in still silver, and your stomach has to catch up.</p>
+<p>Ahead of the heading, maybe a mile: a pale bank of rock, wide and shallow, like a sandbar that forgot the water. The Silver Shoal. You can see the whole length of it. You are not there. There is a mile of empty Astral Sea between your bow and that bank.</p>
+<p>In that mile, closer, wrong: a wreck. Smaller than you. Ugly. One lantern still burning in a cracked porthole, a little gold hole in a dead hull. No flags. No answering light. Something in that window is not drifting the way wreckage drifts.</p>
+<p>Dottie, at the hatch, clipboard down for once. Flat: “That’s the Shoal. That’s a mile of nothing. And that’s not nothing. Fork’s still a day past the rock.”</p>
+</div>
+<p>If someone is looking at the porthole (or DC 12 Perception if they aren’t):</p>
+<div class="read">
+<p>An astral elf. Sealed cabin. Air running out. They are not the man from the photo on Varrow’s desk.</p>
+</div>
+<p class="note">If you used the unconscious thumbnail, they are limp in the bubble, not waving.</p>
+<p>If they go aboard the wreck:</p>
+<div class="read">
+<p>No gravity in the sealed cabin. No air. An astral elf floats in the last of an Air Bubble, out of slots, about to suffocate.</p>
+</div>
+<p class="warn">Do not name the elf.</p>
+
+<h2 id="why-look">Why they look at the wreck (pick one)</h2>
+<p class="note">Draft. Hang the scene on one of these if they hesitate.</p>
+<div class="grid-2">
+<div class="card pick"><strong>1. Same face as the photo.</strong> Blonde astral elf on Varrow’s desk. This is not him, but it is the same kind of person on his heading. They have to check. After they look: not the man from the photo.</div>
+<div class="card pick"><strong>2. Greenish is in the cabin. Maps went blank here.</strong> Sick navigator. Both charts empty at this pocket. The wreck already tried the lane. Logs, Elvish, a living helm-hand.</div>
+<div class="card pick"><strong>3. This is the payday.</strong> Korran loots wrecks. Treasure is off the books. Dottie and the penguins are on spoils. A lantern still burning is cargo.</div>
+<div class="card pick"><strong>4. Caster with no slots.</strong> Air Bubble kept them alive. Lucy is on the helm. Korran is at −1. A spare spellcaster is a spare part they do not have.</div>
+</div>
+
+<h2 id="fight">3. Pirates, then combat</h2>
+<p>They wait until someone looks at the elf. Then a cutter from behind a rock. They came for the wreck, or they came for you.</p>
+<div class="read">
+<p>A hull slides out from behind the rock. Insignia on the sail. Grappling hooks already in the air. They are turning toward you. They are not slowing down.</p>
+</div>
+<p><strong>Roll initiative.</strong> Open deck of the <em>Star Ripper</em> and/or the wreck. One ugly fight, not a war. Do not invent a faction name unless someone rolls. Do not put Varrow on that deck.</p>
+
+<div class="grid-2">
+<div class="card">
+<h3>Map</h3>
+<p>Mile of open Astral Sea <strong>outside</strong> the Shoal. Shoal is backdrop, not the floor.</p>
+<ol>
+<li><strong><em>Star Ripper</em></strong> — overlay the open-deck Shrike. Tokens on the open deck. Helm is below; hatch is how Lucy leaves it.</li>
+<li><strong>Wreck</strong> — smaller hull in the open mile, maybe snagged on a small rock. Elf in the sealed cabin.</li>
+<li><strong>Pirate rock</strong> — fat hide-rock, cutter from behind it, still in this mile. Grapples to the <em>Star Ripper</em>.</li>
+</ol>
+<p>Skip: fight on the Shoal, gold stream, Bral, planets, nightspiders, toxic green envelope.</p>
+</div>
+<div class="card">
+<h3>Tokens</h3>
+<table>
+  <tr><th>What</th><th>How many</th></tr>
+  <tr><td><em>Star Ripper</em></td><td>the overlay</td></tr>
+  <tr><td>Wreck</td><td>1, smaller</td></tr>
+  <tr><td>Pale rocks</td><td>1 fat hide-rock + 0–3 small</td></tr>
+  <tr><td>Pirate cutter</td><td>1</td></tr>
+  <tr><td>Astral elf</td><td>1, not a combatant</td></tr>
+  <tr><td>PCs</td><td>3, or 4 if Matt</td></tr>
+  <tr><td>Boss</td><td>1 Veteran (CR 3) or Bandit Captain (CR 2)</td></tr>
+  <tr><td>Boarders</td><td>2 if Matt out; 3 if Matt in. Berserker CR 2</td></tr>
+  <tr><td>Optional shooter</td><td>0–1 on the pirate rail</td></tr>
+</table>
+<p><strong>Matt out:</strong> 1 Veteran + 2 Berserkers. <strong>Matt in:</strong> add a third Berserker or the shooter. Too easy after round one: shooter stands up. Too hard: third boarder never makes the rail.</p>
+</div>
+</div>
+<div class="card">
+<p><strong>If you used the ChatGPT thumbs (draft, not locked):</strong> hobgoblin boss, thri-kreen boarder, minotaur boarder. Mixed void pirates. Not Gloambeard’s crew. Not a nightspider. Not Varrow.</p>
+<p>Do <strong>not</strong> put Dottie, Lumen, Wrench, or the penguins in initiative unless a PC orders them in. Scenery on the map is fine.</p>
+<p>If Lucy leaves the helm to fight: the <em>Star Ripper</em> stops answering the wheel until a spellcaster sits it.</p>
+</div>
+<p><strong>The session likely ends here.</strong> If you finish with time, you can search, question, or shove off. Do not start day two. Do not reach the Split Current.</p>
+
+<h2 id="end">Sit on it / wrap</h2>
+<ul>
+<li>Ex-<em>Star-Reaver</em> crewmate: later, not this batch.</li>
+<li>Lumen and the treasure: he does not know unless a PC tells him.</li>
+<li>Dottie’s cut: she is not sure. Do not lock a number.</li>
+<li>Elf is in danger. Pirates are a separate problem.</li>
+</ul>
+<p>Still <strong>level 7</strong> going in. <strong>Level them to 8 when you wrap.</strong> Greenish included if Matt is on a sheet by then. If you end mid-combat, level after the call; they start Session 8 at 8.</p>
+</main>
+</div>
+</body>
+</html>

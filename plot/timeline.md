@@ -46,7 +46,7 @@ They escaped, minus a wing, and on the next jump reached the real destination: a
 
 ### Act 4: The Dream and the Shipyard (Session 5)
 
-Fever-dreaming, Tamenik met **Captain Gloamcast** — the old Hadozee captain of the *Star-Reaver* — sitting at its spelljamming helm. (Gloamcast's corpse had sat at that helm when the party found the derelict.) Gloamcast had carried Blackstar Fever before him and called it a curse. He told Tamenik he needed **Greater Restoration** or voidfish eggs within the week, and that Korran's treasure-map cipher was **Korran's late mother's birthday**. Gloamcast had loved her.
+Fever-dreaming, Tamenik met **Captain Gloambeard** — the old Hadozee captain of the *Star-Reaver* — sitting at its spelljamming helm. (Gloambeard's corpse had sat at that helm when the party found the derelict.) Gloambeard had carried Blackstar Fever before him and called it a curse. He told Tamenik he needed **Greater Restoration** or voidfish eggs within the week, and that Korran's treasure-map cipher was **Korran's late mother's birthday**. Gloambeard had loved her.
 
 Tamenik woke to Jetson screaming in his face. The ship was empty; five Psurlons were trying to spell their way inside. They abruptly turned and left.
 
@@ -114,4 +114,12 @@ Tallyworth invoices the Fennetti family **76,225 gp**. The party interrogates Ti
 
 ### Session 5
 
-Warehouse: giant space hamster (Roger), thunder glyph, photo of Varrow left behind, torn recipe, Split Current chart, unpaired Sending Stone. Marfa's townhome: get the mark; Pip's deal on a 22; registration done. Lucy and Pip long rest. Korran skips rest to vet Dottie and Wrench. Brownish Greenspot (Session 5 table: Skipper) approaching. No launch.
+Warehouse: giant space hamster (Roger), thunder glyph, photo of Varrow left behind, torn recipe, Split Current chart, unpaired Sending Stone. Marfa's townhome: get the mark; Pip's deal on a 22; registration done. Lucy and Pip long rest. Korran skips rest to vet Dottie and Wrench. Greenish Brownspot (Session 5 table: Skipper) approaching. No launch.
+
+### Session 6
+
+Townhome sleepover. Greenish boards **ill**; Matt played him sick. Lumen and the silent penguin triplets come aboard. Lucy first mate (helm first shift), Pip War Master. Charts: unread symbol is the **Split Current** (both jobs); halfway point named **Silver Shoal**. Ship named the ***Star Ripper***. Captain of the *Star-Reaver* locked as **Gloambeard**. They **launch**. Session ends in hyperspeed, day one. No wreck, no fight. Level 8 postponed.
+
+### Session 7
+
+Day one in hyperspeed (**14 hours**). Korran long-rests (**exhaustion 0**). Greenish, recovered, splits the helm with Lucy. Pip knocks [Lumen](../npcs/lumen.md) out; Korran throws him overboard; **Lumen is dead**. Maps: Greenish Int 20 places the Split Current vs the Shoal and a stay-away landmark they must pass. They drop out **a mile outside** the Silver Shoal (Astral Sea). Lucy, Pip, and Greenish board a recent wreck (air envelope still up, aft destroyed) and find an astral elf at 0 HP (might be an illusion). Korran stays on the *Star Ripper*. A **second ship bumps them** — pirates, sneak approach. No pirate fight. Level 8 postponed until after Session 8.

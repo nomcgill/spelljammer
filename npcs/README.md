@@ -1,23 +1,23 @@
 # NPCs
 
-One file per named NPC. Status is as of Season 2, Session 5.
+One file per named NPC. Status is as of Season 2, Session 7.
 
 **Carries forward?** says whether an NPC is expected to return in later seasons: `Yes`, `Season 1 only`, or `Undecided` (Nolan hasn't said yet).
 
 ## Travelling with the party
 
-None of the PCs are together overnight. Lucy and Pip are at Lucy's townhome. Korran is on the Shrike with [Dottie](dottie.md) and [Wrench](rocco-wrench.md). [Megan](megan-forthfang.md) left after Speak with Dead. [Jetson](jetson.md) is on Bral with [Bugsy](bugsy.md), grounded.
+The party is **a mile outside** the [Silver Shoal](../locations/silver-shoal.md) on the ***Star Ripper***. Lucy, Pip, and Greenish are on a wreck. Korran is on deck. A second ship just bumped them. [Lumen](lumen.md) was thrown overboard in Session 7. [Megan](megan-forthfang.md) left after Speak with Dead. [Jetson](jetson.md) is on Bral with [Bugsy](bugsy.md), grounded. Do not NPC Greenish.
 
 ## Korran's Shrike crew
 
-[Marfa](marfa-ruth.md) hired them. [Brownish Greenspot](../player-characters/brownish-greenspot.md) is Matt's bullywug navigator PC (Session 5 table called him Skipper) — not an NPC; do not voice him. Stub only until Matt sends a sheet. Marfa's lock: sailing masters willing to work with the Ruths are rare; he is the only one of those available this week. He is approaching the ship as Session 5 ended.
+[Marfa](marfa-ruth.md) hired them. [Greenish Brownspot](../player-characters/greenish-brownspot.md) is Matt's **Grung** navigator PC (Ranger 5 / Cleric 2) — not an NPC; do not voice him. Marfa's lock: sailing masters willing to work with the Ruths are rare; he is the only one of those available this week. Aboard as of Session 6.
 
 | NPC | What they are | Status | Carries forward? |
 | --- | --- | --- | --- |
 | [Dottie](dottie.md) | Giff boatswain; Marfa's first | Met Korran, Session 5 | Yes |
 | [Rocco "Wrench"](rocco-wrench.md) | Giff engineer; chose the name | Met Korran, Session 5; passed | Yes |
-| [Lumen](lumen.md) | Autognome purser; Marfa's accountant, so the trip doesn't sink the parlor | Not yet on camera | Yes |
-| [Nedd, Nodd, and Nudd](nedd-nodd-nudd.md) | Dohwar stewards; 3 for the price of 2; silent, glazed | Not yet on camera | Yes |
+| [Lumen](lumen.md) | Autognome purser; Marfa's accountant, so the trip doesn't sink the parlor | **Dead** — thrown out of hyperspeed, Session 7 | No |
+| [Nedd, Nodd, and Nudd](nedd-nodd-nudd.md) | Dohwar stewards; 3 for the price of 2; silent, glazed | Aboard, Session 6 montage | Yes |
 
 Unused drafts, available later:
 
@@ -68,7 +68,7 @@ Unused drafts, available later:
 | NPC | What they are | How | Carries forward? |
 | --- | --- | --- | --- |
 | [Krysta](krysta.md) | Psurlon Ringer wearing Megan's daughter | Killed at the shipyard; head retained | Yes |
-| [Captain Gloamcast](gloamcast.md) | Old Hadozee, captain of the *Star-Reaver* | Blackstar Fever; appeared in a fever dream | Undecided |
+| [Captain Gloambeard](gloambeard.md) | Old Hadozee, captain of the *Star-Reaver* | Blackstar Fever; appeared in a fever dream | Undecided |
 | [The Silver Plasmoid](silver-plasmoid.md) | Silent CR 14 assassin | Killed by the party aboard the Damselfly in Session 7 | Season 1 only |
 | Aristeth | Githyanki Gish guard | Killed by the players in the hangar — see [Aryndac](aryndac.md) | Season 1 only |
 | Kenku assassin (unnamed) | Hired assassin at the Pie Parlor | Disintegrated itself with a ruby ring in Season 2, Session 1 — see [Season 2 encounters](../bestiary/season2-encounters.md) | Undecided |

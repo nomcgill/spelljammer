@@ -48,9 +48,9 @@ What Brad and Nolan established:
 - **The pirates:** some were **Hadozee**, others were races he'd never seen. They rounded up villagers, bound them, and lingered over the gold in the buildings. Some were clearly delighted; some acted like this was routine.
 - **Korran's reaction:** he hid and **cried quietly**, panicking about his mother, his cousins, and the rest of his family.
 - **The *Star-Reaver*** hung over the canopy without landing, and more pirates came down its ropes and nets.
-- **Gloamcast's arrival:** Nolan read the script. **Captain Gloamcast** glided down, and the pirates went quiet. His mother stood **shoulders back, chin held falsely high**, braver than Korran had ever seen her. Gloamcast looked at her for a long moment. *"The gold. And any who'll fetch a price. Not her."*
+- **Gloambeard's arrival:** Nolan read the script. **Captain Gloambeard** glided down, and the pirates went quiet. His mother stood **shoulders back, chin held falsely high**, braver than Korran had ever seen her. Gloambeard looked at her for a long moment. *"The gold. And any who'll fetch a price. Not her."*
 - **Korran's attempt:** as they took her away, Brad rolled a **Wisdom save (17)**, and Korran **ran out to protect her.** He slipped between pirates and got close, then **bit and fought** a Hadozee standing next to the captain.
-- **A retcon:** Nolan first narrated Gloamcast admiring Korran's courage and offering a deal: come with him, and the village is left alone. Brad said he'd imagined being **simply kidnapped**, the way real pirates forced children into crew work (being "Shanghaied"). **Nolan retconned it: there was no deal. They just took him.**
+- **A retcon:** Nolan first narrated Gloambeard admiring Korran's courage and offering a deal: come with him, and the village is left alone. Brad said he'd imagined being **simply kidnapped**, the way real pirates forced children into crew work (being "Shanghaied"). **Nolan retconned it: there was no deal. They just took him.**
 - **The ending:** Korran doesn't know what happened to his people or his mother. **"Did you ever see your mother again?" "Probably not."** There were several ships, so she could have been taken aboard any of them. **Korran was taken aboard the *Star-Reaver*.** Nolan confirmed afterward: **he never saw his mother again.**
 
 ## The fight in the lobby

@@ -1,21 +1,23 @@
 # Session 6 plan — crew, launch, first stop
 
+**Played.** What actually happened is in [`session-notes.md`](session-notes.md#session-6) and [`transcripts/season2/session6-summary.md`](../transcripts/season2/session6-summary.md). They **did not** reach the halfway wreck or the pirate fight. Session ended at launch, heading for the [Silver Shoal](../locations/silver-shoal.md). Table name for Matt's PC: **Greenish Brownspot**. Stub: [`player-characters/greenish-brownspot.md`](../player-characters/greenish-brownspot.md).
+
 Follow top to bottom. **Blockquotes are read at the table.** Everything else in a beat is notes. Crew survey already sent to Brad.
 
-**Pickup:** townhome (Lucy and Pip slept; Korran did not) → Shrike dock → **Brownish Greenspot** walks up (Session 5 cliffhanger, Matt live) → crew montage → Lucy and Pip aboard → charts → launch → **halfway wreck** (not the Split Current). A small pirate fight on the open deck.
+**Pickup:** townhome (Lucy and Pip slept; Korran did not) → Shrike dock → **Greenish Brownspot** walks up (Session 5 cliffhanger, Matt live) → crew montage → Lucy and Pip aboard → charts → launch → **halfway wreck** (not the Split Current). A small pirate fight on the open deck. *(Wreck and fight were leftover for Session 7.)*
 
-Do not NPC Brownish. Do not voice him. Stub: [`player-characters/brownish-greenspot.md`](../player-characters/brownish-greenspot.md). Session 5 table: Skipper. Name: **Brownish Greenspot**. Sheet still waiting.
+Do not NPC Greenish. Do not voice him. Session 5 table: Skipper. Name: **Greenish Brownspot**. Sheet still waiting.
 
 ---
 
 ## Crew (mid-session)
 
-Marfa's **crew of 6** is Dottie, Wrench, Lumen, and the three penguins (three-for-two). **Brownish Greenspot** is a seventh. Lucy and Pip have no ship job unless they take one. **Jetson is not aboard** (grounded).
+Marfa's **crew of 6** is Dottie, Wrench, Lumen, and the three penguins (three-for-two). **Greenish Brownspot** is a seventh. Lucy and Pip have no ship job unless they take one. **Jetson is not aboard** (grounded).
 
 | Who | Race | Role | Notes |
 | --- | --- | --- | --- |
 | [Korran](../player-characters/korran-cloudjumper.md) | Hadozee | Captain / helm | Brad |
-| [Brownish Greenspot](../player-characters/brownish-greenspot.md) | Bullywug | Navigator | Matt. Chart table, not the helm. **Do not voice.** |
+| [Greenish Brownspot](../player-characters/greenish-brownspot.md) | Bullywug | Navigator | Matt. Chart table, not the helm. **Do not voice.** |
 | [Dottie](../npcs/dottie.md) | Giff | Bosun | Marfa's first. Met Session 5. |
 | [Wrench](../npcs/rocco-wrench.md) | Giff | Engineer | Insight 18. Met Session 5. |
 | [Lumen](../npcs/lumen.md) | Autognome | Purser | Does not cook. Insight **5**. Montage. |
@@ -33,7 +35,7 @@ Not for the table unless Nolan shares them. [`ships/korran-shrike-exterior.png`]
 
 ![Deck plan](../ships/korran-shrike-map.jpg)
 
-Helm in the needle. Bunks port. Galley amidships. Hold and stairs aft. Open deck above with two ballistae.
+Helm in the needle. Bunks port. Galley amidships. Hold and stairs aft. Open deck above with **three** ballistae.
 
 ---
 
@@ -57,7 +59,7 @@ Show the exterior if you want. Korran has not slept. Dottie and Wrench are alrea
 
 ---
 
-## 3. Brownish Greenspot walks up
+## 3. Greenish Brownspot walks up
 
 > Someone is coming up the dock.
 
@@ -73,7 +75,7 @@ If Korran tries to fire him, Dottie (only then):
 
 ---
 
-## 4. Crew montage (after Brownish)
+## 4. Crew montage (after Greenish)
 
 Read the whole block. Do not play six voices. Do not voice the penguins.
 
@@ -114,13 +116,13 @@ Do not re-roll Wrench (18). Optional Dottie Insight only if Brad re-grills her l
 - **Dottie:** thirty years family decks. Cargo that never hits a registry. Watches that get paid in hush.
 - **Penguins:** not a steward's wage. Pie-credit and a cut of whatever this ship happens to acquire. Spoils, not payroll.
 - **Wrench and Lumen:** same rule. Specific rap sheets stay in their files. Do not auto-succeed a sway.
-- **Brownish:** the general rule applies (he took Ruth work). Matt still decides what that looks like. Do not pre-bake his crimes.
+- **Greenish:** the general rule applies (he took Ruth work). Matt still decides what that looks like. Do not pre-bake his crimes.
 
 ---
 
 ## 5. Lucy and Pip at the hatch
 
-> The hatch smells like oil and old pizza. Below: a needle of a helm, bunks along one wall, a galley already occupied by three silent penguins, a hold stuffed with someone else's idea of stores. Above: open deck, two ballistae, wings like sails. Dottie does not look impressed that you slept.
+> The hatch smells like oil and old pizza. Below: a needle of a helm, bunks along one wall, a galley already occupied by three silent penguins, a hold stuffed with someone else's idea of stores. Above: open deck, three ballistae, wings like sails. Dottie does not look impressed that you slept.
 
 They meet this crew for the first time. Jetson is grounded if they ask.
 
@@ -128,7 +130,7 @@ They meet this crew for the first time. Jetson is grounded if they ask.
 
 ## 6. Chart table
 
-Helm is in the needle. Brownish lives here. Varrow's Split Current chart is already Korran's. The treasure map is Korran's to show or not. He failed the overlap in the office; Brownish can argue the doodles. Heading tonight is still the Split Current either way.
+Helm is in the needle. Greenish lives here. Varrow's Split Current chart is already Korran's. The treasure map is Korran's to show or not. He failed the overlap in the office; Greenish can argue the doodles. Heading tonight is still the Split Current either way.
 
 > The wheel is in the point of the ship. Charts want a table, not a lap. The hull still ticks. Somewhere below, Wrench talks to no one about a bolt.
 
@@ -150,7 +152,7 @@ No "PUNCH IT." Jetson isn't here. Korran is exhausted on the helm unless he hand
 
 Use if you need a breath before the stop. Open deck = the flight picture. Lower deck = the map.
 
-> Open deck, empty of Bral. Two ballistae with covers still on. The wings catch no wind and still hold. Below, the aisle is narrow enough that you choose who you bump. The triplets' eyes stay glazed. The painted smile keeps writing.
+> Open deck, empty of Bral. Three ballistae with covers still on. The wings catch no wind and still hold. Below, the aisle is narrow enough that you choose who you bump. The triplets' eyes stay glazed. The painted smile keeps writing.
 
 Sending Stone still has nobody on the other end if they try it.
 
@@ -162,7 +164,7 @@ Draft. **Not the Split Current.** The fork stays ahead. Ships auto-exit hyperspe
 
 Taken from the unused travel list: [Trapped Traveler](../random-encounters.md#1-trapped-traveler) plus a small [Classic Space Pirates](../random-encounters.md#8-classic-space-pirates) boarding. **Not** a neogi nightspider.
 
-A salvage hulk lashed to a rock, halfway to the gold. Air, rumor, a topping-off stop Brownish would know. Someone is waving from a cracked porthole — a haggard astral elf in a sealed cabin, air running out. They are not Varrow. Then a small pirate skiff uses the rescue as cover and comes over the rail onto the **open deck** (two ballistae, the flight picture). Short fight: 2–4 boarders, one ugly round, not a war. Whether the elf is bait or a real victim can wait until they take a prisoner.
+A salvage hulk lashed to a rock, halfway to the gold. Air, rumor, a topping-off stop Greenish would know. Someone is waving from a cracked porthole — a haggard astral elf in a sealed cabin, air running out. They are not Varrow. Then a small pirate skiff uses the rescue as cover and comes over the rail onto the **open deck** (three ballistae, the flight picture). Short fight: 2–4 boarders, one ugly round, not a war. Whether the elf is bait or a real victim can wait until they take a prisoner.
 
 > Hyperspeed coughs. The silver goes still. Ahead of the heading, not on it: a rock with a wreck lashed on like a tick. No gold current yet. No islands. A lantern in a cracked porthole, and someone waving.
 >
@@ -184,11 +186,11 @@ Parked: ex-*Star-Reaver* crew, neogi, Joisey Shore, naming the ship, the Current
 
 ## Sit on it (not table)
 
-- **Ship name:** *Star Cleaver*. Imposter syndrome. Brad and Korran sit on it. Do not announce.
-- **Later hook:** an ex-*Star-Reaver* crewmate on the voyage. Not this batch. Brad said "Gloambeard"; wiki stays **Gloamcast**.
+- **Ship name:** locked after play as ***Star Ripper***.
+- **Later hook:** an ex-*Star-Reaver* crewmate on the voyage. Not this batch. Captain's name is **Gloambeard**.
 
 ---
 
 ## End of session: level up
 
-The party is still **level 7**. When you wrap, **level them up.** Brownish included, if he is on the sheet by then.
+Level-up was **not** given. Postponed to the end of Session 7.

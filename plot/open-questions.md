@@ -31,7 +31,7 @@ Nolan's rulings on contradictions in the Season 1 notes, including the ones he m
 
 **Aristeth / Aryndac / Gu (Session 1).** Both hangar guards were Githyanki, not Giff. The party killed Aristeth. Gu **survived** the balcony blast, then tackled Aryndac off the harbor; Aryndac Misty Stepped aboard the Damselfly mid-fall (unnoticed) and became the Session 2 stowaway. Gu's fate after going over the edge is unknown to the party.
 
-**The *Star-Reaver* captain's name.** Canon is **Captain Gloamcast**. "Aachen Eelson" from the Session 5 fever dream is discarded.
+**The *Star-Reaver* captain's name.** Canon is **Captain Gloambeard**. "Aachen Eelson" from the Session 5 fever dream is discarded.
 
 **Jetson and Luckyluciano.** Jetson is Luckyluciano's **nephew** — the son of her older sister [Bugsy](../npcs/bugsy.md). "Aunt Lucy" is literal, and Jetson is **Marfa and Babe's grandson**. This replaces the earlier ruling that they were cousins and "Aunt" was an honorific for the age gap. Marfa's radio threat and the Session 6 flashback were corrected from "nephew" to "grandson."
 
@@ -89,9 +89,9 @@ Nolan's rulings on contradictions in the Season 1 notes, including the ones he m
 ## Open after Season 2, Session 3
 
 - **What became of Korran's mother.** Nolan is deliberately leaving it open, as a possible plot motivation.
-  - **What's known:** he never saw her again, and Gloamcast singled her out ("Not her").
+  - **What's known:** he never saw her again, and Gloambeard singled her out ("Not her").
   - **Why Korran never looked:** he never tried hard to find her. Nolan's ideas are that he assumed she was fine, or that he was ashamed to return home. Why he didn't check in on her is **Brad's call**.
-  - **The "late mother" problem:** in Tamenik's fever dream, Gloamcast called her Korran's *late* mother. Does Korran believe she's dead, or did he hear that line and write it off?
+  - **The "late mother" problem:** in Tamenik's fever dream, Gloambeard called her Korran's *late* mother. Does Korran believe she's dead, or did he hear that line and write it off?
 - **Who Varrow is.** First name, history, and the daughters' names are still open. Nolan: **probably the big bad of Season 2.** They haven't met him. The old *Star-Reaver* quartermaster pitch is unused.
   - **Decided (Nolan):** Varrow plans to **use the growers' trust to raid them**. He bought the route and the mark from Tino after learning of Tino's plan. Marfa (Session 5): he used to coordinate the pepper **without the route**.
   - **Session 5:** **astral elf, blonde**, photo with **four daughters**, gold pepper-leaf pin, Elvish plate. They **left the photo**. Distant-readable: blonde hair, midnight-blue coat, the pin.
@@ -110,11 +110,35 @@ Nolan's rulings on contradictions in the Season 1 notes, including the ones he m
 - **How plasmoids reproduce.** Left a mystery (Nolan). Don't fill it in.
 - **The other Sending Stone.** Lucy has one of a pair. Korran used it; nobody on the other end. Where the other is is **undecided**.
 - **The recipe card.** Nolan thinks Lucy still has it after showing Marfa. `[unconfirmed]`.
-- **The ship's name.** Chosen: *Star Cleaver*. Brad and Korran are sitting on it. Do not announce at the table.
+- ~~**The ship's name.**~~ **Answered:** ***Star Ripper*** (Brad, after Session 6).
 - **Giff pizza diet.** Mentioned; **possibly canonical**.
 
 ## Open after Season 2, Session 5
 
-- **Korran's exhaustion.** On by the Session 6 Lumen/triplet montage: groggy, Insight at disadvantage (both **5**). Halfway dozing when Brownish Greenspot arrives. Do not name it unless a player asks.
-- **Brownish Greenspot.** Stub: [`player-characters/brownish-greenspot.md`](../player-characters/brownish-greenspot.md). Session 6: Matt walks him up. Do not NPC him. Session 5 table called him Skipper. Sheet, class, backstory still waiting on Matt. He stays because sailing masters willing to work with the Ruths are rare, and he is the only one of those available this week (see [`season2/session6-plan.md`](../season2/session6-plan.md)).
-- **Map overlap.** Split Current chart and the treasure map are the same stretch of the Expanse. Korran has not connected them properly yet.
+- ~~**Korran's exhaustion.**~~ **Answered:** named at the table. **2024** (−1 per level). **1** at the start of Session 7; **0** after the Session 7 long rest.
+- ~~**Brownish Greenspot.**~~ **Answered:** table name is **[Greenish Brownspot](../player-characters/greenish-brownspot.md)**. Matt played him ill in Session 6, recovered in Session 7. **Grung** Ranger 5 / Cleric 2. Do not NPC him.
+- ~~**Map overlap.**~~ **Answered, Session 6:** same territories. Unread symbol identified as the **Split Current** — both jobs. Halfway pocket named **[Silver Shoal](../locations/silver-shoal.md)**.
+
+## Open after Season 2, Session 6
+
+- ~~**Matt in Session 7.**~~ **Answered:** he **showed** and played Greenish recovered.
+- ~~**Session 7 open.**~~ **Played:** wreck a mile outside the Shoal, elf at 0 HP, second ship bumping. No pirate initiative. Log: [`season2/session-notes.md`](../season2/session-notes.md#session-7).
+- **Cuts.** Still not locked. Dottie is unsure; she knows listening to Korran could be a fortune more than Marfa's contract.
+- ~~**Dottie / Babe.**~~ **Answered:** she is **not** reporting. Letter was not mailed.
+- ~~**Gloamcast vs Gloambeard.**~~ **Answered:** **Gloambeard** is canon. Page: [`npcs/gloambeard.md`](../npcs/gloambeard.md).
+- ~~**Level 8.**~~ **Answered:** postponed until **after Session 8** / when the encounters wrap.
+- ~~**Helm.**~~ **Answered:** Lucy, first shift. He asked; she agreed.
+- ~~**Greenish as doctor.**~~ **Answered:** Cleric 2 (Cure Wounds, Healing Word, Divine Spark). He pointed at himself in Session 6.
+- ~~**Lumen and the treasure.**~~ **Answered:** off the books. Lumen did not know. Lumen is **dead**.
+
+## Open after Season 2, Session 7
+
+- **Elf at the wreck outside the Silver Shoal.** Distressed astral elf, not Varrow on camera. Found at **0 HP or close**, almost out of air. **Might be an illusion** (Nolan). Bait vs victim still undecided.
+- **The bumping ship.** **Pirates.** They approached sneakily. Who they are, how they board, and motivation still Nolan's.
+- ~~**Lumen.**~~ **Answered:** **dead.** Thrown out of hyperspeed. Marfa's books are gone. Pip's "crewmate watching the books" is gone.
+- ~~**Cat-head stone.**~~ **Answered:** Dottie's. **Stone of Good Luck (Luckstone)**. Lucy has it. Attunement required; +1 to ability checks and saves while on her person. Not attuned at the table yet. Luck **added** to the roll; not a reroll.
+- ~~**Air bubble timer.**~~ **Answered:** **24 hours.**
+- ~~**Wildspace vs Astral Sea at the Shoal.**~~ **Answered:** **Astral Sea.** [`house-rules.md`](../house-rules.md#wildspace-vs-the-astral-sea).
+- ~~**Greenish's sheet.**~~ **Answered:** [`player-characters/greenish-brownspot.md`](../player-characters/greenish-brownspot.md). Grung Ranger 5 (Hunter) / Cleric 2. Half grung / half bullywug is **narrative only**. Wife **Ellanormous Brownspot**. No darkvision. "Skipper" was an OOC joke.
+- ~~**Lumen's Primordial journals.**~~ **Answered:** they are Primordial. **Only Korran looked**; he does not read it, so they stayed unidentified at the table. Not said that anyone took them.
+- **Pirates (Session 8).** Who they are, boarding method, motivation. Established: they are pirates, they approached sneakily.

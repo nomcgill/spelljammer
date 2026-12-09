@@ -162,9 +162,9 @@ Nolan read the plan's [raid script](session3-plan.md#the-raid-improvised) with c
 - **Gold:** in the Cloudjumper Tribe's home, gold is plentiful enough to be **a building material**. His mother taught him it's part of their tradition, **how their people honor the land.**
 - **The growers:** the gold-dusted peppers from the Session 2 cold open come from this tradition. It belongs to **the peoples of the Ral'taka Expanse**, who aren't necessarily all Hadozee (Nolan, after the session).
 - **Korran hid and cried quietly** while the pirates bound villagers and lingered over the gold.
-- **Gloamcast's lines were read as written.** He glided down, looked at Korran's mother for a long moment, and said *"The gold. And any who'll fetch a price. Not her."*
+- **Gloambeard's lines were read as written.** He glided down, looked at Korran's mother for a long moment, and said *"The gold. And any who'll fetch a price. Not her."*
 - **Korran's attempt:** on a Wisdom save of 17, Korran ran out to protect her, and bit and fought a Hadozee beside the captain.
-- **The retcon:** Nolan first narrated a deal, with Gloamcast taking Korran in exchange for leaving the village alone. At Brad's suggestion he retconned it. **There was no deal. The pirates simply took him** aboard the *Star-Reaver*.
+- **The retcon:** Nolan first narrated a deal, with Gloambeard taking Korran in exchange for leaving the village alone. At Brad's suggestion he retconned it. **There was no deal. The pirates simply took him** aboard the *Star-Reaver*.
 - **The ending:** *"Did you ever see your mother again?"* **He never did** (Nolan confirmed after the session). She could have been taken aboard any of the ships. Korran doesn't know what became of her or his people.
 
 ### The fight in the lobby
@@ -391,10 +391,10 @@ The session covered the warehouse, Marfa's deal (the plan had parked it; they we
 ### The Shrike
 
 - Nobody waiting outside. Paperwork already at the helm: registration looks legit. Re-registering **wiped the scry**.
-- He compared Varrow's chart to his treasure map. **Same stretch of the Expanse.** He has **not** overlapped them or connected common features yet. Two illustrators; his map is Thieves' Cant with unread symbols.
+- He compared Varrow's chart to his treasure map. **Same stretch of the Expanse.** He **rolled and failed**; he does not know how the match failed. Two illustrators; his map is Thieves' Cant with unread symbols. Proper overlap waited for Session 6.
 - **[Dottie](../npcs/dottie.md):** Giff, white shirt, no pants, 50s. Running Ruth decks 30 years. They peacock. He will meet everyone personally.
 - **[Wrench](../npcs/rocco-wrench.md):** greasy Giff, ~30, slight limp, talking to himself. Chose the name Wrench ("a fitting niche"). ~10 years, military ships in dock, likes ballistae. Ruth tie: cousin's cousin's dad; he doesn't really know them. Korran Insight **18**: keeps to himself, thrown by the question, no reason he lied. Passes.
-- **Skipper** starts approaching: older bullywug navigator. **Leave him for Matt next session.** Do not voice him. Table name that night was Skipper. Character name going forward: **Brownish Greenspot**.
+- **Skipper** starts approaching: older bullywug navigator. **Leave him for Matt next session.** Do not voice him. Table name that night was Skipper. Character name going forward: **Greenish Brownspot** (planning had used Brownish Greenspot; Session 6 table used Greenish).
 - No launch. No Lumen. No penguins. **Ship's name:** Brad is thinking before next session.
 
 ### New canon from the table, confirmed after
@@ -408,3 +408,133 @@ The session covered the warehouse, Marfa's deal (the plan had parked it; they we
 - Babe is off Bral.
 - Giff pizza diet: possibly canonical.
 - Korran skipping rest; exhaustion 1 soon.
+
+---
+
+## Session 6 — Sleepover, crew, charts, launch
+
+Played Monday, November 30, 2026 `[?]`. Plan: [`session6-plan.md`](session6-plan.md). Transcript: [`session6-summary.md`](../transcripts/season2/session6-summary.md). They **did not** reach the planned halfway wreck or pirate approach.
+
+**Pickup:** Lucy and Pip long-rested at the townhome. Korran did not. Matt **did play**, as a sick navigator, not a healthy interview.
+
+### Townhome
+
+- Lucy took the bedroom; Pip the cot `[?]`.
+- Lucy: wash face, brush teeth, watermelon, a face mask (first in a long time; prison).
+- Pip: middle of three, older brother who sucks, younger sister who also sucks, nanny, **no mother** (plasmoids split). Lucy takes notes like a therapist. Pip Insight **-1**; "doesn't know how to lie."
+- They long-rest.
+
+### Morning
+
+- Marfa: get the **grower's mark** back from Varrow so they can sell stromboli at normal price. **10 gp each** for parking. Food aboard, a cut of the haul.
+- Lucy and Pip joke about overthrowing Korran. **Not yet.**
+
+### Docks — Greenish, Lumen, penguins
+
+- Korran at the hatch, groggy. **Exhaustion 1 named** to Brad.
+- **[Greenish Brownspot](../player-characters/greenish-brownspot.md)** walks up ill (yellow-green, fermented asteroid oyster, cook until they stop whispering). Cabin furthest from the helm. Asks a day or two. Dottie: only Ruth-willing sailing master this week. **No interview.**
+- Lucy and Pip see him **barf out a cabin window**.
+- Montage (Insight **5** and **5**, already rolled with Brad):
+  - **[Lumen](../npcs/lumen.md):** autognome purser, Marfa-required, never-changing slight smile, doesn't fight.
+  - **[Nedd, Nodd, and Nudd](../npcs/nedd-nodd-nudd.md):** silent, glazed, galley and hold, three-for-two, pie-credit plus a cut of spoils. High-five, waddle off, pots and pans.
+
+### Aboard
+
+- Korran: "Welcome to the **Star Ripper**." **Official name** (Brad, after).
+- **Lucy:** first mate, **helm first shift** (he asked; she agreed).
+- **Pip:** War Master.
+- Inner circle: Korran, Lucy, Pip, Greenish, Dottie. Quartermaster is Lumen and Dottie. **Lumen is not inner circle** and does not know about the treasure.
+- Lucy needles Dottie about Babe / cement shoes / not going turncoat.
+
+### Tour (spoken; not drilled)
+
+- **Three ballistae** (art shows three). Load / aim / fire. **20 bolts.** Spell slot can replace load with a **force** bolt. Magical use needs attunement. **Nobody attuned.**
+- Hyperspace drive works; diamond dust was the repair last time. No fuel. Two days to the Split Current. **3 mmph.**
+- Helm needs a caster. Lucy has first shift.
+
+### Meeting in Greenish's cabin
+
+- Lucy knocks. He charades for the **chart**. Meeting comes to him.
+- Greenish points at himself: **doctor**. Dottie had mentioned Wrench has some expertise.
+- Korran: Marfa's job is **not** his prime. Marfa doesn't know. Personal vendetta / treasure. **Gloambeard** at the table (Brad asked to keep that spelling).
+- Dottie: Marfa offered her **10,000 gp**. Passive Insight: **lying, number is lower.** She is **not sure** where negotiations left her. She knows she could make a fortune more than Marfa contracted if she listens to Korran.
+- Lucy Insight **15**. Lucy wants **40%**, Pip **10%**, rest to Korran after crew wages; then thirds; then five ways; Greenish raises a hand. **Cut not locked.**
+- Korran threatens Dottie as a liability who might talk. Dottie **leaves the meeting scared**. Lucy wants a letter to Babe; Dottie **will not leave the ship**. She is **not** reporting to Babe.
+- Maps: Lucy Helps Greenish. Overlap of **same territories**. They identified an unread symbol as the **Split Current** — both jobs. Halfway pocket named **[Silver Shoal](../locations/silver-shoal.md)**. Two days to Split Current. Korran: **Varrow first**, then treasure. **Treasure map stays with Korran. Off Lumen's books.**
+
+### Launch
+
+- Mooring lines in. Greenish back in his room. Rock of Bral shrinks. Heading Silver Shoal / Split Current.
+- No hyperspace day, no wreck, no pirates, no combat, no level-up heard on the recording.
+- Nolan: a few more narrative decisions will make more sense next time.
+
+### New canon from the table, confirmed after
+
+- Navigator's name at the table: **Greenish Brownspot**.
+- Ship name: ***Star Ripper***.
+- Captain of the *Star-Reaver*: **Gloambeard** (wiki used Gloamcast; Brad locked this).
+- Exhaustion 1 **was told** to Brad. **2024** rules (−1 per level). Still on at the start of Session 7.
+- Three ballistae, 20 bolts, load/aim/fire, spell-slot force. Nobody attuned. Art shows three.
+- Silver Shoal is the **first stop**, Korran's call. Unread map symbol = Split Current = both jobs.
+- Lucy first mate and first helm shift. Pip War Master.
+- Greenish has seen the treasure map and the Varrow-first plan. Treasure **off the books**; Lumen does not know.
+- Dottie lied about 10k. Not reporting to Babe. Unsure of her cut; fortune-if-she-listens.
+- Level 8 postponed to the **end of Session 7**. Session 7 combat didn't start; postponed again until after Session 8 / when the encounters wrap.
+- Session 6 date: **Monday, November 30, 2026**.
+
+---
+
+## Session 7 — Day one, Lumen overboard, wreck, bump
+
+Played Monday, December 7, 2026. Plan: [`session7-plan.md`](session7-plan.md). Transcript: [`session7-summary.md`](../transcripts/season2/session7-summary.md). They **did** reach the wreck a mile outside the [Silver Shoal](../locations/silver-shoal.md). They **did not** start the pirate fight.
+
+**Pickup:** already in hyperspeed, day one. Matt **did play**, recovered. Korran long-rested in bed one. Lucy on the helm.
+
+### Greenish at the helm
+
+- Lucy asked him over the shipwide intercom to **split the shift** so she could tan. He walked to the helm. Recovered. Has flown this kind of vessel. Would sit a few hours until the captain woke.
+- Later: he **was a captain** most of his life (cargo, some warfare) until a mutiny. History **16** on the sector. Intelligence **20** (adv) on both maps with Korran (Korran Int **6**). Can place the Split Current vs the Shoal, path to Varrow by memory, a "stay away" landmark they must pass, a tiny **tree doodle** with roots top and bottom.
+- Session 5 placeholder "Skipper" was an **out-of-character joke**, not an in-world slur (Nolan). Sheet is **Grung**. At the table he is **half grung, half bullywug** — narrative only, not mixed traits. Famous shanty to the **SpongeBob** tune (crew mutiny for fear he'd gone soft, wife left because he smuggled whores, nine planes). Wife is **Ellanormous Brownspot**. He would spend treasure on a ship and a new crew to win her back.
+
+### Lumen
+
+- Greenish called him a Nine Hells robot. Pip **initiative**, warhammer to the head, unconscious.
+- Korran: excellent work. **Threw him off the open deck** in hyperspeed. Body drifted, went spectral past the tail, vanished. **Dead** (Nolan).
+- Dottie: deny it. Lucy Insight **5**; Dottie told her anyway. Helm is soundproof; Lucy missed the fight.
+- Korran Investigation **17** on the room after drop-out: hallway log, who went into Greenish's cabin, observation pages, ink slash from the hit, empty journals, dense journals in **Primordial**, **5 gp** taken (Korran has it). Gathering information, not a smoking gun.
+
+### Day one color
+
+- **Wrench** talked to the drive (third check), napped before arrival.
+- Penguins served **sugar-glazed herring pie**, silent, stacked three bunks in a one-person cabin.
+- Pip munitions: Investigation fail for special loot. ~10 martial weapons, 20 bolts downstairs, basic rifle exists, no lasers. Ballistae: load / aim / fire again.
+- Lucy Deception **18** to empty Dottie and Wrench's room. Took Dottie's **Stone of Good Luck (Luckstone)** from the pillowcase (cat-head agate; attunement; +1 checks and saves; Lucy has it, not attuned yet) and a pair of **pants**. She **added** Luck to the Investigation roll; she did not reroll. All that roll got her was the luckstone. Religion **16** at the table (maybe Mastercat).
+- ~**14 hours** of hyperspeed. Korran announced 30 minutes to "docking."
+
+### Drop-out
+
+- **Not on the Shoal.** Mile of empty sea. Pale bank visible. Recent wreckage (couple of small hulls), lantern in a cracked porthole, figure in a bunk. Aft of the boarded wreck **obliterated**; **air envelope still up**.
+- Lucy Perception **18**, Pip **8**. They could motor the last mile in minutes.
+
+### Boarding the wreck
+
+- **Pip, Lucy, Greenish** jumped (**Lucy** cast Jump; rope). **Korran stayed** on a ballista.
+- Pip unarmed **nat 20**, fist as a maul, hatch explodes. **One-off** for the door, not a standing plasmoid attack. Inner door bangs open, lantern out.
+- **Astral elf**, pointed ears, eyes closed, almost out of air, **0 HP or close**. Not named. Not Varrow on camera.
+
+### Cliffhanger
+
+- Korran Perception **14**: *Star Ripper* jostles ~a foot. Dottie at the top of the stairs. **Another ship has just bumped them from behind.** No initiative. No level-up heard.
+
+### New canon from the table, confirmed after
+
+- Played **Monday, December 7, 2026**.
+- Matt played Greenish recovered. Shanty / mutiny / map 20 are table. Wife **Ellanormous Brownspot**. Sheet is **Grung**; half grung / half bullywug is narrative only. Ranger 5 (Hunter) / Cleric 2. "Skipper" was an OOC joke, not a slur.
+- **Lumen is dead** (dropped from hyperspeed). Marfa's books went with him. Journals in the room are **Primordial**. Korran has the **5 gp**.
+- They are **a mile outside** the Silver Shoal, in the **Astral Sea**. Wreck boarded; elf in play (might be an illusion). Second ship is **pirates** who approached sneakily; who/how/why still Nolan's.
+- **Level 8 postponed** until after Session 8 / when the encounters wrap.
+- Korran **exhaustion 0** (long rest counted).
+- Cat-head stone is Dottie's **Stone of Good Luck (Luckstone)**. Lucy has it, not attuned. Luck **added** to the roll; not a reroll.
+- Lucy cast **Jump** on the boarders. Pip's maul-fist was a **one-off** for the hatch.
+- Personal air bubble **24 hours**. Ballistae: single target, **16d6**, range **300/1200 ft**. Nobody attuned.
+- Day one travel **14 hours**. Still about a day to the Split Current.
