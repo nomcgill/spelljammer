@@ -1,10 +1,24 @@
 # Season 2 Encounters
 
-Every combat encounter of Season 2. The party is **level 7** going in, with [Megan](../npcs/megan-forthfang.md) fighting alongside them.
+Every combat encounter of Season 2. The party is **level 8** going into Session 9, still in this fight.
+
+## Session 8 — Hammerhead boarding (unfinished)
+
+Pickup: Lucy, Pip, and Greenish on the wreck; Korran on the ***Star Ripper***. Exactly **three** pirates. They want the Shrike. Run sheet was [`../season2/session8-plan.md`](../season2/session8-plan.md). Continues: [`../season2/session9-plan.md`](../season2/session9-plan.md).
+
+| Creature | CR | HP | AC | Notes |
+| --- | --- | --- | --- | --- |
+| [Captain Brask](../npcs/captain-brask.md) (hobgoblin) | 7 | 119 | 17 | **Oni** math. Named. Invis, regen. Fled up the stairs. Exact remaining HP `[unconfirmed]` |
+| [Gorrum Hollowhorn](../npcs/gorrum-hollowhorn.md) (minotaur) | 5 | 95 | 14 | **Tanarukk** math. **Dead** (Greenish ~57, between the eyes) |
+| [Skath](../npcs/skath.md) (Thri-kreen) | 7 | 142 | 17 | **Gladiator** math. Bloodied. Sword to Wrench. Exact remaining HP `[unconfirmed]` |
+
+**How it went:** Korran nat 20, Mirror Image, Faerie Fire. Lucy Fireball 33, carried the elf, named Brask (Persuasion 15), Sword Burst 10. Pip raged, ballista ~40 through the Hammerhead's eye, body-blocked invisible Brask. Greenish hunting rifle dropped Gorrum, then musket on Skath. Dottie 1 HP / paralyzed waist-down. Wrench 2 HP. Cliffhanger: Skath hostage. If the wreck party had not come back, Brask would have flown the Shrike.
+
+**Combined:** 356 HP, 7,600 XP. Level 7 going in. **Level 8** after, mid-combat.
 
 ## Session 1 — The Kenku assassin
 
-At the [Pie Parlor](../locations/bral-pie-parlor.md) on the Rock of Bral, just as [Marfa](../npcs/marfa-ruth.md) asked the party to help solve the Case of the Missing Stromboli.
+At the [Pie Parlor](../locations/bral-pie-parlor.md) on the Rock of Bral, just as [Marfa](../npcs/marfa-ruth.md) asked the party to help solve the Case of the Missing Stromboli. [Megan](../npcs/megan-forthfang.md) was still with the party.
 
 | Creature | CR | Notes |
 | --- | --- | --- |

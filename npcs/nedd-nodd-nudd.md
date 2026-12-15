@@ -47,3 +47,7 @@ Montage at the hatch. They do not speak. Nods, looks, a wing high-five. Dottie: 
 ### Session 7
 
 First meal: **sugar-glazed herring pie**, six plates, silent delivery to Korran, Lucy (helm chart table), Dottie, and Pip (who slurped plates off their wings). They stacked **three tiny bunks** in a one-person cabin from cargo scrap. They heard the Lumen racket; they did not speak.
+
+### Session 8
+
+Lucy yelled **"Triple Double Ds! I need you to man the ballista!"** They **did not hear**. They stayed in the **galley** the whole fight, huddled in the corner, out of sight. They have not left.

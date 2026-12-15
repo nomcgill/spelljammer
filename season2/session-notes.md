@@ -538,3 +538,52 @@ Played Monday, December 7, 2026. Plan: [`session7-plan.md`](session7-plan.md). T
 - Lucy cast **Jump** on the boarders. Pip's maul-fist was a **one-off** for the hatch.
 - Personal air bubble **24 hours**. Ballistae: single target, **16d6**, range **300/1200 ft**. Nobody attuned.
 - Day one travel **14 hours**. Still about a day to the Split Current.
+
+---
+
+## Session 8 — Hammerhead boarding, Gorrum dead, Brask flees, Skath hostage
+
+Played Monday, December 14, 2026 (into the 15th). Plan: [`session8-plan.md`](session8-plan.md). Transcript: [`session8-summary.md`](../transcripts/season2/session8-summary.md). Next: [`session9-plan.md`](session9-plan.md), Monday, December 21.
+
+**Pickup:** Lucy, Pip, Greenish on the wreck with the unnamed astral elf. Korran on the *Star Ripper*. Hammerhead bumped them.
+
+All four played. Drew lost his voice (OOC).
+
+### Boarding
+
+- Korran Perception **nat 20**. Three pirates onto the stern. Hammerhead **did not ram**. **No grapples** spoken. Minotaur **grabbed Dottie** and pulled her under.
+- Looks at the table: Thri-kreen (sand, black joints, four arms, copper wire); hobgoblin (navy coat, **chipped** tusk, thin blade); minotaur (too wide, two-handed axe).
+- Korran: "Gods! We're being boarded!" **Faerie Fire** beacon. Pink light. Lucy carried the elf (he did not stir). **No heal.** Backpack in the cabin **not taken**.
+
+### Fight (did not finish)
+
+- Init: Korran first; Greenish **17**, Lucy **13**.
+- Korran **Mirror Image** (2nd) in the minotaur's face. Pip raged, **16d6 ballista ~40** through the Hammerhead's right eye. Lucy **Fireball 33** on the Hammerhead. Lucy saw someone in **her helm seat**.
+- Greenish **hunting rifle 2d10**: ~**57** into the minotaur, shot between the eyes. **Dead** (unnamed at the table; name is Gorrum Hollowhorn — not secret, just not known). Then swapped to a **musket**.
+- Hobgoblin at the helm, invisibility, purple psychic. Lucy Persuasion **15**: **"Captain Brask"** (table said Brass; wiki is Brask). Wound steaming shut (regen).
+- Thri-kreen at the **drive** with Wrench. Dottie hand almost cut off, then OA in the back, face-down.
+- Brask **moved the *Star Ripper* a few feet**, then **stopped it** to fight the three who came back. If they had not come back, he and his two men **would have flown the Shrike away**; Korran would have been the only PC aboard.
+- Korran's second **Faerie Fire** outlined Brask (Dex 7). Brask hit Korran; **Korran's concentration broke**. Brask vanished **up the stairs**. Lucy **Sword Burst 10 force** clipped him.
+- Last beat: Thri-kreen (unnamed; Skath) **bloodied**, sword to **Wrench's throat**, telepathy to Korran and Greenish: let me off this ship.
+
+### Cliffhanger
+
+- Gorrum **dead** in the hall.
+- Brask **alive**, invisible, on/near the stairs.
+- Skath **alive**, hostage Wrench.
+- Dottie **1 HP**, whimpering, **paralyzed from the waist down** (deep back slice; HP restore does not walk her).
+- Wrench **2 HP**, dazed, blade at throat.
+- Elf **0 HP** on a ballista until someone heals him. Still unnamed.
+- Penguins huddled in the **galley** the whole fight; they **did not hear** Lucy's shout.
+
+### New canon from the table, confirmed after
+
+- Played **Monday, December 14, 2026**. Next **Monday, December 21**.
+- **Level 8** for Session 9, mid-combat.
+- Brask is **well known in this area** of the Astral Sea. **History 14+** to know who he is. Zenith and most at the Shoal docks know. Very powerful and smart; this fight shows he was **already spent** (barely won vs Zenith's ship — many powerful astral elves) **and** the PCs are actually quite powerful.
+- Other wreck rooms: crime scenes of those elves. Backpack belongs to that ship's **boatswain** (some valuables, mostly traveler-pack).
+- Hammerhead: **empty of crew**. Cargo **8,500 gp** of random treasures (kinds of things in Session 9 prep). Still kissed to the stern.
+- Ballistae **start loaded**. One has been fired. Tusk is **chipped**, not a bolt-head.
+- Greenish keeps **hunting rifle and musket**. Hunting ammo rare: started with **10**, used **3**, **7** left. Boxes of 10–20. Musket ammo is plentiful.
+- Skath was looking for the **engineer** (could mess with the boarding). Did not expect Dottie. Giffs fighting back complicated it. Leave the rest until he talks.
+- Minotaur (and Brask / Skath if slain and searched) should have **cool magic**. Not chosen yet.

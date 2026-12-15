@@ -2,7 +2,7 @@
 
 **Appears in:** Season 2 (Session 5 approaching, Session 6–7 aboard)
 
-Grung Ranger 5 (Hunter) / Cleric 2 (Divine Order: Protector) — level 7. **Navigator / sailing master** on the ***Star Ripper***. Campaign: The Next Jump.
+Grung Ranger 5 (Hunter) / Cleric 2 (Divine Order: Protector) going into Session 8. **Level 8** starting Session 9 (Nolan requested after Session 8). Build at 8 `[unconfirmed]` until Matt says. **Navigator / sailing master** on the ***Star Ripper***. Campaign: The Next Jump.
 
 - **Sheet:** Matt pasted his D&D Beyond page after Session 7 (no public character URL in the dump)
 - **Player:** Matt
@@ -97,10 +97,11 @@ Attacks include Archery (+2) and Gunner (no Loading). All three are Reload, Two-
 | **Antimatter Rifle** | +9 | 120/360 | 6d8+4 necrotic | Sap |
 | **Laser Rifle** | +9 | 100/300 | 3d8+4 radiant | Slow |
 | **Enspelled Hunting Rifle** | +9 | 80/240 | 2d10+4 piercing | Slow |
+| **Musket** | — | — | 1d12 | — |
 
-Enspelled Hunting Rifle: **6 charges**.
+Enspelled Hunting Rifle: **6 charges**. **Ammo is rare:** started the campaign with **10** bullets, used **3**, **7** left. Buy (expensive) or find (boxes of 10–20). Session 8: he **killed the minotaur** with this rifle, then **switched to a musket** for Skath. He **keeps both**. Musket ammo is plentiful.
 
-Whether he brought all three aboard the *Star Ripper* was not said at the table. Pip's munitions survey found a basic rifle in the locker and **no** laser / antimatter rifles in the ship's stores.
+Whether he brought the laser / antimatter rifles aboard was not said at the table. Pip's munitions survey found a basic rifle in the locker and **no** laser / antimatter rifles in the ship's stores.
 
 ## Spells prepared
 
@@ -133,7 +134,7 @@ Willing to work with the Ruths, and free this week (Dottie: only sailing master 
 
 ## Status
 
-Aboard the ***Star Ripper***, on the wreck outside the [Silver Shoal](../locations/silver-shoal.md) as of the Session 7 cliffhanger. Cabin **furthest from the helm**. Played Session 6 sick (fermented asteroid oyster). Played Session 7 **recovered**, Scottish pirate diction, "captain on deck."
+Aboard the ***Star Ripper***, **level 8**, mid-combat Session 8 cliffhanger. Cabin **furthest from the helm**. Played Session 6 sick. Played Session 7 **recovered**. Played Session 8. Do not NPC him.
 
 **Marfa's lock:** sailing masters willing to work with the [Ruths](../npcs/marfa-ruth.md) are rare. He is the only one of those **available this week**. Dottie said that at the table.
 
@@ -150,3 +151,7 @@ Matt played him **ill**. Dottie named him Greenish Brownspot, fermented asteroid
 ### Session 7
 
 Recovered. Split the helm with Lucy. History **16** on the sector. Intelligence **20** (advantage) on both maps: Split Current vs Shoal, path to Varrow by memory, stay-away landmark they must pass (tree doodle). Shanty / mutiny / Ellanormous. Backed Pip on Lumen. Jumped to the wreck with Lucy and Pip (Lucy cast Jump). Cliffhanger: in the dark cabin with the astral elf. He has **no darkvision**.
+
+### Session 8
+
+Init **17**. Jumped back. **Hunter's Mark** + hunting rifle dropped [Gorrum](../npcs/gorrum-hollowhorn.md) (~57, between the eyes). Then **musket**. Crit 32 on [Skath](../npcs/skath.md); Skath parried a later shot. **Magic Weapon** 3rd (+2, 1 hour, not concentration). Took **15 slashing** from Brask. Skath's telepathy: stay back or the engineer gets it. **Level 8** after.

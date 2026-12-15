@@ -122,4 +122,8 @@ Townhome sleepover. Greenish boards **ill**; Matt played him sick. Lumen and the
 
 ### Session 7
 
-Day one in hyperspeed (**14 hours**). Korran long-rests (**exhaustion 0**). Greenish, recovered, splits the helm with Lucy. Pip knocks [Lumen](../npcs/lumen.md) out; Korran throws him overboard; **Lumen is dead**. Maps: Greenish Int 20 places the Split Current vs the Shoal and a stay-away landmark they must pass. They drop out **a mile outside** the Silver Shoal (Astral Sea). Lucy, Pip, and Greenish board a recent wreck (air envelope still up, aft destroyed) and find an astral elf at 0 HP (might be an illusion). Korran stays on the *Star Ripper*. A **second ship bumps them** — pirates, sneak approach. No pirate fight. Level 8 postponed until after Session 8.
+Day one in hyperspeed (**14 hours**). Korran long-rests (**exhaustion 0**). Greenish, recovered, splits the helm with Lucy. Pip knocks [Lumen](../npcs/lumen.md) out; Korran throws him overboard; **Lumen is dead**. Maps: Greenish Int 20 places the Split Current vs the Shoal and a stay-away landmark they must pass. They drop out **a mile outside** the Silver Shoal (Astral Sea). Lucy, Pip, and Greenish board a recent wreck (air envelope still up, aft destroyed) and find an astral elf at 0 HP. Korran stays on the *Star Ripper*. A **second ship bumps them** — pirates, sneak approach. No pirate fight. Level 8 postponed until after Session 8.
+
+### Session 8
+
+Hammerhead boarding. Korran nat 20. [Gorrum Hollowhorn](../npcs/gorrum-hollowhorn.md) **dead** (Greenish hunting rifle). Lucy named **Captain Brask** (Persuasion 15). Brask moved the *Star Ripper* a few feet, stopped it, fled invisible up the stairs. [Skath](../npcs/skath.md) has a blade on Wrench. Dottie 1 HP, waist-down paralysis. Wrench 2 HP. Zenith 0 HP on a ballista. Penguins huddled in the galley. Fight not finished. **Level 8** for Session 9. Next Monday, December 21.

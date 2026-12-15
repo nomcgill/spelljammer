@@ -50,3 +50,7 @@ Named the ***Star Ripper***. Full crew aboard: Dottie, Wrench, [Lumen](../npcs/l
 ### Session 7
 
 Day one (**14 hours**). Greenish sat the helm. **Lumen thrown overboard — dead.** Dropped out a mile outside the Silver Shoal (Astral Sea) at recent wreckage. Lucy, Pip, Greenish jumped to the wreck (Lucy cast Jump). Korran on a ballista. A **second ship bumped** the *Star Ripper* — pirates, sneak approach. Nobody attuned a ballista. 20 bolts still in munitions.
+
+### Session 8
+
+Hammerhead kissed the stern. Brask **moved the Shrike a few feet**, then **stopped it** (no longer drifting) to fight. If the wreck party had not come back, he would have **flown it**. Ballistae **start loaded**; Pip fired **one** (~40 of 16d6). Fight unfinished. Wrench 2 HP at the drive. Dottie 1 HP, paralyzed waist-down. Penguins in the galley corner.

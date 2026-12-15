@@ -13,6 +13,8 @@ The name on **Varrow & Daughters, Fine Spices**. **Astral elf.** First name and 
 - He bought **the grower's mark and the merchant route** from [Tino Fennetti](tino-fennetti.md) after learning Tino meant to use them himself.
 - Before that, per [Marfa](marfa-ruth.md) in Session 5, he **coordinated** the pepper for the Ruths **without having the route himself**.
 - He plans to **use the growers' trust to raid them** (Nolan).
+- **Has not established the new trade route yet** (Nolan, prep; not said at the table). He thought Tino's inner route was enough, **ghosted the old contacts**, and is now **lost near the groves** because paper does not walk you onto the island. **The grower's mark only works once you are there.**
+- He still **owes the rest of the payment** on the **previous shipment** to the crew that was waiting at the [Silver Shoal](../locations/silver-shoal.md). He did not show. That crew included [Zenith Moonveil](zenith-moonveil.md). Do not put a Varrow courier on the Shoal.
 - The Speak with Dead on [Krysta](krysta.md)'s head: *"The one with the daughters. They smell of..."*
 
 ## Look

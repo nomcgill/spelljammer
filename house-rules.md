@@ -76,6 +76,9 @@ Nolan reskins published stat blocks freely rather than using the creature as wri
 - **Megan Forthfang**, a Leonin king, uses **Xenk Yendar**'s stat block (CR 10) but is "as strong as a level 17 Paladin," and casts spells Xenk doesn't have.
 - **The silver plasmoid** uses **Drow Inquisitor (Summoner Variant)** (CR 14).
 - **A Feyr's bronze eyes** can imprison a Chwinga's essence — not a published property.
+- **Captain Brask** (hobgoblin spellblade) uses **Oni** (*Monster Manual* 2025, CR 7). Sword, not claws. Ignore Shape-Shift and fly. Regen 10 unless he is at 0 HP.
+- **Gorrum Hollowhorn** (minotaur) uses **Tanarukk** (MPMM, CR 5). Boarding axe, not a greatsword. Gore, not a bite. No demonic or orc look.
+- **Skath** (Thri-kreen) uses **Thri-kreen Gladiator** (*Boo's Astral Menagerie*, CR 7). Shortswords and thrown blades, not gythka/chatkcha names at the table.
 
 The rule of thumb: the stat block is a starting point for numbers, and the fiction overrides it.
 
@@ -85,7 +88,7 @@ The rule of thumb: the stat block is a starting point for numbers, and the ficti
 - **Inspiration is awarded for birthdays.** Pip got one for his player's.
 - **Giffs and pizza** (Season 2, Session 5): said at the table that Giffs are a pizza-only diet. **Possibly canonical** (Nolan). Don't treat it as locked.
 - **Exhaustion / time awake** (Season 2, Session 5–7): the PCs had been awake **22 hours** before they split for the night. Lucy and Pip long-rested Session 5. Korran skipped that rest; **Exhaustion 1** at the start of Session 7. **2024 rules:** −1 on d20 tests per level. Session 7: he **took a long rest** in bed one. **Exhaustion 0** after (Nolan).
-- **Shrike ballistae** (Season 2, Session 6–7, spoken; numbers locked after Session 7): **three** mounted. Art shows three. **Load, aim, fire** (three actions). **20 bolts** (kept in munitions, not pre-loaded on deck). **Single target.** Damage is **16d6** (double a fireball's dice). Range is **300/1200 ft** (double a longbow). A spellcaster can spend a spell slot to replace load with a **force** bolt. Magical use needs attunement. **Nobody attuned** as of the Session 7 cliffhanger.
+- **Shrike ballistae** (Season 2, Session 6–8): **three** mounted. Art shows three. **Load, aim, fire** (three actions). **They start loaded** (Nolan, Session 8). **One has been fired** (Pip, ~40 of 16d6). **20 bolts** started in munitions. **Single target.** Damage is **16d6**. Range **300/1200 ft**. A spellcaster can spend a spell slot to replace load with a **force** bolt. Magical use needs attunement. **Nobody attuned**. Pip, while raging as War Master, **bonus-action aimed** (spoken Session 8).
 - **Shrike travel** (Season 2, Session 6–7): Bral to Split Current is **two days** at **3 mmph**. Not fuel-gated. First stop is the [Silver Shoal](locations/silver-shoal.md), a **charted rock-bank**. Session 7: **14 hours** in, they dropped out **about a mile short** at recent wreckage (entity of note). Auto-exit still applies. Still about a day from the Split Current.
 - **Air envelopes:** the ship carries a bubble. Overlapping bubbles contaminate (*Star-Reaver*). **Personal bubble duration is 24 hours** (Nolan, after Session 7). That overrides both the "couple of minutes" said at the table and the book's 1-minute creature envelope.
 

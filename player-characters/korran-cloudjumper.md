@@ -105,6 +105,8 @@ The party's scout and infiltrator, and the one whose past keeps steering the plo
   - Launched toward the [Silver Shoal](../locations/silver-shoal.md). Exhaustion **1** (2024, −1) still on at the start of Session 7.
 - **Session 7.**
   - **Long rest** in bed one. **Exhaustion 0** after. Praised Greenish and Pip for Lumen; **threw Lumen overboard** (Lumen is **dead**). Maps with Greenish (Int 6 vs Greenish 20). Stayed on the *Star Ripper* at a ballista while the others jumped. Perception **14**: second ship bump (**pirates**, sneak approach). Investigation **17** on Lumen's room; took **5 gp**. **Only he looked** at the foreign journals (**Primordial**; he does not read it). Remembered a minotaur named Wrench on the *Star-Reaver* belting Greenish's shanty.
+- **Session 8.**
+  - Perception **nat 20** on the boarders. **"Gods! We're being boarded!"** Faerie Fire beacon. **Mirror Image** (2nd) vs the minotaur. Fought Gorrum in the hall. Second Faerie Fire outlined Brask (Dex 7); **his concentration broke** when Brask hit him. Refused to ask the minotaur's name. Skath's telepathy: stay back or Wrench gets it. If the others had not come back, Brask would have **flown the ship with Korran still on it**. **Level 8** after.
 
 ## Threads on him
 

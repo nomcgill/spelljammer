@@ -102,7 +102,7 @@ Nolan's rulings on contradictions in the Season 1 notes, including the ones he m
 ## Open after Season 2, Session 4
 
 - ~~**The warehouse machine.**~~ **Answered:** [Roger](../npcs/roger.md), a giant space hamster on a treadwheel crane. Name in his own head. Left there.
-- ~~**What Varrow left behind**~~ **partly answered:** photo (left), torn recipe, Split Current chart (Korran), one Sending Stone (Lucy). Whether Varrow has already sailed is still open.
+- ~~**What Varrow left behind**~~ **partly answered:** photo (left), torn recipe, Split Current chart (Korran), one Sending Stone (Lucy). **He has already sailed** (Nolan, prep). Near the groves, **lost**; navigator cannot find the mark's destination. Not established at the table yet.
 - **The Fennetti invoice.** The Annex billed the family **76,225 gp**. Who among the Fennettis or Ruths hears about that, and what they do, is open. Not mentioned to Marfa in Session 5.
 - ~~**Lucy's failed Persuasion.**~~ **Answered:** she's been in prison, so the Annex doesn't currently have her face in the system as a Ruth.
 - **The Loxodon artificer's name.**
@@ -126,19 +126,32 @@ Nolan's rulings on contradictions in the Season 1 notes, including the ones he m
 - **Cuts.** Still not locked. Dottie is unsure; she knows listening to Korran could be a fortune more than Marfa's contract.
 - ~~**Dottie / Babe.**~~ **Answered:** she is **not** reporting. Letter was not mailed.
 - ~~**Gloamcast vs Gloambeard.**~~ **Answered:** **Gloambeard** is canon. Page: [`npcs/gloambeard.md`](../npcs/gloambeard.md).
-- ~~**Level 8.**~~ **Answered:** postponed until **after Session 8** / when the encounters wrap.
+- ~~**Level 8.**~~ **Answered:** they **level to 8** for Session 9, mid-combat.
 - ~~**Helm.**~~ **Answered:** Lucy, first shift. He asked; she agreed.
 - ~~**Greenish as doctor.**~~ **Answered:** Cleric 2 (Cure Wounds, Healing Word, Divine Spark). He pointed at himself in Session 6.
 - ~~**Lumen and the treasure.**~~ **Answered:** off the books. Lumen did not know. Lumen is **dead**.
 
 ## Open after Season 2, Session 7
 
-- **Elf at the wreck outside the Silver Shoal.** Distressed astral elf, not Varrow on camera. Found at **0 HP or close**, almost out of air. **Might be an illusion** (Nolan). Bait vs victim still undecided.
-- **The bumping ship.** **Pirates.** They approached sneakily. Who they are, how they board, and motivation still Nolan's.
+- ~~**Elf at the wreck outside the Silver Shoal.**~~ **Answered:** [Zenith Moonveil](../npcs/zenith-moonveil.md). Not Varrow, not a courier, not that ship's navigator. Waited for the rest of Varrow's payment; no one came; pirates (the bumping ship) killed the rest, left him as a **lure** because the merchant was empty. Grove landmarks are **in his head**. He does **not** know a merchant went past. Recruit / ransom / lose him is play.
+- ~~**Shoal docks / pirate gossip.**~~ **Answered:** docks on the **far side** of the bank (not visible from this wreck). Pirates can repeat rumor **with no name**: a merchant went past; word it is circling **up-current**. Grove-pilot talk is **quiet**, not open.
+- ~~**Do the pirates know Zenith's head is worth more than a lure?**~~ **Answered: no.** They never asked. They want things they can put their hands on.
+- ~~**The bumping ship.**~~ **Answered:** a **Hammerhead**, down to **three** after hitting Zenith's ship (Brask **barely won**; many powerful astral elves). Did not ram — they want to steal the *Star Ripper*. **[Captain Brask](../npcs/captain-brask.md)** (famous in this stretch, History **14+**), **[Gorrum Hollowhorn](../npcs/gorrum-hollowhorn.md)** (**dead**), **[Skath](../npcs/skath.md)** (hostage on Wrench). Names not secret, just not known. If the wreck party had not come back, Brask would have **flown the Shrike**. Hammerhead **empty**; cargo **8,500 gp** (Session 9 prep).
 - ~~**Lumen.**~~ **Answered:** **dead.** Thrown out of hyperspeed. Marfa's books are gone. Pip's "crewmate watching the books" is gone.
 - ~~**Cat-head stone.**~~ **Answered:** Dottie's. **Stone of Good Luck (Luckstone)**. Lucy has it. Attunement required; +1 to ability checks and saves while on her person. Not attuned at the table yet. Luck **added** to the roll; not a reroll.
 - ~~**Air bubble timer.**~~ **Answered:** **24 hours.**
 - ~~**Wildspace vs Astral Sea at the Shoal.**~~ **Answered:** **Astral Sea.** [`house-rules.md`](../house-rules.md#wildspace-vs-the-astral-sea).
 - ~~**Greenish's sheet.**~~ **Answered:** [`player-characters/greenish-brownspot.md`](../player-characters/greenish-brownspot.md). Grung Ranger 5 (Hunter) / Cleric 2. Half grung / half bullywug is **narrative only**. Wife **Ellanormous Brownspot**. No darkvision. "Skipper" was an OOC joke.
 - ~~**Lumen's Primordial journals.**~~ **Answered:** they are Primordial. **Only Korran looked**; he does not read it, so they stayed unidentified at the table. Not said that anyone took them.
-- **Pirates (Session 8).** Who they are, boarding method, motivation. Established: they are pirates, they approached sneakily.
+- ~~**Pirates (Session 8).**~~ **Answered:** see bumping ship, above. Run sheet: [`season2/session8-plan.md`](../season2/session8-plan.md).
+- **The tree doodle.** Stay-away mark, roots top and bottom, "doodled by a child." **After** the Split Current (Nolan). Which branch — Varrow's road or the hoard — is still open. The party has not placed it.
+
+## Open after Season 2, Session 8
+
+- ~~**Level 8.**~~ **Answered:** they **level to 8** for Session 9, mid-combat. Builds `[unconfirmed]` until the players say.
+- ~~**Zenith's 0 HP.**~~ **Answered:** a **heal wakes him**. Keep-under is over. Still unnamed. On a ballista.
+- **Dottie's legs.** 1 HP, **paralyzed from the waist down**. HP restore does not walk her. What spell/item fixes it is `[unconfirmed]`.
+- **Pirate magic loot.** Gorrum (dead, hall) should have something cool. Same for Brask and Skath **if** slain and searched. **Not chosen.** Park: [`season2/session9-plan.md`](../season2/session9-plan.md).
+- **Boatswain backpack.** Still on the wreck. Draft in Session 9 plan. Not taken.
+- **Skath's full intent.** Looking for the engineer; did not expect Dottie. Rest waits until he talks.
+- **Greenish level 8 sheet.** Hunting rifle **7** bullets left (started 10, used 3). Musket plentiful. Hammerhead has a box of 12 hunting rounds if they look.

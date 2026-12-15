@@ -1,12 +1,12 @@
 # NPCs
 
-One file per named NPC. Status is as of Season 2, Session 7.
+One file per named NPC. Status is as of Season 2, Session 8.
 
 **Carries forward?** says whether an NPC is expected to return in later seasons: `Yes`, `Season 1 only`, or `Undecided` (Nolan hasn't said yet).
 
 ## Travelling with the party
 
-The party is **a mile outside** the [Silver Shoal](../locations/silver-shoal.md) on the ***Star Ripper***. Lucy, Pip, and Greenish are on a wreck. Korran is on deck. A second ship just bumped them. [Lumen](lumen.md) was thrown overboard in Session 7. [Megan](megan-forthfang.md) left after Speak with Dead. [Jetson](jetson.md) is on Bral with [Bugsy](bugsy.md), grounded. Do not NPC Greenish.
+The party is **a mile outside** the [Silver Shoal](../locations/silver-shoal.md) on the ***Star Ripper***, **level 8**, mid-combat. [Lumen](lumen.md) is dead. [Megan](megan-forthfang.md) left after Speak with Dead. [Jetson](jetson.md) is on Bral with [Bugsy](bugsy.md), grounded. Do not NPC Greenish. Next: [`../season2/session9-plan.md`](../season2/session9-plan.md).
 
 ## Korran's Shrike crew
 
@@ -14,10 +14,10 @@ The party is **a mile outside** the [Silver Shoal](../locations/silver-shoal.md)
 
 | NPC | What they are | Status | Carries forward? |
 | --- | --- | --- | --- |
-| [Dottie](dottie.md) | Giff boatswain; Marfa's first | Met Korran, Session 5 | Yes |
-| [Rocco "Wrench"](rocco-wrench.md) | Giff engineer; chose the name | Met Korran, Session 5; passed | Yes |
+| [Dottie](dottie.md) | Giff boatswain; Marfa's first | **1 HP**, waist-down paralysis | Yes |
+| [Rocco "Wrench"](rocco-wrench.md) | Giff engineer; chose the name | **2 HP**, Skath's blade at his throat | Yes |
 | [Lumen](lumen.md) | Autognome purser; Marfa's accountant, so the trip doesn't sink the parlor | **Dead** — thrown out of hyperspeed, Session 7 | No |
-| [Nedd, Nodd, and Nudd](nedd-nodd-nudd.md) | Dohwar stewards; 3 for the price of 2; silent, glazed | Aboard, Session 6 montage | Yes |
+| [Nedd, Nodd, and Nudd](nedd-nodd-nudd.md) | Dohwar stewards; 3 for the price of 2; silent, glazed | Galley corner, huddled, did not hear Lucy | Yes |
 
 Unused drafts, available later:
 
@@ -34,7 +34,18 @@ Unused drafts, available later:
 | [Alkgleb](alkgleb.md) | Plasmoid mothership general | Aboard the mothership; the party got away | Yes |
 | [Kirrak](kirrak-freelin.md) | Tortle, CEO of Freelin Corp, Tamenik's nephew | Aboard the mothership; the party got away | Yes |
 | [Aryndac](aryndac.md) | Githyanki guard who sabotaged the drive | Alive, teleported away, unaccounted for | Season 1 only |
-| [Varrow](varrow.md) | Astral elf, blonde; Varrow & Daughters; four daughters | Photo seen, left behind; probably Season 2's big bad | Yes |
+| [Varrow](varrow.md) | Astral elf, blonde; Varrow & Daughters; four daughters | Photo seen, left behind; probably Season 2's big bad. Prep: lost near the groves | Yes |
+| [Zenith Moonveil](zenith-moonveil.md) | Astral elf; grove-walker, not that ship's navigator | 0 HP on a ballista until a heal. Unnamed at the table | Yes |
+
+## Boarding the *Star Ripper* (Session 8, mid-fight)
+
+Hammerhead crew. Exactly **three**. Names not secret, just not known. Stat blocks are math only. Next: [`../season2/session9-plan.md`](../season2/session9-plan.md).
+
+| NPC | What they are | Status | Carries forward? |
+| --- | --- | --- | --- |
+| [Captain Brask](captain-brask.md) | Hobgoblin spellblade; Oni math CR 7. Famous in this stretch (History 14+) | Alive, invisible, fleeing up the stairs | Undecided |
+| [Gorrum Hollowhorn](gorrum-hollowhorn.md) | Minotaur; Tanarukk math CR 5 | **Dead** in the hall. Cool magic not picked yet | No |
+| [Skath](skath.md) | Thri-kreen Gladiator math CR 7 | Bloodied. Sword to Wrench's throat | Undecided |
 
 ## Allies and offscreen powers
 

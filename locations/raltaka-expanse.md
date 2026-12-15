@@ -8,7 +8,11 @@
 
 A **Wildspace system**, a pocket within the Astral Sea (Nolan, Season 2 Session 4). A jungle of floating islands. Home of the Cloudjumper Tribe and other primal Hadozee tribes.
 
-**Easy to find; hard to travel.** The Expanse itself isn't difficult to locate. **Specific merchant routes within it are.** The route [Tino Fennetti](../npcs/tino-fennetti.md) bought from the Psurlons and sold to Varrow is one of those inner routes, not the way to find the Expanse. **The Split Current** is a fork in the warm gold stream **inside** the Expanse, on that inner route. It is not a second system. Varrow's office chart, now with Korran, labels it in Common. It is the **same stretch** of the Expanse as Korran's treasure map. Session 6: Lucy and Greenish overlapped them — same territories, not sequential maps. Halfway from Bral is the [Silver Shoal](silver-shoal.md). Two days Bral → Split Current. Both the Varrow job and the treasure sit that way **for now**.
+**Easy to find; hard to travel.** The Expanse itself isn't difficult to locate. **Specific merchant routes within it are.** The route [Tino Fennetti](../npcs/tino-fennetti.md) bought from the Psurlons and sold to Varrow is one of those inner routes, not the way to find the Expanse. **The Split Current** is a fork in the warm gold stream **inside** the Expanse, on that inner route. It is not a second system. Varrow's office chart, now with Korran, labels it in Common. It is the **same stretch** of the Expanse as Korran's treasure map. Session 6: Lucy and Greenish overlapped them — same territories, not sequential maps. Halfway from Bral is the [Silver Shoal](silver-shoal.md). Two days Bral → Split Current.
+
+**The fork (Nolan, after Session 7):** the [Silver Shoal](silver-shoal.md) is **not** the last place the two maps share. **The Split Current is.** Both jobs ride the same heading until that fork; after it, Varrow one way and the hoard the other. Session 6 already said they would not have to pick *yet*. Session 7: Greenish listed the way to the Split Current, the way to Varrow, and the way to the treasure; Matt said they will have to choose at the Split Current, and got a yes.
+
+**The tree doodle** (stay-away mark, roots off the top and the bottom, "doodled by a child") sits **after** the Split Current, on the way to **either** the treasure **or** Varrow — Nolan has not picked which. Greenish pointed it out in Session 7 and said they must pass it. The party has **not** placed it on a branch yet.
 
 The plane had an **excessive amount of gold**. The Hadozee tribes respected that gold as part of nature and used it in crafts rather than as currency.
 
@@ -75,4 +79,4 @@ Lucy Helped Greenish compare Varrow's chart to the treasure map. Overlap of the 
 
 ### Session 7
 
-Greenish Int **20**: Split Current vs the Shoal, path to Varrow by memory, a stay-away landmark they must pass. They dropped out a mile outside the Silver Shoal. They have **not** reached the Split Current or the Expanse groves.
+Greenish Int **20**: Split Current vs the Shoal, path to Varrow by memory, a stay-away tree doodle they must pass. They dropped out a mile outside the Silver Shoal. They have **not** reached the Split Current or the Expanse groves. The tree is **after** the fork; they have not placed which branch.

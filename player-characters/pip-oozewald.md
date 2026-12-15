@@ -101,6 +101,8 @@ The front line, and the reason the enemy can find them.
   - **War Master.** Pressed Korran on the cut and on Gloambeard being dead. Home planet is somewhere in the Expanse (from his memory). 10 gp in his chest.
 - **Session 7.**
   - **Knocked Lumen unconscious** (initiative, warhammer). Korran threw him off; Lumen is **dead**. Second thoughts after. Munitions Investigation fail. Slurped sugar-glazed herring pie off penguin wings. Unarmed **nat 20** as a maul-fist, wreck hatch exploded — **one-off** for the door. On the wreck with Lucy and Greenish at the cliffhanger. Marfa's "crewmate watching the books" is gone because of him.
+- **Session 8.**
+  - Lost his **voice** (OOC). Jumped back. **Raged.** **War Master bonus-action aim**; ballista **16d6 ~40** through the Hammerhead's right eye. Warhammer on Skath; OA 9 as he left. **Athletics 23** into invisible Brask; body-blocked. Frightened (psychic). Musket miss. **Level 8** after.
 
 ## Threads on him
 

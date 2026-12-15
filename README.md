@@ -19,7 +19,7 @@ Season 1 ran seven sessions. The party escaped Warden's Maw and spent the whole 
 
 Season 2 is under way, and its main plot driver is **Korran's past**. The party is **Korran (Brad), Luckyluciano (Nicole), Pip (Drew), and [Greenish Brownspot](player-characters/greenish-brownspot.md) (Matt)**; [Tamenik](player-characters/tamenik-freelin.md) went home in Session 1. Matt played Session 6 ill and Session 7 recovered.
 
-As of Session 7 the ***Star Ripper*** is **a mile outside** the [Silver Shoal](locations/silver-shoal.md). Lucy, Pip, and Greenish are on a recent wreck with an astral elf at 0 HP. Korran is on deck. A **second ship just bumped** them. [Lumen](npcs/lumen.md) was thrown overboard in hyperspeed. No pirate initiative yet. Log in [`season2/session-notes.md`](season2/session-notes.md#session-7). Transcript: [`transcripts/season2/session7-summary.md`](transcripts/season2/session7-summary.md). Start with [`plot/timeline.md`](plot/timeline.md) for the story so far, and [`plot/open-questions.md`](plot/open-questions.md) when prepping.
+As of Session 8 the ***Star Ripper*** is **a mile outside** the [Silver Shoal](locations/silver-shoal.md), **level 8**, mid-combat. [Gorrum Hollowhorn](npcs/gorrum-hollowhorn.md) is dead. [Captain Brask](npcs/captain-brask.md) fled invisible up the stairs. [Skath](npcs/skath.md) has a blade on [Wrench](npcs/rocco-wrench.md) (2 HP). [Dottie](npcs/dottie.md) is 1 HP, paralyzed from the waist down. [Zenith Moonveil](npcs/zenith-moonveil.md) is 0 HP on a ballista until a heal. [Lumen](npcs/lumen.md) is dead. Next: [`season2/session9-plan.md`](season2/session9-plan.md). Log: [`season2/session-notes.md`](season2/session-notes.md#session-8).
 
 ## Setting and rules
 
