@@ -4,6 +4,42 @@ Everything the notes name. Possession is tracked here. Each entry notes the seas
 
 ## Found in Season 2
 
+### From the Hammerhead (Session 9)
+
+Nolan, after the session. Who carries each item is `[unconfirmed]` unless it says so.
+
+**From the armory:**
+
+- **Last Call** (homebrew, rare, attunement): [Pip](player-characters/pip-oozewald.md) has it. It is on his D&D Beyond sheet. A **Warhammer, +1** with a head cut from a ship's anchor, crusted with living barnacles.
+  - **What the players heard at the table:** it is +1, it needs attunement, and it has an extra effect once attuned. **What the effect is stays secret until someone attunes (Nolan).**
+  - **When Pip attunes (Nolan, approved; not played yet).** Read this, then put the real item back on his sheet and let him read it:
+
+    > You sit with the hammer for an hour. Nothing happens. Then, one at a time, the barnacles open, and every one of them turns to face you. Somewhere in the anchor, something starts to hum. It's slightly flat.
+
+  - **If nobody thinks to attune:** the hammer hums in his bunk at night until somebody complains.
+  - **Drop Anchor:** 3 charges, all back at dawn. A charge is spent even if the target saves.
+  - **Hold Them:** on a hit, DC 15 Strength save or the target's Speed is 0 until the start of Pip's next turn.
+  - **Hold Fast:** as a Reaction, ignore being moved against his will or knocked Prone.
+  - **Flavor:** the barnacles hum before a fight, slightly flat. If he orders a drink, they open.
+- **5 hunting-rifle rounds, +1.** The magic is spent when a round hits.
+- **40 ordinary musket balls** in a biscuit tin.
+- **A breastplate** ([Lucy](player-characters/luckyluciano-ruth.md) has it, Nolan believes; her sheet lists only **light** armor, so check) with a very neat hole in it, tagged *LUCKY*. At the table Nolan called it an ordinary breastplate, "not plus one or anything." It is **Adamantine Armor (breastplate)**: official item, uncommon, no attunement. Any critical hit on the wearer becomes a normal hit. The crits go through the hole that is already there. **Players don't know yet.**
+- **A stuffed owlbear**, posed mid-roar, in a tiny captain's hat. The tag on its collar reads *FIRST MATE. NEVER ONCE COMPLAINED.* No effect yet; Nolan may make it special later.
+
+**Seen there, not taken as far as we know:** a harpoon as tall as Pip with the end bitten off, boarding axes, ordinary weapons of all kinds, and a duty roster with 27 names crossed out in the same handwriting.
+
+**From the cargo hold:** they took **everything**, 8,500 gp of goods. Itemized in the [Session 9 plan](season2/session9-plan.md#the-hammerhead). The plan's box of 12 ordinary hunting rounds never came up at the table.
+
+**From Skath's body:** a **Rope of Climbing**. Korran has it.
+
+**From Brask, alive:** Korran took his **Scimitar, +1** and **Cloak of Billowing**, and has both. Brask keeps asking for the scimitar back.
+
+**From Gorrum's body:** [Korran](player-characters/korran-cloudjumper.md) took the **Ring of the Ram** (rare, attunement). It was prepped with no charges left; it regains 1d3 at dawn.
+
+### Everything else
+
+**Lucy's laser gun ammo** (Nolan, after Session 9): **9 shots left.** Because the gun is so good, its ammunition is **hard to find**, like Greenish's hunting-rifle rounds. [Lucy](player-characters/luckyluciano-ruth.md) has it.
+
 **Ruby ring: a Ring of Disintegrate** (homebrew; found Season 2, Session 1). The [Kenku assassin](bestiary/season2-encounters.md#session-1--the-kenku-assassin) at the [Pie Parlor](locations/bral-pie-parlor.md) pulled off its glove and used this ring's Disintegrate on itself, turning to dust. Only the ring remains.
 - **Charges:** **none left.** The earlier note of one charge remaining is superseded (Nolan, after Season 2 Session 4).
 - **Where it comes from:** **every Kenku in The Unkindness wears a Disintegrate ring**, alongside a second ring with a spell of its own. Only this ring was found on the Session 1 Kenku.
@@ -26,7 +62,7 @@ Everything the notes name. Possession is tracked here. Each entry notes the seas
 
 **Stone of Good Luck (Luckstone)** (found Season 2, Session 7) — a real 5e item. Cat-head agate from **[Dottie](npcs/dottie.md)'s** pillowcase (one emerald eye, the other empty). **[Lucy](player-characters/luckyluciano-ruth.md) has it.** Requires attunement. *While this polished agate is on your person, you gain a +1 bonus to ability checks and saving throws.* Not attuned at the table yet. That find is **all** the Luck spend bought — she **added** her Luck bonus to the Investigation roll; she did not reroll it. Lucy also took a pair of Dottie's **pants**.
 
-**Greenish's hunting-rifle ammo** (Season 2, Session 8 lock) — [Greenish Brownspot](player-characters/greenish-brownspot.md). Rare and expensive. Started the campaign with **10** bullets, used **3**, **7** remaining. Usually found in boxes of **10–20**. Hammerhead hold has a **box of 12** if they look (Session 9 prep). Musket ammo is plentiful; hunting-rifle ammo is not.
+**Greenish's hunting-rifle ammo** (Season 2, Session 8 lock) — [Greenish Brownspot](player-characters/greenish-brownspot.md). Rare and expensive. Started the campaign with **10** bullets, used **3**, **7** remaining going into Session 9, and he fired **0** in Session 9. The crew also found **5 +1 rounds** on the Hammerhead. Usually found in boxes of **10–20**. Musket ammo is plentiful; hunting-rifle ammo is not.
 
 **5 gp from Lumen's backpack** (found Season 2, Session 7) — [Korran](player-characters/korran-cloudjumper.md). He has it.
 

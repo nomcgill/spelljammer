@@ -10,7 +10,7 @@ Aboard the ***Star Ripper***, a mile outside the [Silver Shoal](../locations/sil
 
 Session 7: watched Pip knock Lumen out, told Lucy (Insight 5) that Korran threw the body, will deny it if asked. Lucy Deception 18 got her out of her room; Lucy stole a pair of her **pants** and Dottie's **Stone of Good Luck (Luckstone)** from the pillowcase. Dottie does not have the luckstone anymore.
 
-**Session 8 cliffhanger:** **alive, 1 HP**, whimpering. [Gorrum](gorrum-hollowhorn.md) grabbed her at the stairs. A blade **almost cut her hand off**. Then [Skath](skath.md)'s OA in the back: a deep slice that **paralyzed her from the waist down**. Restoring HP does **not** walk her. How that gets fixed is `[unconfirmed]`. Face-down at the end; they could not tell if she was breathing — she is.
+**As of Session 9:** in her bed, wound closed by Greenish's Cure Wounds, **paralyzed from the waist down**. The crew knows it is permanent unless they find magic that can regrow a lost limb. She missed the feast and is sad to be left alone. Someone suggested a chair with wheels.
 
 She has run Ruth decks for thirty years: **cargo that never hits a registry, watches that get paid in hush.** Appeared in Season 2, Session 5; [Korran](../player-characters/korran-cloudjumper.md) met her at the docks. [Luckyluciano](../player-characters/luckyluciano-ruth.md) met her Session 6 (needled her about Babe; first mate vs bosun). Marfa called her "one of us."
 
@@ -51,3 +51,7 @@ Denied the Lumen killing, then told Lucy anyway. "This kind of ship, huh." Sides
 ### Session 8
 
 Grabbed by the minotaur. Hand nearly off. OA in the back. **1 HP**, waist-down paralysis. Looked up with tears when Greenish killed Gorrum. Tried to flee; Skath dropped her. Whimpering.
+
+### Session 9
+
+Greenish healed the wound. She pushed up on her hands and her legs would not move. *"I hate it here."* The triplets dragged her to bed by the arms.

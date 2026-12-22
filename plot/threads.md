@@ -1,8 +1,16 @@
 # Plot Threads
 
-Every thread the campaign has opened, with its status as of Season 2, Session 7. Each thread is tagged with the season it opened in — `(S1)` for Season 1, `(after S1)` for threads raised between seasons, `(S2)` for Season 2. Sourced from [`season1/session-notes.md`](../season1/session-notes.md) and the [Spelljammer Adventure Ideas](https://docs.google.com/document/d/1qV2FOTgUu6EJ_Ki1f8F3XIHX3K64nYGXikZsHe_P-h8/edit) doc.
+Every thread the campaign has opened, with its status as of Season 2, Session 9. Each thread is tagged with the season it opened in — `(S1)` for Season 1, `(after S1)` for threads raised between seasons, `(S2)` for Season 2. Sourced from [`season1/session-notes.md`](../season1/session-notes.md) and the [Spelljammer Adventure Ideas](https://docs.google.com/document/d/1qV2FOTgUu6EJ_Ki1f8F3XIHX3K64nYGXikZsHe_P-h8/edit) doc.
 
 ## Open and pressing
+
+**Zenith and Brask** `(S2)`. [Zenith](../npcs/zenith-moonveil.md) is unconscious in Korran's bed. [Brask](../npcs/captain-brask.md), who killed his entire crew, is a trusted, unguarded deckhand on the same ship. The players know Brask attacked the elf's ship, and have not connected the two. Any heal sets it off. Zenith can also name Varrow and find the groves.
+
+**Brask the deckhand** `(S2)`. Hired in Session 9. He gets along with the crew because they are driven by greed and power, like him. His loyalty goes wherever the loot is. He wants his scimitar back. The players don't know he is famous at the Shoal.
+
+**Dottie's legs** `(S2)`. Permanent unless the crew finds *Regenerate* or something as strong. She is [Marfa](../npcs/marfa-ruth.md)'s first, and Marfa will hear about it eventually.
+
+**The haul** `(S2)`. 8,500 gp of cargo, mostly goods that still have to be sold. It is the first real money toward Pip's deal with Marfa. The cut was never settled.
 
 **Pip's revolution** `(S1)`. Now on the Rock of Bral, Pip plans to **gather allies and lead a revolution against his usurping brother, the plasmoid king**. Pip sees the brother as the usurper, even though it was Pip's own coup that failed. **Session 5:** Marfa's price is locked (Persuasion 22): a piece of the kingdom, a seat at court, a share of the Expanse haul, and a crewmate watching the books. She will fund a stealth insertion against the brother **if** they bring enough back. **Session 7:** that crewmate was [Lumen](../npcs/lumen.md). Pip knocked him out; Korran threw him overboard. The books are gone.
 

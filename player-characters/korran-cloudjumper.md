@@ -107,12 +107,17 @@ The party's scout and infiltrator, and the one whose past keeps steering the plo
   - **Long rest** in bed one. **Exhaustion 0** after. Praised Greenish and Pip for Lumen; **threw Lumen overboard** (Lumen is **dead**). Maps with Greenish (Int 6 vs Greenish 20). Stayed on the *Star Ripper* at a ballista while the others jumped. Perception **14**: second ship bump (**pirates**, sneak approach). Investigation **17** on Lumen's room; took **5 gp**. **Only he looked** at the foreign journals (**Primordial**; he does not read it). Remembered a minotaur named Wrench on the *Star-Reaver* belting Greenish's shanty.
 - **Session 8.**
   - Perception **nat 20** on the boarders. **"Gods! We're being boarded!"** Faerie Fire beacon. **Mirror Image** (2nd) vs the minotaur. Fought Gorrum in the hall. Second Faerie Fire outlined Brask (Dex 7); **his concentration broke** when Brask hit him. Refused to ask the minotaur's name. Skath's telepathy: stay back or Wrench gets it. If the others had not come back, Brask would have **flown the ship with Korran still on it**. **Level 8** after.
+- **Session 9.**
+  - **Hypnotic Pattern** caught Brask and ended the chase. Knocked Skath back down the stairs. Intimidation 14, then 19.
+  - **Hired Brask** as a deckhand after a test of honesty. Insight 19: Brask was relaxing.
+  - Took the **Ring of the Ram** (natural 20), Brask's **Scimitar, +1** and **Cloak of Billowing**, and the **Rope of Climbing**.
+  - Threw a feast on deck. Everyone has Inspiration. An unconscious elf is in his bed.
 
 ## Threads on him
 
 The captain called him "the only one left" of the *Star-Reaver*'s crew — true, because Korran killed the rest, and the captain does not appear to know it. Korran hasn't told the party either.
 
-**His mother** is an open question and a possible plot motivation (Nolan). He never saw her again after the raid, and he never tried very hard to find her. Maybe he assumed she was fine, or he was ashamed to go home. Why he never checked on her is Brad's call.
+**His mother is alive** (Nolan; **Brad and Korran don't know**). She is guiding Varrow in circles. See [Korran's mother](../npcs/korrans-mother.md). He never saw her again after the raid, and he never tried very hard to find her. Maybe he assumed she was fine, or he was ashamed to go home. Why he never checked on her is Brad's call.
 
 His own backstory raises two more: some of the original or partnered crews **may still be alive and want him dead**, and where the *Star-Reaver* is now is unanswered.
 

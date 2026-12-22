@@ -8,15 +8,22 @@ Well known **in this area** of the Astral Sea. Very powerful and smart. **Histor
 
 ## Status
 
-Session 8 cliffhanger: **alive**, invisible, on/near the *Star Ripper* stairs, **fleeing**. Regen had started stitching a wound. Lucy **Sword Burst** clipped him (10 force). He had already **moved the *Star Ripper* a few feet**, then **stopped it** to fight the three who came back from the wreck.
+**Alive. Deckhand on trial aboard the *Star Ripper*.** Untied, **unguarded**, and disarmed. Sleeps in [Lumen](lumen.md)'s old room.
 
-If Lucy, Pip, and Greenish had not come back, he and his two men **would have taken the *Star Ripper* and flown away**. [Korran](../player-characters/korran-cloudjumper.md) would have been the only PC who stayed aboard.
+- **How he got here:** Korran's Hypnotic Pattern dropped him on the stairs in Session 9, Pip hogtied him, and Korran hired him.
+- **The accord:** he told the truth about the Hammerhead, the crew came back safe, and he lives.
+- **Why he relaxed (Nolan):** he saw that the crew is like him, driven by **greed and power**. He understands people like that. Korran noticed him relax (Insight 19) but not why.
+- **Why they trust him:** they think they understand him too, because money moves him.
+- **His loyalty:** to wherever the loot is. He has no allegiance to anyone.
+- **He keeps asking for his scimitar back.** Korran has it, and his **Cloak of Billowing**.
 
-Being bested here shows **(1)** he was already **spent** — he barely won against [Zenith](zenith-moonveil.md)'s ship; **many powerful astral elves** were aboard — and **(2)** these PCs are actually quite powerful.
+**DM only: he killed [Zenith](zenith-moonveil.md)'s entire crew, and Zenith is asleep in Korran's bed on the same ship.** The players know Brask attacked the elf's ship. Nobody at the table has connected the two.
 
-He does not know Zenith can walk the groves and did not ask. The keep-under on Zenith is **over**; Zenith is 0 HP until a heal.
+He told the crew the ambush plan himself: the astral elves were stronger than expected, three survivors could not fly the Hammerhead, so they used the wreck to lure a crew away and steal its ship.
 
-Cool magic if slain and searched: **not chosen yet** (Session 9 park).
+**He doesn't know** that Zenith can find the groves. He never asked.
+
+The party does not know he is famous. When he asked if they recognized him, nobody did.
 
 ## Who he is
 
@@ -71,3 +78,7 @@ character portrait bust of a red-skinned hobgoblin duelist, stolen navy officer 
 ### Session 8
 
 Named. Invisibility, helm, moved the Shrike a few feet and stopped it. Hit Pip (psychic + fear, slash + necrotic), Korran (psychic + fear; broke Faerie Fire), Greenish (15 slashing). Fled up the stairs invisible. Sword Burst 10 force on the stairs.
+
+### Session 9
+
+Failed the save against Hypnotic Pattern. Hogtied. Woke up and got asked about a hat he was not wearing. Took one hit from Pip for sass. Told the truth, gave up his weapon, and was welcomed aboard as "deckhand Brask" at a feast.

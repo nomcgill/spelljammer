@@ -8,11 +8,7 @@ Thri-kreen. Remaining crew of the Hammerhead. Does not speak Common. Clicks. Tel
 
 ## Status
 
-Session 8 cliffhanger: **alive, bloodied**. Shortsword to [Wrench](rocco-wrench.md)'s throat (**2 HP**). Shoulder blade blown off, purple blood. All arms still working. He just watched [Captain Brask](captain-brask.md) **run past, fleeing**. He suddenly does not like his chances.
-
-He went below looking for the **engineer**, because the engineer could mess with the boarding plan. He was **not** expecting [Dottie](dottie.md). The two Giff fighting back complicated it. **Leave the rest until he talks.**
-
-Cool magic if slain and searched: **not chosen yet**.
+**Dead** (Session 9). [Lucy](../player-characters/luckyluciano-ruth.md) shot him in the head on the *Star Ripper* stairs. He was never named at the table. Korran has his **Rope of Climbing**.
 
 ## Who he is
 
@@ -57,3 +53,7 @@ character portrait bust of a sand-colored thri-kreen pirate, joints blacked as i
 ### Session 8
 
 First over the rail. At the hyperspace drive with Wrench. Sliced Dottie's hand, then OA in her back (the paralysis slice). Took hits from Korran, Pip, Greenish (crit 32, then parry). Hostage beat as Brask fled.
+
+### Session 9
+
+Held Wrench until Pip charged him screaming. Rolled a natural 1, panicked and let go. Ran for the deck, was cut down the stairs by Korran, and Lucy finished him with her laser gun.

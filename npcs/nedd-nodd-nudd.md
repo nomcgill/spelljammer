@@ -51,3 +51,7 @@ First meal: **sugar-glazed herring pie**, six plates, silent delivery to Korran,
 ### Session 8
 
 Lucy yelled **"Triple Double Ds! I need you to man the ballista!"** They **did not hear**. They stayed in the **galley** the whole fight, huddled in the corner, out of sight. They have not left.
+
+### Session 9
+
+Three heads peeked out of the galley, stacked. Came back with a mop, a broom and a bucket. Dragged Dottie to bed by the arms, and carried the bodies up to go overboard after Korran searched them.

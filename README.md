@@ -19,7 +19,7 @@ Season 1 ran seven sessions. The party escaped Warden's Maw and spent the whole 
 
 Season 2 is under way, and its main plot driver is **Korran's past**. The party is **Korran (Brad), Luckyluciano (Nicole), Pip (Drew), and [Greenish Brownspot](player-characters/greenish-brownspot.md) (Matt)**; [Tamenik](player-characters/tamenik-freelin.md) went home in Session 1. Matt played Session 6 ill and Session 7 recovered.
 
-As of Session 8 the ***Star Ripper*** is **a mile outside** the [Silver Shoal](locations/silver-shoal.md), **level 8**, mid-combat. [Gorrum Hollowhorn](npcs/gorrum-hollowhorn.md) is dead. [Captain Brask](npcs/captain-brask.md) fled invisible up the stairs. [Skath](npcs/skath.md) has a blade on [Wrench](npcs/rocco-wrench.md) (2 HP). [Dottie](npcs/dottie.md) is 1 HP, paralyzed from the waist down. [Zenith Moonveil](npcs/zenith-moonveil.md) is 0 HP on a ballista until a heal. [Lumen](npcs/lumen.md) is dead. Next: [`season2/session9-plan.md`](season2/session9-plan.md). Log: [`season2/session-notes.md`](season2/session-notes.md#session-8).
+As of Session 9 the ***Star Ripper*** is still **a mile outside** the [Silver Shoal](locations/silver-shoal.md), **level 8**, feasting on deck after winning the boarding fight. [Skath](npcs/skath.md) and [Gorrum](npcs/gorrum-hollowhorn.md) are dead. [Captain Brask](npcs/captain-brask.md) is now a **deckhand**, untied and unguarded. [Zenith Moonveil](npcs/zenith-moonveil.md), whose crew Brask killed, is unconscious in Korran's bed. [Dottie](npcs/dottie.md) is paralyzed from the waist down. The Hammerhead is looted and adrift. They plan to leave for the Split Current. Next game: scheduled for December 28. Where it opens: [Ready to use](plot/season2-planning.md#ready-to-use-in-session-10-and-later). Log: [`season2/session-notes.md`](season2/session-notes.md).
 
 ## Setting and rules
 
@@ -44,7 +44,7 @@ The agent also cannot read the book's text — it is behind a paywall — so it 
 | [`house-rules.md`](house-rules.md) | Homebrew: hyperspeed, Blackstar Fever, ship combat, creature reskins |
 | [`season1/`](season1/) | Session notes, opening prompt, and Session 0 recap |
 | [`season2/`](season2/) | Season 2 [session notes](season2/session-notes.md), plus per-session plans and brainstorms |
-| [`transcripts/`](transcripts/) | Raw audio transcriptions of sessions, one folder per season, each with a readable summary beside it |
+| [`transcripts/`](transcripts/) | Raw audio transcriptions of sessions, one folder per season, each with a readable summary beside it. **Start at the [transcript pipeline](transcripts/README.md)** when Nolan hands over a new one |
 
 Original source material lives in Google Docs and is linked from the files that draw on it — the [main session notes doc](https://docs.google.com/document/d/18MwI1hvspOiyi9dtMP8RiN7W1wXKQThmwJ8ilMqnvCg/edit) and three per-character backstory docs.
 
@@ -75,5 +75,7 @@ When Nolan gives new information in chat, the agent:
 3. Reports back briefly on what changed, and flags anything contradictory or ambiguous rather than silently picking an interpretation.
 
 Contradictions with existing notes get raised, not resolved unilaterally — Nolan decides what is canon.
+
+**When Nolan hands over a session transcript**, follow the [transcript pipeline](transcripts/README.md).
 
 When Nolan is planning or asks for inspiration, the agent checks **[Nolan's hook bank](plot/season2-planning.md#nolans-hook-bank)** first and draws on those ideas. Any new hook Nolan mentions gets added there.

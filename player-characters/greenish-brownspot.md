@@ -99,7 +99,7 @@ Attacks include Archery (+2) and Gunner (no Loading). All three are Reload, Two-
 | **Enspelled Hunting Rifle** | +9 | 80/240 | 2d10+4 piercing | Slow |
 | **Musket** | — | — | 1d12 | — |
 
-Enspelled Hunting Rifle: **6 charges**. **Ammo is rare:** started the campaign with **10** bullets, used **3**, **7** left. Buy (expensive) or find (boxes of 10–20). Session 8: he **killed the minotaur** with this rifle, then **switched to a musket** for Skath. He **keeps both**. Musket ammo is plentiful.
+Enspelled Hunting Rifle: **6 charges**. **Ammo is rare:** started the campaign with **10** bullets, used **3**, **7** left; fired **0** in Session 9. The crew also found **5 +1 rounds** on the Hammerhead. Buy (expensive) or find (boxes of 10–20). Session 8: he **killed the minotaur** with this rifle, then **switched to a musket** for Skath. He **keeps both**. Musket ammo is plentiful.
 
 Whether he brought the laser / antimatter rifles aboard was not said at the table. Pip's munitions survey found a basic rifle in the locker and **no** laser / antimatter rifles in the ship's stores.
 
@@ -134,7 +134,7 @@ Willing to work with the Ruths, and free this week (Dottie: only sailing master 
 
 ## Status
 
-Aboard the ***Star Ripper***, **level 8**, mid-combat Session 8 cliffhanger. Cabin **furthest from the helm**. Played Session 6 sick. Played Session 7 **recovered**. Played Session 8. Do not NPC him.
+Aboard the ***Star Ripper***, **level 8**, at the feast after Session 9. Cabin **furthest from the helm**. Played Session 6 sick. Played Session 7 **recovered**. Played Session 8. Do not NPC him.
 
 **Marfa's lock:** sailing masters willing to work with the [Ruths](../npcs/marfa-ruth.md) are rare. He is the only one of those **available this week**. Dottie said that at the table.
 
@@ -155,3 +155,7 @@ Recovered. Split the helm with Lucy. History **16** on the sector. Intelligence 
 ### Session 8
 
 Init **17**. Jumped back. **Hunter's Mark** + hunting rifle dropped [Gorrum](../npcs/gorrum-hollowhorn.md) (~57, between the eyes). Then **musket**. Crit 32 on [Skath](../npcs/skath.md); Skath parried a later shot. **Magic Weapon** 3rd (+2, 1 hour, not concentration). Took **15 slashing** from Brask. Skath's telepathy: stay back or the engineer gets it. **Level 8** after.
+
+### Session 9
+
+Caught in Korran's Hypnotic Pattern: *"I dreamt I was in a golden box."* Ringed Brask with **Cordon of Arrows**. **Cure Wounds** on Dottie. Found the **5 +1 hunting rounds** with Lucy. Fired no hunting rounds. Inspiration from the feast.

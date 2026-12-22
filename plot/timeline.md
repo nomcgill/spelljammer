@@ -127,3 +127,7 @@ Day one in hyperspeed (**14 hours**). Korran long-rests (**exhaustion 0**). Gree
 ### Session 8
 
 Hammerhead boarding. Korran nat 20. [Gorrum Hollowhorn](../npcs/gorrum-hollowhorn.md) **dead** (Greenish hunting rifle). Lucy named **Captain Brask** (Persuasion 15). Brask moved the *Star Ripper* a few feet, stopped it, fled invisible up the stairs. [Skath](../npcs/skath.md) has a blade on Wrench. Dottie 1 HP, waist-down paralysis. Wrench 2 HP. Zenith 0 HP on a ballista. Penguins huddled in the galley. Fight not finished. **Level 8** for Session 9. Next Monday, December 21.
+
+### Session 9
+
+Korran's Hypnotic Pattern catches Brask. Skath releases Wrench, runs, and **dies** to Lucy. Brask buys his life with the truth and becomes a **deckhand**. The crew loots the Hammerhead (8,500 gp, Last Call, the armory) and leaves it adrift. Dottie is healed but will not walk. Zenith is still unconscious. A feast on deck.

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Session 9 companion</title>
+<meta name="claude:search" content="A game master's story companion for one tabletop fantasy session aboard a flying ship. Pick what is happening and get read-aloud text, character motives and likely player choices, with search, improv prompts, a beat checklist and timed notes. Dark DM screen with no combat tracking.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;1,500&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#1d1726;--panel:#292035;--deep:#130f1a;--ink:#f1edf6;--soft:#b9afc8;--line:#443856;--pink:#ff86b0;--silver:#c9d3dd}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Alegreya,Georgia,serif;line-height:1.1;margin:0}h2{font-size:27px}h3{font-size:20px;margin:18px 0 6px}
+p{margin:8px 0}ul{margin:8px 0;padding-left:20px}li{margin:5px 0}a{color:var(--pink)}
+button,input,textarea{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:7px 11px;min-height:40px}
+button{cursor:pointer}button:hover{border-color:var(--silver)}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--pink);outline-offset:1px}
+button.go{background:var(--pink);color:#2a0b18;border-color:var(--pink);font-weight:700}
+.soft{color:var(--soft)}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--deep);padding:16px 20px 0;display:flex;gap:20px;align-items:end;justify-content:space-between;flex-wrap:wrap}
+header div{padding-bottom:16px}h1{font-size:34px}header p{margin:4px 0 0}header svg{width:min(480px,100%);height:112px;display:block}
+main{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr) minmax(0,310px);gap:28px;padding:20px 20px 50px;align-items:start}
+nav{display:grid;gap:4px}@media(min-width:1081px){nav,#right{position:sticky;top:14px;max-height:calc(100vh - 28px);overflow:auto}}
+@media(max-width:1080px){main{grid-template-columns:minmax(0,220px) minmax(0,1fr)}#right{grid-column:1/-1}}
+@media(max-width:640px){main{grid-template-columns:minmax(0,1fr)}nav{grid-template-columns:repeat(2,minmax(0,1fr))}nav h3{grid-column:1/-1}}
+nav h3{margin:14px 0 4px}nav h3:first-child{margin-top:0}
+nav button{text-align:left;background:none;border-color:transparent;padding:8px 11px}nav button:hover{background:var(--panel)}
+nav button[aria-pressed=true]{background:var(--silver);color:#1a1522;font-weight:700}
+#q{width:100%;margin-bottom:18px}#body section{margin-bottom:36px;max-width:780px}#body{font-size:18px}
+blockquote{margin:12px 0;padding:14px 18px;background:#f3e9ee;color:#25141d;border-radius:6px;font:500 22px/1.42 Alegreya,Georgia,serif}
+table{border-collapse:collapse;width:100%;margin:10px 0}td,th{text-align:left;vertical-align:top;padding:8px 12px 8px 0;border-bottom:1px solid var(--line)}th{color:var(--soft);font-weight:500}
+#log{list-style:none;padding:0}#log li{border-bottom:1px solid var(--line);padding:6px 0;margin:0;overflow-wrap:anywhere}
+#note{width:100%;min-height:84px}#spark{font:500 21px/1.35 Alegreya,serif;min-height:58px;margin:8px 0}
+label.k{display:flex;gap:10px;padding:5px 0;cursor:pointer}label.k input{min-height:0;width:20px;height:20px;accent-color:var(--pink);flex:none;margin-top:3px}label.k:has(:checked){color:var(--soft);text-decoration:line-through}
+</style>
+<header><div><h1>Session 9: the hostage and the getaway</h1><p class="soft">Tap what's happening. Light boxes are read aloud.</p></div>
+<svg viewBox="0 0 480 112" role="img" aria-label="The Hammerhead pulling away from the Star Ripper"><path d="M0 92Q120 76 240 90T480 84V112H0Z" fill="#3a3050"/><g fill="#c9d3dd"><circle cx="30" cy="20" r="1.5"/><circle cx="215" cy="14" r="1.5"/><circle cx="252" cy="44" r="1"/><circle cx="455" cy="22" r="1.5"/><circle cx="12" cy="58" r="1"/></g>
+<g transform="translate(24 10)"><path d="M0 52L26 78H132L172 50L128 56H30Z" fill="#c9d3dd"/><path d="M26 78H132L150 65H14Z" fill="#8f9bab"/><path d="M62 54V2Q104 20 108 52Z" fill="#f1edf6"/><path d="M58 54V10Q34 28 32 52Z" fill="#d9d4e2"/></g>
+<g transform="translate(284 6) rotate(-4 86 60)"><path d="M0 46H20L34 60H138L166 34L172 84H36L20 72H0Z" fill="#8a5a6c"/><path d="M36 84H172L170 68H26Z" fill="#623c4d"/><circle cx="12" cy="59" r="7" fill="#130f1a"/><path d="M84 60V6Q128 24 130 58Z" fill="#b98196"/></g></svg></header>
+<main>
+<nav id="nav" aria-label="What's happening"></nav>
+<div><input id="q" type="search" placeholder="Search everything (try: ring, Varrow, Nidd)" aria-label="Search the plan"><div id="body"></div></div>
+<div id="right">
+<h2>Notes</h2><form id="nf"><textarea id="note" placeholder="Enter saves it with the time" aria-label="Note"></textarea><div class="row"><button class="go">Save note</button><button type="button" id="copy">Copy all</button><button type="button" id="undo">Undo last</button></div></form><ul id="log"></ul>
+<h2 style="margin-top:24px">Need something?</h2><p id="spark" aria-live="polite" class="soft">Tap for an idea</p><div id="sp" class="row"></div>
+<h2 style="margin-top:24px">Beats</h2><div id="beats"></div>
+<h2 style="margin-top:24px">Don't</h2><ul><li>Say oni, tanarukk, gythka, claw or greatsword</li><li>Put Varrow on this deck</li><li>Play Greenish for Matt</li><li>Show harbor lights on this side of the Shoal</li><li>Start day two or reach the Split Current</li></ul>
+</div></main>
+<script>
+{
+const sections=[['On the ship','Open the session',`<h2>Open the session</h2><blockquote>Last time: three pirates boarded the Star Ripper. You killed the minotaur. The hobgoblin named himself Captain Brask, went invisible, and ran up the stairs. The Thri-kreen has a blade on Wrench's throat. Dottie is down. The elf you carried is still out, on a ballista.</blockquote><h3>Where everyone is</h3><ul><li><b>The party:</b> lower deck, by the drive and the stairs.</li><li><b>Skath and Wrench:</b> at the drive, blade at Wrench's throat.</li><li><b>Brask:</b> invisible on the stairs, heading for the Hammerhead.</li><li><b>Dottie:</b> face-down, whimpering. She is breathing.</li><li><b>Zenith:</b> unconscious on a loaded ballista, up on deck.</li><li><b>Gorrum:</b> dead in the hall.</li><li><b>Penguins:</b> huddled in the galley corner.</li></ul><p>Then go straight to Skath.</p>`],
+['On the ship','Skath makes his demand',`<h2>Skath makes his demand</h2><p>By telepathy, to Korran and Greenish. Not Pip.</p><blockquote>You better stay right there or your engineer gets it… let me get off this ship all nice and safe.</blockquote><p><b>He wants to get off this ship alive.</b> He saw his captain run, and thinks a hostage is probably the only way out.</p><ul><li>He doesn't want to cut. A dead hostage is worth nothing.</li><li>He backs toward the stairs with Wrench in front of him.</li><li>He takes a believable way out: weapons down, a clear path, someone's word.</li><li>He lets Wrench go <b>at the rail</b>, not before.</li><li>His name isn't secret. Nobody has asked.</li></ul><blockquote>My captain ran. I am not dying for a man who ran.</blockquote><blockquote>I walk. He walks. Everybody keeps their blood.</blockquote><table><tr><th>If they</th><th>Then</th></tr><tr><td>Offer a deal</td><td>He wants to hear the captain say it out loud</td></tr><tr><td>Ask about Brask</td><td>He gives him up. He owes him nothing</td></tr><tr><td>Threaten him</td><td>Magic can't frighten him. Good sense can move him</td></tr><tr><td>Get ready to jump him</td><td>Make it clear first: Wrench is barely alive</td></tr><tr><td>Stall</td><td>The hulls start to part</td></tr></table>`],
+['On the ship','Brask is running',`<h2>Brask is running</h2><p><b>These people scare him.</b> He's done trying to steal the ship. He flies off alone, even slowly, and he isn't waiting for Skath.</p><h3>Signs, in order</h3><ul><li>Wet boot prints on the open deck</li><li>A lantern swinging with nobody near it</li><li>A heavy thump on the other ship</li><li>The hulls grind apart</li></ul><h3>Who he is, History DC 14</h3><p>A famous pirate captain in this stretch. Very smart, very dangerous. Nobody here thinks he can be beaten.</p><p><b>Look:</b> red skin, samurai undercut, tight bun, one chipped tusk, navy coat that won't close.</p>`],
+['On the ship','The hulls part',`<h2>The hulls part</h2><blockquote>The whole ship shudders. Wood drags on wood, long and low, and then it stops. Behind you the Hammerhead is pulling away, crooked, one side still smoking. There is nobody at the wheel. The wheel is turning anyway.</blockquote><h3>Then Skath feels it leave</h3><blockquote>…That was my ship.</blockquote><p><b>This is the best moment to talk him down:</b> a ride to the Shoal, a locked room, anything that isn't dying here. Mock him or rush him and he's more dangerous than before.</p><h3>What they can try</h3><ul><li><b>Shoot:</b> two ballistae are loaded, but Zenith is lying on one.</li><li><b>Board:</b> easy right away, a real jump a moment later.</li><li><b>Chase:</b> the Star Ripper is faster. Whoever takes the helm isn't helping Wrench.</li></ul>`],
+['On the ship','They catch Brask',`<h2>They catch Brask</h2><p>He fights to break off, not to win. He'll use anything he has to get clear.</p><p><b>If he dies:</b> the purple glow goes out. It was him, not the blade.</p><p><b>If he's taken alive:</b> he's valuable, he knows it, and everyone at the docks knows his name.</p><p><b>At the docks:</b> free drinks, too many questions, and one quiet table that isn't smiling.</p>`],
+['On the ship','Brask gets away',`<h2>Brask gets away</h2><p>He takes the 8,500 gp and the rifle rounds with him. He knows their faces, their ship and what they can do.</p><p>What he does next is yours to improvise.</p>`],
+['People','Someone heals Zenith',`<h2>Zenith Moonveil wakes</h2><p>Astral elf, boatswain of the wrecked ship. Any healing wakes him. The party doesn't know his name.</p><p><b>He wants</b> the money Varrow still owes his crew.</p><h3>What he can tell them</h3><ul><li>They ran a shipment for <b>Varrow</b>, then waited at the Silver Shoal for the rest of the pay.</li><li>Varrow never came.</li><li><b>Captain Brask's</b> pirates did. They killed everyone else and left him as bait.</li><li>He knows the way to the groves by landmarks. The pirates never asked.</li></ul><p><b>He doesn't know</b> that a merchant ship went past.</p><p><b>The beat you need:</b> he says Varrow's name.</p>`],
+['People','Someone helps Dottie',`<h2>Someone helps Dottie</h2><blockquote>The bleeding stops. Her breathing evens out. She looks down at her legs for a while. "They're not listening," she says.</blockquote><p><b>Her spine is cut.</b> Only magic that can regrow a limb fixes it: <i>Regenerate</i>, or something as strong. Nobody aboard has it.</p><p><b>These fail:</b> Cure Wounds, Healing Word, Medicine, Lesser Restoration, Greater Restoration. It's an injury, not the Paralyzed condition.</p><p>She can still talk, use her arms and give orders.</p>`],
+['People','Wrench and the penguins',`<h2>Wrench and the penguins</h2><p><b>Wrench</b> is dazed and in too much pain to be scared. Cold sweat, head to one side.</p><p><b>Nedd, Nodd and Nudd</b> never heard Lucy call them. Open the galley door and they're in a row, silent, all leaning the same way.</p>`],
+['Places and loot','They search a body',`<h2>They search a body</h2><h3>Gorrum, dead in the hall: <a href="https://www.dndbeyond.com/magic-items/9228971-ring-of-the-ram">Ring of the Ram</a></h3><blockquote>Jammed on one thick finger is a heavy iron ring, worn smooth, shaped like a ram with its head down. It is far too big for you. Then it isn't.</blockquote>
+<p>Rare, attunement. <b>Empty tonight</b>, regains 1d3 charges at dawn (3 max). It shoves people across a deck, or breaks things. Rules are at the link.</p><p class="soft">Milder swap: his shark-tooth necklace is a <a href="https://www.dndbeyond.com/magic-items/4682-necklace-of-adaptation">Necklace of Adaptation</a>.</p>
+<h3>Brask, if slain: <a href="https://www.dndbeyond.com/magic-items/5253-scimitar-1">Scimitar, +1</a> and <a href="https://www.dndbeyond.com/magic-items/cloak-of-billowing">Cloak of Billowing</a></h3><p>The purple glow was him, not the blade. The navy coat billows for 1 minute as a bonus action. It still doesn't close.</p>
+<h3>Skath, if slain: <a href="https://www.dndbeyond.com/magic-items/9228988-rope-of-climbing">Rope of Climbing</a></h3><blockquote>The rope has already coiled itself. You did not see it do that.</blockquote><p>60 ft, holds 3,000 lb. Moves 10 ft a turn where you tell it. Fastens, knots or lets go.</p>
+`],
+['Places and loot','They open the hold',`<h2>Hammerhead hold: 8,500 gp</h2><blockquote>The hold smells like other people's lives. No crew. No one left to claim it. What is here was taken, stacked, and not yet spent.</blockquote>
+<table><tr><th>What</th><th>gp</th><th>Look</th></tr><tr><td>Mixed coin</td><td>1,200</td><td>Loose in a nail keg</td></tr><tr><td>Astral-elf jewelry</td><td>2,000</td><td>Moonstone clasps, one marriage-earring with no match</td></tr><tr><td>Trade bars</td><td>1,500</td><td>Tin, copper, a little mithral</td></tr><tr><td>Night-silk, sail-dye</td><td>800</td><td>Too fine for this ship</td></tr><tr><td>Bottled "starlight"</td><td>600</td><td>Brandy. The pirates thought it was magic</td></tr><tr><td>Brass instruments</td><td>400</td><td>A helm-bell that rings when you look at it</td></tr><tr><td>Painted grove-icon</td><td>300</td><td>Trees with roots in the sky. Zenith would stare</td></tr><tr><td>Ivory game set</td><td>250</td><td>The pieces are tiny ships</td></tr><tr><td>Locked strongbox</td><td>450</td><td>Dock-scrip, tavern marker, a "paid in full" chit that's a lie</td></tr><tr><td>Novelty stores</td><td>500</td><td>Dried fruit that went strange</td></tr><tr><td>Weapons rack</td><td>500</td><td>Boarding axes, a dueling foil. Beside it, 12 hunting rounds</td></tr></table>`],
+['Places and loot','Back to the wreck',`<h2>Back to the wreck</h2><p>Dark, quiet, and the other rooms are crime scenes. Many powerful astral elves died here, and Brask barely won. There's no Varrow cargo.</p><h3>Zenith's backpack, in his cabin</h3><p>Bedroll, tinder, waterskin, 10 days of biscuit, silver whistle (25 gp), 40 gp in a sock, spare shirt with a Shoal laundry mark, watch-bill for a dead crew, moonstone brooch (75 gp), "for home".</p>`],
+['Places and loot','The Shoal docks',`<h2>The far-side docks</h2><p>Only if they fly the last mile and go around the rock. One stop, 30 to 40 minutes.</p>
+<blockquote>You come around the rock and the lights are all on this side. Forty lanterns, maybe, and not two the same. The docks are made of ships, old hulls bolted nose to tail along the stone, with doors cut where the cannons used to be. Somebody is frying onions. Somebody is losing an argument. And across the front of it all, strung up like flags, is a great deal of clean laundry.</blockquote>
+<p><b>House rule:</b> nobody asks where your cargo came from. Break it and everyone goes quiet.</p>
+<ul><li><b>Gangway: Dorrit Pym</b>, halfling dockmaster, a pencil behind each ear. A berth is 5 gp, "or 10 if it's a story."</li><li><b>The Paid In Full:</b> tavern in an upside-down hull. Rumors, and Brask's name. The strongbox marker is good here.</li><li><b>Laundry: Ottoline Fisk</b>, human, sleeves always rolled. Nine clean shirts from Zenith's crew, folded, still waiting.</li><li><b>Nidd's: Nidd</b>, a Dohwar who never stops talking. Bolts, musket shot, one overpriced box of 10 hunting rounds. Buys anything.</li><li><b>Bonesetter:</b> shares the laundry's hot water. Heals HP. One look at Dottie: nobody on this rock can fix that.</li></ul>
+<h3>The clue: a lamp-keeper with a spyglass</h3><p>A fine merchant ship went past up-current. No name. It never came back.</p><blockquote>Third lap in four days. Either he's lost, or whoever's steering doesn't want to get there.</blockquote>
+<p><b>Ask about the groves</b> and the room goes quiet.</p><p><b>If Brask is dead or caught:</b> free drinks, too many questions, and one quiet table that isn't smiling.</p>
+<p><b>Nidd and the triplets:</b> he looks exactly like them and greets them like family. They turn and face the wall. Never explain it.</p>`]];
+const ideas={
+'A name':['Tamsin Rook','Orrery Bell','Hob Lasker','Imke','Dunstan Pell','Suvi Tarn','Brother Clout','Yevka','Little Moss','Garrick Two-Coats'],
+'A complication':['A lantern falls, and something catches fire','The deck tilts and everything loose slides aft','The drive hums a note it has never hummed','A penguin opens the galley door, looks, and closes it','A rope snaps and whips across the deck','The lights go out for three full seconds'],
+'A dock stranger':["A gnome selling a map to where you're standing",'A lizardfolk who lost at cards and is now wearing a barrel','Two haulers arguing about whether a dead god counts as land',"A kid who'll watch your ship for 1 gp, or not watch it for 2",'A dwarf asking everyone if they have seen his other boot'],
+'A place to stop':['Skath says, "That was my ship."',"Zenith opens his eyes and says Varrow's name",'The laundry comes into view around the rock','The blade comes away from Wrench, and nobody moves']};
+const beats=['Read the recap','Skath asks to leave','The hulls part','Wrench is safe, or not','Someone heals Zenith','Zenith names Varrow','Gorrum is searched'];
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),KEY='sj-s9-companion';
+let S={pick:0,beats:{},log:[]};try{const v=JSON.parse(localStorage.getItem(KEY));if(v)S={pick:v.pick|0,beats:v.beats||{},log:v.log||[]}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const side=()=>{$('log').innerHTML=S.log.map(l=>`<li><span class="soft">${esc(l.t)}</span><br>${esc(l.x)}</li>`).join('');
+ $('beats').innerHTML=beats.map((b,i)=>`<label class="k"><input type="checkbox" id="beat${i}" data-k="${i}" ${S.beats[i]?'checked':''}>${b}</label>`).join('')};
+const plain=h=>{const e=document.createElement('div');e.innerHTML=h;return e.textContent.toLowerCase()};
+const show=()=>{const q=$('q').value.trim().toLowerCase();let g='';
+ $('nav').innerHTML=sections.map((s,i)=>`${s[0]!==g?`<h3>${g=s[0]}</h3>`:''}<button data-t="${i}" aria-pressed="${!q&&i===S.pick}">${s[1]}</button>`).join('');
+ const hit=q?sections.filter(s=>plain(s[2]).includes(q)):[sections[S.pick]||sections[0]];
+ $('body').innerHTML=hit.length?hit.map(s=>`<section>${s[2]}</section>`).join(''):"<p>Nothing in tonight's plan matches that.</p>";
+ if(q){const w=document.createTreeWalker($('body'),NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){const k=n.data.toLowerCase().indexOf(q);if(k>-1){const r=document.createRange();r.setStart(n,k);r.setEnd(n,k+q.length);const m=document.createElement('mark');r.surroundContents(m);w.currentNode=m.lastChild}}}};
+$('nav').onclick=e=>{const b=e.target.closest('button');if(b){S.pick=+b.dataset.t;$('q').value='';save();show();$('q').scrollIntoView({block:'nearest'})}};
+$('q').oninput=show;$('beats').onchange=e=>{S.beats[e.target.dataset.k]=e.target.checked;save()};
+$('sp').innerHTML=Object.keys(ideas).map(k=>`<button>${k}</button>`).join('');
+$('sp').onclick=e=>{const a=ideas[e.target.textContent];if(!a)return;let t;do t=a[Math.floor(Math.random()*a.length)];while(t===$('spark').textContent);$('spark').textContent=t;$('spark').className=''};
+$('nf').onsubmit=e=>{e.preventDefault();const v=$('note').value.trim();if(!v)return;S.log.unshift({t:new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'}),x:v});$('note').value='';try{localStorage.removeItem(KEY+'-d')}catch(x){}save();side()};
+$('undo').onclick=()=>{const l=S.log.shift();if(l){$('note').value=l.x;$('note').oninput({target:$('note')});save();side()}};
+$('note').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();$('nf').requestSubmit()}};
+$('note').oninput=e=>{try{localStorage.setItem(KEY+'-d',e.target.value)}catch(x){}};try{$('note').value=localStorage.getItem(KEY+'-d')||''}catch(x){}
+$('copy').onclick=async()=>{const t=[...S.log].reverse().map(l=>`${l.t} ${l.x}`).join('\n');try{await navigator.clipboard.writeText(t);$('copy').textContent='Copied'}catch(x){$('note').value=t;$('note').select();$('copy').textContent='Press Ctrl+C'}setTimeout(()=>$('copy').textContent='Copy all',2500)};
+side();show();
+}
+</script>
+</body>
+</html>

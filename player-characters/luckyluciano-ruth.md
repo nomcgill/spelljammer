@@ -48,6 +48,7 @@ Darkvision 120 ft.
 
 - **Armor:** light
 - **Weapons:** firearms, simple weapons
+- **Laser gun:** **9 shots left** (Nolan, after Session 9). Its ammunition is **hard to find**, because the gun is so good.
 - **Tools:** navigator's tools, vehicles (space)
 - **Languages:** Common, Hadozee
 
@@ -125,6 +126,10 @@ The party's face and closer — the one whose name opens doors.
   - Asked Greenish to split the helm so she could tan. Helm is soundproof; she missed the Lumen hit. Insight **5**; Dottie told her anyway. Deception **18** to empty Dottie and Wrench's room. Took Dottie's **Stone of Good Luck (Luckstone)** (cat-head agate; attunement required; not attuned yet) and a pair of **pants**. Luck **added** to Investigation, not a reroll; the stone is what that roll got. Religion **16** at the table (maybe Mastercat). Perception **18** on drop-out. Cast **Jump** on the boarding party. Boarded the wreck with Pip and Greenish. Mentioned standing Tilptek up (hook already dropped).
 - **Session 8.**
   - Carried the unnamed elf (no heal). **Fireball 33** on the Hammerhead. Saw someone in **her helm seat**. Yelled for the Triple Double Ds (they did not hear). Persuasion **15**: **"Captain Brask."** Linguine of fate missed. Draped the elf on a ballista. **Sword Burst 10 force** on the stairs as Brask fled. **Level 8** after.
+- **Session 9.**
+  - Shook Greenish out of the pattern. **Killed Skath** with her laser gun: 19 radiant, he had 15 left. **9 shots** remain.
+  - Found the Hammerhead's armory. Has the **LUCKY breastplate** (Nolan believes; her sheet lists only light armor).
+  - Took the **Lucky** feat at level 8. Inspiration from the feast.
 
 ## Threads on her
 

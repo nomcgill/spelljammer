@@ -581,9 +581,45 @@ All four played. Drew lost his voice (OOC).
 - Played **Monday, December 14, 2026**. Next **Monday, December 21**.
 - **Level 8** for Session 9, mid-combat.
 - Brask is **well known in this area** of the Astral Sea. **History 14+** to know who he is. Zenith and most at the Shoal docks know. Very powerful and smart; this fight shows he was **already spent** (barely won vs Zenith's ship — many powerful astral elves) **and** the PCs are actually quite powerful.
-- Other wreck rooms: crime scenes of those elves. Backpack belongs to that ship's **boatswain** (some valuables, mostly traveler-pack).
+- Other wreck rooms: crime scenes of those elves. Backpack belongs to that ship's **boatswain** (some valuables, mostly traveler-pack). Clarified before Session 9: **Zenith is the boatswain**, so it is his.
 - Hammerhead: **empty of crew**. Cargo **8,500 gp** of random treasures (kinds of things in Session 9 prep). Still kissed to the stern.
 - Ballistae **start loaded**. One has been fired. Tusk is **chipped**, not a bolt-head.
 - Greenish keeps **hunting rifle and musket**. Hunting ammo rare: started with **10**, used **3**, **7** left. Boxes of 10–20. Musket ammo is plentiful.
 - Skath was looking for the **engineer** (could mess with the boarding). Did not expect Dottie. Giffs fighting back complicated it. Leave the rest until he talks.
 - Minotaur (and Brask / Skath if slain and searched) should have **cool magic**. Not chosen yet.
+
+## Session 9 — Skath dead, Brask hired, the Hammerhead looted, a feast
+
+Played Monday, December 21, 2026 (into the 22nd). Plan: [`session9-plan.md`](session9-plan.md). Full account: [`session9-summary.md`](../transcripts/season2/session9-summary.md). Next game scheduled for Monday, December 28.
+
+All four played.
+
+### The end of the fight
+
+- **Korran's Hypnotic Pattern** dropped Brask at the bottom of the stairs.
+- **Pip** charged Skath, missed, and scared him into letting **Wrench** go.
+- Skath ran. Korran knocked him back down the stairs. **Lucy killed him.**
+- **Pip hogtied Brask.** Greenish ringed him with Cordon of Arrows.
+
+### Brask
+
+- Traded the truth about the Hammerhead for his life. Korran made him a **deckhand**, unarmed.
+
+### Looting
+
+- Korran: **Ring of the Ram**, **Scimitar +1**, **Cloak of Billowing**, **Rope of Climbing**.
+- The hold: **all 8,500 gp**. The armory: **Last Call** (Pip), 5 hunting rounds +1, 40 musket balls, the LUCKY breastplate, the stuffed owlbear. See [`items.md`](../items.md#from-the-hammerhead-session-9).
+
+### The feast
+
+- On deck, by Korran's order. Wrench joined late. Dottie could not.
+- Dottie's legs are permanent without magic that regrows limbs, and the crew knows.
+- Zenith is still unconscious. Nobody tried to heal him.
+
+### New canon, confirmed after
+
+- The Hammerhead was **left alone**, empty and adrift. Burning it was a joke.
+- Brask relaxed because he saw the crew is **like him**, driven by greed and power.
+- Brask is **untied and unguarded**, in **Lumen's room**. Zenith is in **Korran's bed**.
+- The feast gives **everyone Inspiration**. It is at least a short rest; a long rest is undecided.
+- **Session 10 opens on the feast**, in a light mood, before anything with Zenith.

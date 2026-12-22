@@ -48,6 +48,7 @@ Darkvision 60 ft.
 
 - **Armor:** light, medium, shields
 - **Weapons:** martial weapons, simple weapons. He carries a **warhammer**, a **scimitar** and a **musket** (Nolan, after Season 2 Session 3; none are on the sheet export). He fought with the scimitar, using the Nick property, and the musket in Session 3.
+- **Last Call** (found Session 9): Warhammer, +1 with the homebrew *Drop Anchor* power. On his D&D Beyond sheet. Details in [`items.md`](../items.md#from-the-hammerhead-session-9).
 - **Tools:** none
 - **Languages:** Common, Primordial
 
@@ -103,6 +104,9 @@ The front line, and the reason the enemy can find them.
   - **Knocked Lumen unconscious** (initiative, warhammer). Korran threw him off; Lumen is **dead**. Second thoughts after. Munitions Investigation fail. Slurped sugar-glazed herring pie off penguin wings. Unarmed **nat 20** as a maul-fist, wreck hatch exploded — **one-off** for the door. On the wreck with Lucy and Greenish at the cliffhanger. Marfa's "crewmate watching the books" is gone because of him.
 - **Session 8.**
   - Lost his **voice** (OOC). Jumped back. **Raged.** **War Master bonus-action aim**; ballista **16d6 ~40** through the Hammerhead's right eye. Warhammer on Skath; OA 9 as he left. **Athletics 23** into invisible Brask; body-blocked. Frightened (psychic). Musket miss. **Level 8** after.
+- **Session 9.**
+  - Charged Skath screaming, missed twice, and scared him into letting Wrench go. **Hogtied Brask.** Led the boarding party.
+  - Smashed the armory window, turned into a pool noodle, and took **Last Call**. Not attuned yet. Inspiration from the feast.
 
 ## Threads on him
 

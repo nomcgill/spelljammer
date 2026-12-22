@@ -8,7 +8,7 @@ Giff. **Engineer** on [Korran's stolen Shrike](../ships/korrans-stolen-ship.md).
 
 Aboard the Shrike. [Marfa](marfa-ruth.md) hired him. He will take [Korran](../player-characters/korran-cloudjumper.md)'s orders and still write home. Appeared in Session 5; Korran vetted him and he passed.
 
-**Session 8 cliffhanger:** **2 HP**, dazed, cold sweat, [Skath](skath.md)'s shortsword at his throat. Hip gash, stabbed while grappling at the drive. Not scared — too much pain. Skath came looking for the **engineer** because the engineer could mess with the boarding. Wrench (and Dottie) fighting back complicated it.
+**As of Session 9:** safe. Rested after the fight, then joined the feast halfway through. Shaken and eating a lot. He checked the hyperspace drive and says it is good.
 
 ## Who he is
 
@@ -39,3 +39,7 @@ Nobody checked on him during day one. Talked to the hyperspace drive (third chec
 ### Session 8
 
 At the drive when Skath came. Grappled extra arms, got stabbed, yelled *Don't!* Dazed against the wall. Hostage beat. **2 HP.**
+
+### Session 9
+
+Skath let him go when Pip charged. The hammer landed between them.

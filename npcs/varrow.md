@@ -14,6 +14,7 @@ The name on **Varrow & Daughters, Fine Spices**. **Astral elf.** First name and 
 - Before that, per [Marfa](marfa-ruth.md) in Session 5, he **coordinated** the pepper for the Ruths **without having the route himself**.
 - He plans to **use the growers' trust to raid them** (Nolan).
 - **Has not established the new trade route yet** (Nolan, prep; not said at the table). He thought Tino's inner route was enough, **ghosted the old contacts**, and is now **lost near the groves** because paper does not walk you onto the island. **The grower's mark only works once you are there.**
+- **Why he is lost (Nolan, canon; players don't know):** his guide is lying to him. He took an old Hadozee grower from an outer island, and she has led him in circles for days to protect the groves. She is [Korran's mother](korrans-mother.md).
 - He still **owes the rest of the payment** on the **previous shipment** to the crew that was waiting at the [Silver Shoal](../locations/silver-shoal.md). He did not show. That crew included [Zenith Moonveil](zenith-moonveil.md). Do not put a Varrow courier on the Shoal.
 - The Speak with Dead on [Krysta](krysta.md)'s head: *"The one with the daughters. They smell of..."*
 

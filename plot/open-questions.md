@@ -88,10 +88,10 @@ Nolan's rulings on contradictions in the Season 1 notes, including the ones he m
 
 ## Open after Season 2, Session 3
 
-- **What became of Korran's mother.** Nolan is deliberately leaving it open, as a possible plot motivation.
+- ~~**What became of Korran's mother.**~~ **Answered (Nolan, before Session 9):** she is **alive**, and she is Varrow's lying guide. See [Korran's mother](../npcs/korrans-mother.md). The players don't know.
   - **What's known:** he never saw her again, and Gloambeard singled her out ("Not her").
   - **Why Korran never looked:** he never tried hard to find her. Nolan's ideas are that he assumed she was fine, or that he was ashamed to return home. Why he didn't check in on her is **Brad's call**.
-  - **The "late mother" problem:** in Tamenik's fever dream, Gloambeard called her Korran's *late* mother. Does Korran believe she's dead, or did he hear that line and write it off?
+  - **The "late mother" problem:** Gloambeard was **wrong** (Nolan). What Korran believes is still Brad's call. In Tamenik's fever dream, Gloambeard called her Korran's *late* mother. Does Korran believe she's dead, or did he hear that line and write it off?
 - **Who Varrow is.** First name, history, and the daughters' names are still open. Nolan: **probably the big bad of Season 2.** They haven't met him. The old *Star-Reaver* quartermaster pitch is unused.
   - **Decided (Nolan):** Varrow plans to **use the growers' trust to raid them**. He bought the route and the mark from Tino after learning of Tino's plan. Marfa (Session 5): he used to coordinate the pepper **without the route**.
   - **Session 5:** **astral elf, blonde**, photo with **four daughters**, gold pepper-leaf pin, Elvish plate. They **left the photo**. Distant-readable: blonde hair, midnight-blue coat, the pin.
@@ -150,8 +150,16 @@ Nolan's rulings on contradictions in the Season 1 notes, including the ones he m
 
 - ~~**Level 8.**~~ **Answered:** they **level to 8** for Session 9, mid-combat. Builds `[unconfirmed]` until the players say.
 - ~~**Zenith's 0 HP.**~~ **Answered:** a **heal wakes him**. Keep-under is over. Still unnamed. On a ballista.
-- **Dottie's legs.** 1 HP, **paralyzed from the waist down**. HP restore does not walk her. What spell/item fixes it is `[unconfirmed]`.
-- **Pirate magic loot.** Gorrum (dead, hall) should have something cool. Same for Brask and Skath **if** slain and searched. **Not chosen.** Park: [`season2/session9-plan.md`](../season2/session9-plan.md).
-- **Boatswain backpack.** Still on the wreck. Draft in Session 9 plan. Not taken.
-- **Skath's full intent.** Looking for the engineer; did not expect Dottie. Rest waits until he talks.
-- **Greenish level 8 sheet.** Hunting rifle **7** bullets left (started 10, used 3). Musket plentiful. Hammerhead has a box of 12 hunting rounds if they look.
+- ~~**Dottie's legs.**~~ **Answered:** the paralysis is real and lasting. Only magic strong enough to regrow a limb (*Regenerate* or equal) heals it (Nolan).
+- ~~**Pirate magic loot.**~~ **Found in Session 9.** See [`items.md`](../items.md#from-the-hammerhead-session-9).
+- **Zenith's backpack.** He was the ship's boatswain (Nolan), so it is his. Still on the wreck. Draft in Session 9 plan. Not taken.
+- ~~**Skath's full intent.**~~ **Answered:** he saw his captain flee and wants off the ship **alive**. He thinks a hostage is probably the only way out.
+- **Greenish level 8 sheet.** Build at 8 still `[unconfirmed]`. Hunting rounds: 7 ordinary, 5 +1.
+
+## Open after Season 2, Session 9
+
+- **Who wears the LUCKY breastplate?** Nolan believes Lucy has it. It is medium armor and her sheet lists only light. In the recording, someone who had just gained heavy armor training spoke up about it.
+- **Long rest or short?** The feast is at least a short rest. The players have not decided.
+- **How does Zenith wake up?** Nobody has tried to heal him.
+- **How is the haul split?** Never settled.
+- **Level 8 builds** for all four PCs. Only Lucy's Lucky feat is known.

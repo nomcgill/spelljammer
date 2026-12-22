@@ -44,7 +44,7 @@ He appeared, younger and alive, in Korran's [flashback](../season2/session-notes
 - **The landing:** he glided down from the *Star-Reaver*, and his pirates went quiet.
 - **Korran's mother:** he looked at her for a long moment, then ordered: *"The gold. And any who'll fetch a price. Not her."*
 - **Korran:** when ten-year-old Korran ran out to protect her and bit one of his Hadozee, **there was no deal**. Nolan first narrated one, then retconned it. The pirates simply took Korran aboard the *Star-Reaver*.
-- **The mother:** Korran never saw her again. What Gloambeard's "not her" meant for her fate is `[unconfirmed]`.
+- **The mother:** Korran never saw her again. **She is alive** (Nolan; the players don't know). Gloambeard called her "late" in the fever dream, and he was wrong. See [Korran's mother](korrans-mother.md).
 
 ### Session 6
 

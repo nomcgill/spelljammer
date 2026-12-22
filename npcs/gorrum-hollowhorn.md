@@ -4,11 +4,11 @@
 
 Minotaur. Remaining crew of the Hammerhead. Brute. Hit what [Captain Brask](captain-brask.md) pointed at. Here because three people cannot fly a Hammerhead.
 
-**Name is not secret, just not known** at the table. Nolan: he has a name; no one asked. Korran refused to ask.
+Nolan said his name out loud while Korran searched the body in Session 9.
 
 ## Status
 
-**Dead.** [Greenish](../player-characters/greenish-brownspot.md) shot him between the eyes with a hunting rifle (~57 damage). Corpse in the *Star Ripper* hall. Searchable Session 9. Cool magic: **not chosen yet**.
+**Dead** (Session 8). [Greenish](../player-characters/greenish-brownspot.md) shot him between the eyes with a hunting rifle (~57 damage). Searched in Session 9: [Korran](../player-characters/korran-cloudjumper.md) took his **Ring of the Ram**.
 
 ## Who he is
 

@@ -54,3 +54,7 @@ Day one (**14 hours**). Greenish sat the helm. **Lumen thrown overboard — dead
 ### Session 8
 
 Hammerhead kissed the stern. Brask **moved the Shrike a few feet**, then **stopped it** (no longer drifting) to fight. If the wreck party had not come back, he would have **flown it**. Ballistae **start loaded**; Pip fired **one** (~40 of 16d6). Fight unfinished. Wrench 2 HP at the drive. Dottie 1 HP, paralyzed waist-down. Penguins in the galley corner.
+
+### Session 9
+
+The boarding fight is over. Ship undamaged, drive good. **Two ballistae still loaded.** Holding **8,500 gp** of cargo from the Hammerhead. Brask sleeps in Lumen's old room; Zenith is in Korran's bed. There is **no brig**.

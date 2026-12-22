@@ -37,6 +37,36 @@ Nolan's working document for Season 2 as a whole. Session-level prep lives in [`
 - **Megan doesn't know Speak with Dead.** He doesn't know how to get home, doesn't know anyone, and wants insight into the IOU on his daughter's body.
 - **Naming:** Luckyluciano's nickname is **Lucy**, not "Lucky." Use her full name or Lucy.
 
+## Season 2 finale: the Split Current
+
+**Canon (Nolan, before Session 9; players don't know):** Varrow is lost because his guide is lying to him. He took an old Hadozee grower from an outer island, and she has led him in circles for days to protect the groves. She is **[Korran's mother](../npcs/korrans-mother.md)**. Gloambeard called her "late", and he was wrong.
+
+**Approved plan (Nolan), not played:**
+
+- The ***Star Ripper*** against **Varrow and his four daughters**, his ship already sliding into the fork.
+- **Four rounds, then the current splits.** Huge but short.
+- The party wins by **getting her off that ship**, not by killing everyone.
+- **Megan** could arrive in round 3 to repay his debt to Korran.
+- At the end of round 4 the current pulls each ship down a branch: **groves one way, hoard the other. Korran has to choose.**
+
+**How they get there:**
+
+1. **Someone heals Zenith, and he names Varrow.** Did not happen in Session 9. Still needed.
+2. **Next:** the [Shoal docks](../locations/silver-shoal.md#the-far-side-docks) have a rumor about a merchant circling up-current. Not visited yet. Brask is now part of the crew.
+3. **Then:** the fork.
+
+**Rejected:** Zenith hinting at an old Hadozee woman who asks every crew the same question. Nolan does not want to run that seed.
+
+## Ready to use in Session 10 and later
+
+Approved by Nolan, not played yet.
+
+- **Session 10 opens on the feast.** Light mood first. Everyone gets **Inspiration**. Only after that does anything happen with Zenith.
+- **Then Zenith and Brask.** The man asleep in Korran's bed wakes up on the same ship as the man who killed his whole crew. Nolan loves this one. How he wakes is open.
+
+- **Last Call wakes up.** When Pip attunes, read the text in [`items.md`](../items.md#from-the-hammerhead-session-9), then give him the real item. If nobody thinks to attune, the hammer hums in his bunk at night until somebody complains.
+- **The LUCKY breastplate** is an Adamantine Breastplate. Players don't know. Reveal it on the first critical hit against the wearer: *"It should have killed you. You look down. It went through the hole."*
+
 ## Nolan's hook bank
 
 Check here first when looking for inspiration. These are Nolan's own unused ideas.
